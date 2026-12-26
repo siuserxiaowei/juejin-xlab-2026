@@ -1,0 +1,162 @@
+[
+  {
+    "filename": "svg_01_all_day_5_venues.svg",
+    "target_chapter": "导读与主论坛",
+    "title": "全天 5 会场商业主线总图",
+    "caption": "五会场从产业命题走向工程责任、单人产品、信任转化与全球付费验证。",
+    "width": 920,
+    "height": 690
+  },
+  {
+    "filename": "svg_02_jevons_attention.svg",
+    "target_chapter": "导读与主论坛",
+    "title": "杰文斯悖论与注意力流转",
+    "caption": "用价格、调用量与总 Token 三条曲线拆解杰文斯悖论，避免把效率口号当结论。",
+    "width": 920,
+    "height": 650
+  },
+  {
+    "filename": "svg_03_enterprise_acceptance.svg",
+    "target_chapter": "导读与主论坛",
+    "title": "政企数据要素与算力验收闭环",
+    "caption": "把政企 AI 从算力供给拉回可验收的业务闭环，强调数据边界、时延、成本与责任。",
+    "width": 920,
+    "height": 700
+  },
+  {
+    "filename": "svg_04_moonbit_ai_coding.svg",
+    "target_chapter": "导读与主论坛",
+    "title": "MoonBit vs Rust / TS / Go AI Coding 编译闭环",
+    "caption": "展示从自然语言到多后端发布的 AI Coding 闭环，并固定四列比较口径。",
+    "width": 920,
+    "height": 760
+  },
+  {
+    "filename": "svg_05_ellometa_asset_pipeline.svg",
+    "target_chapter": "导读与主论坛",
+    "title": "ElloMeta 空间计算资产复用管线",
+    "caption": "把 XR 从一次性交付抽象成数字资产、叙事和业务动作的复用管线。",
+    "width": 920,
+    "height": 690
+  },
+  {
+    "filename": "svg_06_roundtable_experience_model.svg",
+    "target_chapter": "导读与主论坛",
+    "title": "圆桌三方立场与“极致体验 × 营销放大”模型",
+    "caption": "用三方立场与一个乘法模型呈现圆桌的讨论张力，落点是可感知结果。",
+    "width": 920,
+    "height": 700
+  },
+  {
+    "filename": "svg_07_agent_five_layer_stack.svg",
+    "target_chapter": "Agent 实践专场",
+    "title": "Agent 生产 5 层全景技术栈",
+    "caption": "五层技术栈将记忆、工具、运行时、治理与任务意图锁在同一生产闭环。",
+    "width": 920,
+    "height": 720
+  },
+  {
+    "filename": "svg_08_bitemporal_memory.svg",
+    "target_chapter": "Agent 实践专场",
+    "title": "古思为双时序记忆与衰减注入架构",
+    "caption": "双时序字段和衰减注入让组织记忆可追溯、可授权、可更新。",
+    "width": 920,
+    "height": 730
+  },
+  {
+    "filename": "svg_09_archer_browser_contract.svg",
+    "target_chapter": "Agent 实践专场",
+    "title": "Archer Agent 浏览器 Space + Skill + Takeover 契约",
+    "caption": "把 Space、Skill、SDK、Snapshot 与 Takeover 组织成可执行、可恢复、可接管的浏览器契约。",
+    "width": 920,
+    "height": 760
+  },
+  {
+    "filename": "svg_10_multi_agent_guardrails.svg",
+    "target_chapter": "Agent 实践专场",
+    "title": "尤毅多 Agent 生产化六道防线路由背压",
+    "caption": "六道防线把多 Agent 协作从 Prompt 约束升级为运行时治理。",
+    "width": 920,
+    "height": 760
+  },
+  {
+    "filename": "svg_11_document_context_governance.svg",
+    "target_chapter": "Agent 实践专场",
+    "title": "柳宣泽企业非结构化文档 Context 治理",
+    "caption": "四段文档 Context 管线把非结构化文件变成带来源、关系、边界和权限的证据包。",
+    "width": 920,
+    "height": 740
+  },
+  {
+    "filename": "svg_12_code_review_risk_pipeline.svg",
+    "target_chapter": "Agent 实践专场",
+    "title": "李子骅多模型互审 + SOC 2 风险分层 Code Review",
+    "caption": "多模型互审、反例验证、Walkthrough 与风险分层共同支撑可审计 Code Review。",
+    "width": 920,
+    "height": 770
+  },
+  {
+    "filename": "svg_13_runtime_semantic_loop.svg",
+    "target_chapter": "Agent 实践专场",
+    "title": "运行时沙盒验证与需求语义闭环",
+    "caption": "将需求语义、Agent 实现、Review 反例和运行时沙盒串成可回链闭环。",
+    "width": 920,
+    "height": 700
+  },
+  {
+    "filename": "svg_14_opc_five_step_loop.svg",
+    "target_chapter": "下午三大会场与跨场综合",
+    "title": "TRAE OPC 五步变现闭环",
+    "caption": "OPC 用真实用户原话和现场复测建立产品价值，再以收费门禁验证结果。",
+    "width": 920,
+    "height": 690
+  },
+  {
+    "filename": "svg_15_opc_14_day_path.svg",
+    "target_chapter": "下午三大会场与跨场综合",
+    "title": "OPC 14 天冷启动路径",
+    "caption": "14 天冷启动把开发节奏和用户选择绑定，避免只以发布数量衡量进展。",
+    "width": 920,
+    "height": 720
+  },
+  {
+    "filename": "svg_16_ai_trust_funnel.svg",
+    "target_chapter": "下午三大会场与跨场综合",
+    "title": "AI 信任增长漏斗",
+    "caption": "五层漏斗将内容曝光与真实选择拆开，每一层都绑定可观测事件和信任证据。",
+    "width": 920,
+    "height": 720
+  },
+  {
+    "filename": "svg_17_overseas_72h_tree.svg",
+    "target_chapter": "下午三大会场与跨场综合",
+    "title": "出海 72 小时付费意愿验证决策树",
+    "caption": "72 小时决策树用付费方、点击、访谈和支付信号验证海外市场，而不是先翻译再猜。",
+    "width": 920,
+    "height": 760
+  },
+  {
+    "filename": "svg_18_consensus_disagreement_matrix.svg",
+    "target_chapter": "下午三大会场与跨场综合",
+    "title": "全天 5 共识 × 4 分歧战略象限",
+    "caption": "将全天讨论压缩成五个共同底盘与四个必须实验验证的分歧区域。",
+    "width": 920,
+    "height": 720
+  },
+  {
+    "filename": "svg_19_red_team_filters.svg",
+    "target_chapter": "下午三大会场与跨场综合",
+    "title": "红队三把过滤器决策流",
+    "caption": "三把红队过滤器把证据、指标和隐私门禁前置到内容发布前。",
+    "width": 920,
+    "height": 690
+  },
+  {
+    "filename": "svg_20_2027_q1_roadmap.svg",
+    "target_chapter": "下午三大会场与跨场综合",
+    "title": "2027 Q1 四阶段落地路线图",
+    "caption": "用四阶段路线将资料治理、工程试点、商业验证和复盘扩张串成 Q1 执行计划。",
+    "width": 920,
+    "height": 720
+  }
+]

@@ -1,0 +1,2087 @@
+[
+  {
+    "id": "R001",
+    "track": "main",
+    "tracks": [
+      "main",
+      "trae",
+      "growth",
+      "global",
+      "lab"
+    ],
+    "name": "JueJinXLab 官方议程",
+    "aliases": [
+      "官方议程",
+      "官方大会会后页",
+      "官方会后页"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://juejin.cn/post/7721559128947507209",
+    "source": "BOOST-01、BOOST-03",
+    "section": "补卡 03｜稀土掘金的增量角色：从内容社区变成「供需撮合层」；1.1 TRAE OPC 嘉宾、项目和产品"
+  },
+  {
+    "id": "R002",
+    "track": "main",
+    "tracks": [
+      "main",
+      "trae",
+      "lab"
+    ],
+    "name": "大会活动页",
+    "aliases": [
+      "官方活动页"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://juejin.cn/activity/xlab2026",
+    "source": "BOOST-01、BOOST-03",
+    "section": "补卡 03｜稀土掘金的增量角色：从内容社区变成「供需撮合层」；1.1 TRAE OPC 嘉宾、项目和产品"
+  },
+  {
+    "id": "R003",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "雷科技现场转述",
+    "aliases": [],
+    "kind": "公开账号/频道",
+    "url": "https://weibo.com/5061312402/RxHHbEZcY",
+    "source": "BOOST-01",
+    "section": "SVG-01｜杰文斯悖论 × 外置注意力器官"
+  },
+  {
+    "id": "R004",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "龙华数据官网",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://szlhdata.com/",
+    "source": "BOOST-01",
+    "section": "补卡 04｜龙华数据不是单一算力供应商，而是「国企平台+子公司运营」的城市数据公司；SVG-02｜政企 AI 采购：从算力到可验收结果"
+  },
+  {
+    "id": "R005",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "龙华政府在线：AI 基础设施",
+    "aliases": [
+      "龙华政府在线"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://www.szlhq.gov.cn/bmdt/content/post_13118286.html",
+    "source": "BOOST-01",
+    "section": "补卡 05｜政企 AI 验收看四个硬指标：数据边界、时延、成本、可追责；补卡 06｜龙华的「训练在韶关、推理在龙华」是一个可复制的算力产品模板"
+  },
+  {
+    "id": "R006",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "MoonBit 官网",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.moonbitlang.com/",
+    "source": "BOOST-01",
+    "section": ""
+  },
+  {
+    "id": "R007",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "About",
+    "aliases": [
+      "MoonBit About"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://www.moonbitlang.com/about-us/",
+    "source": "BOOST-01",
+    "section": "补卡 07｜MoonBit 的核心不是语法，而是四后端共用一套工程资产"
+  },
+  {
+    "id": "R008",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "官方文档",
+    "aliases": [],
+    "kind": "官方文档",
+    "url": "https://docs.moonbitlang.com/en/latest/",
+    "source": "BOOST-01",
+    "section": "补卡 07｜MoonBit 的核心不是语法，而是四后端共用一套工程资产；SVG-03｜MoonBit Agent 编程闭环"
+  },
+  {
+    "id": "R009",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "GitHub 个人页",
+    "aliases": [],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/bobzhang",
+    "source": "BOOST-01",
+    "section": ""
+  },
+  {
+    "id": "R010",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "X（会议资料列出的公开账号）",
+    "aliases": [],
+    "kind": "公开账号/频道",
+    "url": "https://x.com/bobzhang1988",
+    "source": "BOOST-01",
+    "section": ""
+  },
+  {
+    "id": "R011",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "MoonBit 文档仓库",
+    "aliases": [
+      "moonbit-docs"
+    ],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/moonbitlang/moonbit-docs",
+    "source": "BOOST-01",
+    "section": "补卡 07｜MoonBit 的核心不是语法，而是四后端共用一套工程资产"
+  },
+  {
+    "id": "R012",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "ElloMeta 官网",
+    "aliases": [
+      "ElloMeta"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://www.ellometa.com/",
+    "source": "BOOST-01",
+    "section": "补卡 12｜ElloMeta 已把 XR 从「一单一做」抽象成数字资产管线；SVG-04｜ElloMeta XR：一次项目如何沉淀为复用资产"
+  },
+  {
+    "id": "R013",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "华东政法大学：MR 非遗入课堂",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.ecupl.edu.cn/2026/1120/c13506a229641/page.htm",
+    "source": "BOOST-01",
+    "section": ""
+  },
+  {
+    "id": "R014",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "上观新闻：《望山》",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.jfdaily.com/sgh/detail?id=1742397",
+    "source": "BOOST-01",
+    "section": ""
+  },
+  {
+    "id": "R015",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "少数派关于我们",
+    "aliases": [
+      "关于少数派"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://sspai.com/page/about-us/",
+    "source": "BOOST-01",
+    "section": "补卡 15｜少数派的护城河是「编辑筛选 + 作者分成 + 会员社区 + 交易反馈」"
+  },
+  {
+    "id": "R016",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "支持少数派",
+    "aliases": [
+      "少数派支持页"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://sspai.com/page/support",
+    "source": "BOOST-01",
+    "section": "补卡 15｜少数派的护城河是「编辑筛选 + 作者分成 + 会员社区 + 交易反馈」；SVG-05｜AI 时代内容/Agent 生意的结果飞轮"
+  },
+  {
+    "id": "R017",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "会员社区",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://sspai.com/community",
+    "source": "BOOST-01",
+    "section": "补卡 15｜少数派的护城河是「编辑筛选 + 作者分成 + 会员社区 + 交易反馈」"
+  },
+  {
+    "id": "R018",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "老麦十周年对谈",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://sspai.com/post/72042",
+    "source": "BOOST-01",
+    "section": ""
+  },
+  {
+    "id": "R019",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "老麦公开主页（即刻）",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://m.jellow.club/users/BF0BDA0E-86DA-4996-8F92-7277FD0F0BB2",
+    "source": "BOOST-01",
+    "section": ""
+  },
+  {
+    "id": "R020",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "锦秋基金官网",
+    "aliases": [
+      "锦秋基金"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://www.jinqiucapital.com/",
+    "source": "BOOST-01",
+    "section": "补卡 16｜锦秋基金的公开版图说明：早期投资已经把「投后执行」产品化；SVG-05｜AI 时代内容/Agent 生意的结果飞轮"
+  },
+  {
+    "id": "R021",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "周琪公开 LinkedIn",
+    "aliases": [],
+    "kind": "公开账号/频道",
+    "url": "https://www.linkedin.com/in/benjaminzhou2008",
+    "source": "BOOST-01",
+    "section": ""
+  },
+  {
+    "id": "R022",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "锦秋 Grow",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://grow.jinqiucapital.com/",
+    "source": "BOOST-01",
+    "section": "补卡 16｜锦秋基金的公开版图说明：早期投资已经把「投后执行」产品化"
+  },
+  {
+    "id": "R023",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "王自如 YouTube 频道",
+    "aliases": [
+      "王自如 AI YouTube"
+    ],
+    "kind": "公开账号/频道",
+    "url": "https://www.youtube.com/@wangziruai",
+    "source": "BOOST-01",
+    "section": "补卡 18｜王自如的二次创业线索：消费电子审美要转成 AI 的「可感知结果」"
+  },
+  {
+    "id": "R024",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "2025 二次创业报道",
+    "aliases": [
+      "新浪科技/快科技报道"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://finance.sina.com.cn/tech/discovery/2025-06-06/doc-inezaynh2714332.shtml",
+    "source": "BOOST-01",
+    "section": "补卡 18｜王自如的二次创业线索：消费电子审美要转成 AI 的「可感知结果」"
+  },
+  {
+    "id": "R025",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "大会现场微博",
+    "aliases": [],
+    "kind": "公开账号/频道",
+    "url": "https://weibo.com/1734741902/RxHXq6Tsu",
+    "source": "BOOST-01",
+    "section": ""
+  },
+  {
+    "id": "R026",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "B 站 2026 直播回放示例",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.bilibili.com/video/BV1LPoEBQE7t/",
+    "source": "BOOST-01",
+    "section": ""
+  },
+  {
+    "id": "R027",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "Epoch AI：Is a compute crunch coming?",
+    "aliases": [
+      "Epoch AI"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://epoch.ai/gradient-updates/is-a-compute-crunch-coming?trk=article-ssr-frontend-pulse_little-text-block",
+    "source": "BOOST-01",
+    "section": "补卡 01｜杰文斯悖论的实证变量是「Token 需求」，不是一句效率口号；SVG-01｜杰文斯悖论 × 外置注意力器官"
+  },
+  {
+    "id": "R028",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "AP 对 Nadella 公开文章的报道",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://apnews.com/article/44c3bf347f455001c8d15725333e6984",
+    "source": "BOOST-01",
+    "section": "补卡 02｜Nadella 的「混用模型」观点，把外置注意力落到采购架构"
+  },
+  {
+    "id": "R029",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "Tour",
+    "aliases": [
+      "官方 Tour"
+    ],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/moonbitlang/moonbit-docs/blob/main/next/tutorial/tour.md?plain=1",
+    "source": "BOOST-01",
+    "section": "补卡 07｜MoonBit 的核心不是语法，而是四后端共用一套工程资产；补卡 10｜MoonBit × Rust × TypeScript × Go：给 AI Agent 的真实差异表"
+  },
+  {
+    "id": "R030",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "官方 Beta benchmark",
+    "aliases": [
+      "MoonBit 官方 benchmark"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://www.moonbitlang.com/blog/beta-preview",
+    "source": "BOOST-01",
+    "section": "补卡 08｜MoonBit benchmark 要看条件，不能把团队自测写成语言定论；补卡 10｜MoonBit × Rust × TypeScript × Go：给 AI Agent 的真实差异表"
+  },
+  {
+    "id": "R031",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "实验全文",
+    "aliases": [],
+    "kind": "开源仓库/组织",
+    "url": "https://gist.github.com/bobzhang/cbbfc96423a23212d24847a485f1a86d",
+    "source": "BOOST-01",
+    "section": "补卡 09｜AI Agent 对比的真实公开实验：MoonBit 少写代码，但失败构建更多"
+  },
+  {
+    "id": "R032",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "完整仓库与结果",
+    "aliases": [
+      "AI Agent 对比实验",
+      "AI Agent 实验"
+    ],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/bobzhang/minisql-moonbit-vs-rust",
+    "source": "BOOST-01",
+    "section": "补卡 09｜AI Agent 对比的真实公开实验：MoonBit 少写代码，但失败构建更多；补卡 10｜MoonBit × Rust × TypeScript × Go：给 AI Agent 的真实差异表"
+  },
+  {
+    "id": "R033",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "MoonBit 1.0 RC",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.moonbitlang.com/blog/moonbit-1-0-rc/",
+    "source": "BOOST-01",
+    "section": "补卡 10｜MoonBit × Rust × TypeScript × Go：给 AI Agent 的真实差异表"
+  },
+  {
+    "id": "R034",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "Moon build benchmark",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.moonbitlang.com/blog/build-system-opensource",
+    "source": "BOOST-01",
+    "section": "补卡 10｜MoonBit × Rust × TypeScript × Go：给 AI Agent 的真实差异表"
+  },
+  {
+    "id": "R035",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "官方公告",
+    "aliases": [],
+    "kind": "公开账号/频道",
+    "url": "https://x.com/moonbitlang/status/2134960732567728472",
+    "source": "BOOST-01",
+    "section": "补卡 11｜MoonBit 的融资和包生态是商业信号，不等于生产成熟度"
+  },
+  {
+    "id": "R036",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "MoonBit GitHub 组织",
+    "aliases": [],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/moonbitlang",
+    "source": "BOOST-01",
+    "section": "补卡 11｜MoonBit 的融资和包生态是商业信号，不等于生产成熟度"
+  },
+  {
+    "id": "R037",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "Apple：Vision Pro for business",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.apple.com/newsroom/2024/04/apple-vision-pro-brings-a-new-era-of-spatial-computing-to-business/",
+    "source": "BOOST-01",
+    "section": "补卡 13｜空间计算的商业化关键是把「沉浸」接到业务动作"
+  },
+  {
+    "id": "R038",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "Apple 企业页",
+    "aliases": [
+      "Apple Vision Pro 企业案例"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://www.apple.com/business/enterprise/apple-vision-pro/",
+    "source": "BOOST-01",
+    "section": "补卡 13｜空间计算的商业化关键是把「沉浸」接到业务动作；SVG-04｜ElloMeta XR：一次项目如何沉淀为复用资产"
+  },
+  {
+    "id": "R039",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "PICO Business Suite 官方视频",
+    "aliases": [],
+    "kind": "公开账号/频道",
+    "url": "https://www.youtube.com/watch?v=k07Lj_Al68U",
+    "source": "BOOST-01",
+    "section": "补卡 14｜PICO 和公共文化案例证明：设备管理是规模化的「最后一公里」"
+  },
+  {
+    "id": "R040",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "PICO 虚拟旅游案例 PDF",
+    "aliases": [
+      "PICO 案例"
+    ],
+    "kind": "公开报告/PDF",
+    "url": "https://www.pico.com/images/download_centre/2021/Pico_Virtuosity_Nov_2021_edited.pdf#page=32",
+    "source": "BOOST-01",
+    "section": "补卡 14｜PICO 和公共文化案例证明：设备管理是规模化的「最后一公里」；SVG-04｜ElloMeta XR：一次项目如何沉淀为复用资产"
+  },
+  {
+    "id": "R041",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "Intercom Fin outcome pricing",
+    "aliases": [
+      "Intercom Fin"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-outcomes",
+    "source": "BOOST-01",
+    "section": "补卡 17｜Outcome-based pricing 的关键是把「结果」定义成可审计事件；SVG-05｜AI 时代内容/Agent 生意的结果飞轮"
+  },
+  {
+    "id": "R042",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "Sierra：Outcome-based pricing",
+    "aliases": [
+      "Sierra"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://sierra.ai/blog/outcome-based-pricing-for-ai-agents",
+    "source": "BOOST-01",
+    "section": "补卡 17｜Outcome-based pricing 的关键是把「结果」定义成可审计事件；SVG-05｜AI 时代内容/Agent 生意的结果飞轮"
+  },
+  {
+    "id": "R043",
+    "track": "main",
+    "tracks": [
+      "main"
+    ],
+    "name": "Sierra 产品页",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://sierra.ai/product",
+    "source": "BOOST-01",
+    "section": "补卡 17｜Outcome-based pricing 的关键是把「结果」定义成可审计事件"
+  },
+  {
+    "id": "R044",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "PyCon China 2026 议题页",
+    "aliases": [
+      "PyCon China 2026 古思为议题页"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://cn.pycon.org/2026/talks/org-memory-ai-native-organization/",
+    "source": "BOOST-02",
+    "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+  },
+  {
+    "id": "R045",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "Nowledge Labs 官网",
+    "aliases": [
+      "Nowledge Labs"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://nowledge.co/",
+    "source": "BOOST-02",
+    "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+  },
+  {
+    "id": "R046",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "记忆文档",
+    "aliases": [
+      "Nowledge Mem 记忆文档"
+    ],
+    "kind": "官方文档",
+    "url": "https://mem.nowledge.co/zh/docs/memories",
+    "source": "BOOST-02",
+    "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+  },
+  {
+    "id": "R047",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "Building memory systems for AI agents",
+    "aliases": [
+      "Nowledge Building memory systems"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://www.nowledge.co/blog/building-memory-systems-for-ai-agents",
+    "source": "BOOST-02",
+    "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+  },
+  {
+    "id": "R048",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "Nowledge Mem AGENTS.md 示例",
+    "aliases": [
+      "Nowledge community AGENTS.md"
+    ],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/nowledge-co/community/blob/main/examples/AGENTS.md",
+    "source": "BOOST-02",
+    "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+  },
+  {
+    "id": "R049",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "Graphiti GitHub",
+    "aliases": [],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/getzep/graphiti",
+    "source": "BOOST-02",
+    "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+  },
+  {
+    "id": "R050",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "Mem0 GitHub",
+    "aliases": [],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/mem0ai/mem0",
+    "source": "BOOST-02",
+    "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+  },
+  {
+    "id": "R051",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "Graph Memory 文档",
+    "aliases": [
+      "Mem0 Graph Memory"
+    ],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/mem0ai/mem0/blob/main/docs/platform/features/graph-memory.mdx",
+    "source": "BOOST-02",
+    "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+  },
+  {
+    "id": "R052",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "Letta stateful agents",
+    "aliases": [],
+    "kind": "官方文档",
+    "url": "https://docs.letta.com/concepts/stateful-agents",
+    "source": "BOOST-02",
+    "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+  },
+  {
+    "id": "R053",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "Letta GitHub",
+    "aliases": [],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/letta-ai/letta",
+    "source": "BOOST-02",
+    "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+  },
+  {
+    "id": "R054",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "Letta terminology",
+    "aliases": [],
+    "kind": "官方文档",
+    "url": "https://docs.letta.com/reference/terminology",
+    "source": "BOOST-02",
+    "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+  },
+  {
+    "id": "R055",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "Mem0 architecture",
+    "aliases": [],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/mem0ai/mem0/blob/main/skills/mem0/references/architecture.md",
+    "source": "BOOST-02",
+    "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+  },
+  {
+    "id": "R056",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "Letta memory docs",
+    "aliases": [],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/letta-ai/letta-docs-md/blob/main/configuration/memory/index.md",
+    "source": "BOOST-02",
+    "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+  },
+  {
+    "id": "R057",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "CitroLabs GitHub",
+    "aliases": [],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/citrolabs/",
+    "source": "BOOST-02",
+    "section": "1.2 Archer｜Agent 浏览器的 Space、Skill、SDK、防漂移与接管契约；4.2 外部来源索引"
+  },
+  {
+    "id": "R058",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "ego-lite GitHub",
+    "aliases": [],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/citrolabs/ego-lite",
+    "source": "BOOST-02",
+    "section": "1.2 Archer｜Agent 浏览器的 Space、Skill、SDK、防漂移与接管契约；4.2 外部来源索引"
+  },
+  {
+    "id": "R059",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "browser-use/browser-use",
+    "aliases": [
+      "Browser Use GitHub"
+    ],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/browser-use/browser-use",
+    "source": "BOOST-02",
+    "section": "1.2 Archer｜Agent 浏览器的 Space、Skill、SDK、防漂移与接管契约；4.2 外部来源索引"
+  },
+  {
+    "id": "R060",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "Stagehand 文档",
+    "aliases": [
+      "Stagehand Browserbase 文档"
+    ],
+    "kind": "官方文档",
+    "url": "https://docs.browserbase.com/welcome/quickstarts/stagehand",
+    "source": "BOOST-02",
+    "section": "1.2 Archer｜Agent 浏览器的 Space、Skill、SDK、防漂移与接管契约；4.2 外部来源索引"
+  },
+  {
+    "id": "R061",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "Stagehand 官网",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.browserbase.com/stagehand",
+    "source": "BOOST-02",
+    "section": "1.2 Archer｜Agent 浏览器的 Space、Skill、SDK、防漂移与接管契约；4.2 外部来源索引"
+  },
+  {
+    "id": "R062",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "Playwright MCP GitHub",
+    "aliases": [],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/microsoft/playwright-mcp",
+    "source": "BOOST-02",
+    "section": "1.2 Archer｜Agent 浏览器的 Space、Skill、SDK、防漂移与接管契约；4.2 外部来源索引"
+  },
+  {
+    "id": "R063",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "Playwright MCP 文档",
+    "aliases": [],
+    "kind": "官方文档",
+    "url": "https://playwright.dev/docs/getting-started-mcp",
+    "source": "BOOST-02",
+    "section": "1.2 Archer｜Agent 浏览器的 Space、Skill、SDK、防漂移与接管契约；4.2 外部来源索引"
+  },
+  {
+    "id": "R064",
+    "track": "agent",
+    "tracks": [
+      "agent",
+      "lab"
+    ],
+    "name": "Router One GitHub",
+    "aliases": [
+      "官方 GitHub 组织"
+    ],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/Router-One",
+    "source": "BOOST-02、BOOST-03",
+    "section": "1.3 尤毅｜多 Agent 生产化的六道防线；4.2 外部来源索引"
+  },
+  {
+    "id": "R065",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "RouterOne 产品页",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://routerone.ai/zh",
+    "source": "BOOST-02",
+    "section": "1.3 尤毅｜多 Agent 生产化的六道防线；4.2 外部来源索引"
+  },
+  {
+    "id": "R066",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "RouterOne 关于页",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://routerone.ai/zh/about",
+    "source": "BOOST-02",
+    "section": "1.3 尤毅｜多 Agent 生产化的六道防线；4.2 外部来源索引"
+  },
+  {
+    "id": "R067",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "Router Agents 产品页",
+    "aliases": [
+      "Router Agents"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://routerone.ai/zh/agents/",
+    "source": "BOOST-02",
+    "section": "1.3 尤毅｜多 Agent 生产化的六道防线；4.2 外部来源索引"
+  },
+  {
+    "id": "R068",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "RouterOne 开发文档",
+    "aliases": [],
+    "kind": "官方文档",
+    "url": "https://routerone.ai/zh/docs",
+    "source": "BOOST-02",
+    "section": "1.3 尤毅｜多 Agent 生产化的六道防线；4.2 外部来源索引"
+  },
+  {
+    "id": "R069",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "TextIn Docflow MCP",
+    "aliases": [],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/intsig-textin/docflow-mcp",
+    "source": "BOOST-02",
+    "section": "1.4 柳宣泽｜企业非结构化文档 Context 治理与生产级检索；4.2 外部来源索引"
+  },
+  {
+    "id": "R070",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "2026 半年度报告",
+    "aliases": [
+      "合合信息 2026 半年度报告"
+    ],
+    "kind": "公开报告/PDF",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225482685.PDF#page=15",
+    "source": "BOOST-02",
+    "section": "1.4 柳宣泽｜企业非结构化文档 Context 治理与生产级检索；4.2 外部来源索引"
+  },
+  {
+    "id": "R071",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "Chunk documents",
+    "aliases": [
+      "Azure chunk documents"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-chunk-documents",
+    "source": "BOOST-02",
+    "section": "1.4 柳宣泽｜企业非结构化文档 Context 治理与生产级检索；4.2 外部来源索引"
+  },
+  {
+    "id": "R072",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "Search filters",
+    "aliases": [
+      "Azure Search filters"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://learn.microsoft.com/en-us/azure/search/search-filters",
+    "source": "BOOST-02",
+    "section": "1.4 柳宣泽｜企业非结构化文档 Context 治理与生产级检索；4.2 外部来源索引"
+  },
+  {
+    "id": "R073",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "RAG information retrieval",
+    "aliases": [
+      "Azure RAG information retrieval"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-information-retrieval",
+    "source": "BOOST-02",
+    "section": "1.4 柳宣泽｜企业非结构化文档 Context 治理与生产级检索；4.2 外部来源索引"
+  },
+  {
+    "id": "R074",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "Document elements and metadata",
+    "aliases": [
+      "Unstructured document elements and metadata"
+    ],
+    "kind": "官方文档",
+    "url": "https://docs.unstructured.io/concepts/document-elements",
+    "source": "BOOST-02",
+    "section": "1.4 柳宣泽｜企业非结构化文档 Context 治理与生产级检索；4.2 外部来源索引"
+  },
+  {
+    "id": "R075",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "HeyDeer Docs",
+    "aliases": [
+      "Docs 首页"
+    ],
+    "kind": "官方文档",
+    "url": "https://heydeer.ai/docs",
+    "source": "BOOST-02",
+    "section": "1.5 李子骅｜尾段 Code Review「补」字全解；4.2 外部来源索引"
+  },
+  {
+    "id": "R076",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "HeyDeer CLI",
+    "aliases": [],
+    "kind": "官方文档",
+    "url": "https://heydeer.ai/docs/cli",
+    "source": "BOOST-02",
+    "section": "1.5 李子骅｜尾段 Code Review「补」字全解；4.2 外部来源索引"
+  },
+  {
+    "id": "R077",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "Reading a review",
+    "aliases": [
+      "HeyDeer Reading a review"
+    ],
+    "kind": "官方文档",
+    "url": "https://heydeer.ai/docs/reviews",
+    "source": "BOOST-02",
+    "section": "1.5 李子骅｜尾段 Code Review「补」字全解；4.2 外部来源索引"
+  },
+  {
+    "id": "R078",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "AICPA SOC overview",
+    "aliases": [],
+    "kind": "公开报告/PDF",
+    "url": "https://assets.ctfassets.net/rb9cdnjh59cm/2OWr20FBWBGf2572eJ6brI/37f88d1b7540ac77c58743cc880948b4/soc-overview-document.pdf#page=3",
+    "source": "BOOST-02",
+    "section": "1.5 李子骅｜尾段 Code Review「补」字全解；4.2 外部来源索引"
+  },
+  {
+    "id": "R079",
+    "track": "agent",
+    "tracks": [
+      "agent"
+    ],
+    "name": "AICPA Trust Services Criteria",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+    "source": "BOOST-02",
+    "section": "1.5 李子骅｜尾段 Code Review「补」字全解；4.2 外部来源索引"
+  },
+  {
+    "id": "R080",
+    "track": "trae",
+    "tracks": [
+      "trae"
+    ],
+    "name": "国际官网",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.trae.ai/",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+  },
+  {
+    "id": "R081",
+    "track": "trae",
+    "tracks": [
+      "trae"
+    ],
+    "name": "国内官网",
+    "aliases": [
+      "TRAE 国内官网"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://www.trae.cn/",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+  },
+  {
+    "id": "R082",
+    "track": "trae",
+    "tracks": [
+      "trae"
+    ],
+    "name": "官方 GitHub",
+    "aliases": [],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/Trae-AI/TRAE",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+  },
+  {
+    "id": "R083",
+    "track": "trae",
+    "tracks": [
+      "trae"
+    ],
+    "name": "TRAE Agent GitHub",
+    "aliases": [],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/bytedance/TRAE-agent",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+  },
+  {
+    "id": "R084",
+    "track": "trae",
+    "tracks": [
+      "trae"
+    ],
+    "name": "中文社区",
+    "aliases": [
+      "官方社区"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://forum.trae.cn/",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+  },
+  {
+    "id": "R085",
+    "track": "trae",
+    "tracks": [
+      "trae",
+      "lab"
+    ],
+    "name": "IterxAI 官网",
+    "aliases": [
+      "官网"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://www.iterx.ai/",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品；1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R086",
+    "track": "trae",
+    "tracks": [
+      "trae"
+    ],
+    "name": "关于页",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.iterx.ai/about",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+  },
+  {
+    "id": "R087",
+    "track": "trae",
+    "tracks": [
+      "trae"
+    ],
+    "name": "GitHub 组织",
+    "aliases": [],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/iterxlab",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+  },
+  {
+    "id": "R088",
+    "track": "trae",
+    "tracks": [
+      "trae",
+      "lab"
+    ],
+    "name": "iterx-cli GitHub",
+    "aliases": [
+      "CLI GitHub"
+    ],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/iterxlab/iterx-cli",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品；1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R089",
+    "track": "trae",
+    "tracks": [
+      "trae"
+    ],
+    "name": "npm CLI",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.npmjs.com/package/%40iterx/cli",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+  },
+  {
+    "id": "R090",
+    "track": "trae",
+    "tracks": [
+      "trae"
+    ],
+    "name": "官方 TRAE 作品帖",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://forum.trae.cn/t/topic/167286",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+  },
+  {
+    "id": "R091",
+    "track": "trae",
+    "tracks": [
+      "trae",
+      "lab"
+    ],
+    "name": "公开产品复盘",
+    "aliases": [
+      "公开产品报道"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://www.opcnew.com/zh/trae-ai-ancient-books-reading-product",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品；1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R092",
+    "track": "trae",
+    "tracks": [
+      "trae"
+    ],
+    "name": "技术复盘",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://jishuzhan.net/article/2127299634755010561",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+  },
+  {
+    "id": "R093",
+    "track": "trae",
+    "tracks": [
+      "trae",
+      "lab"
+    ],
+    "name": "TRAE 官方作品帖",
+    "aliases": [
+      "官方作品帖"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://forum.trae.cn/t/topic/172820",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品；1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R094",
+    "track": "trae",
+    "tracks": [
+      "trae"
+    ],
+    "name": "新版介绍视频",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.bilibili.com/video/BV1wJu865EWu/",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+  },
+  {
+    "id": "R095",
+    "track": "trae",
+    "tracks": [
+      "trae"
+    ],
+    "name": "功能演示",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.bilibili.com/video/BV1ycuG6YEqK/",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+  },
+  {
+    "id": "R096",
+    "track": "trae",
+    "tracks": [
+      "trae",
+      "lab"
+    ],
+    "name": "中国区 App Store",
+    "aliases": [
+      "App Store"
+    ],
+    "kind": "应用商店",
+    "url": "https://apps.apple.com/cn/app/%E5%8A%A8%E4%BD%9C%E5%B8%A7/id6790238688",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品；1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R097",
+    "track": "trae",
+    "tracks": [
+      "trae"
+    ],
+    "name": "公开报道",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.zsnews.cn/news/index/view/cateid/35/id/782750.html",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+  },
+  {
+    "id": "R098",
+    "track": "trae",
+    "tracks": [
+      "trae"
+    ],
+    "name": "云途觉晓官网",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.cloudenlight.cn/",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+  },
+  {
+    "id": "R099",
+    "track": "trae",
+    "tracks": [
+      "trae"
+    ],
+    "name": "关于页",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.cloudenlight.cn/about",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+  },
+  {
+    "id": "R100",
+    "track": "trae",
+    "tracks": [
+      "trae",
+      "lab"
+    ],
+    "name": "App 产品矩阵",
+    "aliases": [
+      "产品矩阵"
+    ],
+    "kind": "官网/产品页",
+    "url": "https://www.cloudenlight.cn/apps",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品；1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R101",
+    "track": "trae",
+    "tracks": [
+      "trae",
+      "lab"
+    ],
+    "name": "一生人脉 App Store",
+    "aliases": [
+      "App Store"
+    ],
+    "kind": "应用商店",
+    "url": "https://apps.apple.com/cn/app/%E4%B8%80%E7%94%9F%E4%BA%BA%E8%84%89/id6756007860",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品；1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R102",
+    "track": "trae",
+    "tracks": [
+      "trae"
+    ],
+    "name": "公开专访",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://m.21jingji.com/article/20260702/herald/d5573225bcd4d7ef9a93ed4eb8c46e06.html",
+    "source": "BOOST-03",
+    "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+  },
+  {
+    "id": "R103",
+    "track": "growth",
+    "tracks": [
+      "growth"
+    ],
+    "name": "Xsignal 关于页",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.xsignal.com.cn/about/intro/",
+    "source": "BOOST-03",
+    "section": "1.2 AI 新增长嘉宾与机构"
+  },
+  {
+    "id": "R104",
+    "track": "growth",
+    "tracks": [
+      "growth"
+    ],
+    "name": "公开年度报告",
+    "aliases": [],
+    "kind": "公开报告/PDF",
+    "url": "https://aigc.idigital.com.cn/djyanbao/%E3%80%90%E5%A5%87%E5%BC%82%E5%9B%A0%E5%AD%90%E3%80%91AI%E5%BA%94%E7%94%A8%E8%A1%8C%E4%B8%9A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A2024-2025-01-19.pdf",
+    "source": "BOOST-03",
+    "section": "1.2 AI 新增长嘉宾与机构"
+  },
+  {
+    "id": "R105",
+    "track": "growth",
+    "tracks": [
+      "growth"
+    ],
+    "name": "津津乐道节目页",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://daofm.cn/show/dao",
+    "source": "BOOST-03",
+    "section": "1.2 AI 新增长嘉宾与机构"
+  },
+  {
+    "id": "R106",
+    "track": "growth",
+    "tracks": [
+      "growth"
+    ],
+    "name": "YouTube 频道",
+    "aliases": [],
+    "kind": "公开账号/频道",
+    "url": "https://www.youtube.com/channel/UC0XADRgEGvMJ1d49G8hFwjA",
+    "source": "BOOST-03",
+    "section": "1.2 AI 新增长嘉宾与机构"
+  },
+  {
+    "id": "R107",
+    "track": "growth",
+    "tracks": [
+      "growth"
+    ],
+    "name": "中文官网",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.waytoagi.com/",
+    "source": "BOOST-03",
+    "section": "1.2 AI 新增长嘉宾与机构"
+  },
+  {
+    "id": "R108",
+    "track": "growth",
+    "tracks": [
+      "growth"
+    ],
+    "name": "About",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.waytoagi.com/en/about",
+    "source": "BOOST-03",
+    "section": "1.2 AI 新增长嘉宾与机构"
+  },
+  {
+    "id": "R109",
+    "track": "growth",
+    "tracks": [
+      "growth"
+    ],
+    "name": "GitHub 组织",
+    "aliases": [
+      "Datawhale GitHub"
+    ],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/datawhalechina",
+    "source": "BOOST-03",
+    "section": "1.2 AI 新增长嘉宾与机构"
+  },
+  {
+    "id": "R110",
+    "track": "growth",
+    "tracks": [
+      "growth"
+    ],
+    "name": "LobeHub 官网",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://lobehub.com/",
+    "source": "BOOST-03",
+    "section": "1.2 AI 新增长嘉宾与机构"
+  },
+  {
+    "id": "R111",
+    "track": "growth",
+    "tracks": [
+      "growth"
+    ],
+    "name": "GitHub",
+    "aliases": [],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/lobehub/lobehub",
+    "source": "BOOST-03",
+    "section": "1.2 AI 新增长嘉宾与机构"
+  },
+  {
+    "id": "R112",
+    "track": "growth",
+    "tracks": [
+      "growth"
+    ],
+    "name": "可读产品说明",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://lobehub.com/llms.txt",
+    "source": "BOOST-03",
+    "section": "1.2 AI 新增长嘉宾与机构"
+  },
+  {
+    "id": "R113",
+    "track": "growth",
+    "tracks": [
+      "growth"
+    ],
+    "name": "阿里云产品页",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.aliyun.com/product/meoo",
+    "source": "BOOST-03",
+    "section": "1.2 AI 新增长嘉宾与机构"
+  },
+  {
+    "id": "R114",
+    "track": "growth",
+    "tracks": [
+      "growth"
+    ],
+    "name": "功能页",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.aliyun.com/benefit/scene/meoo",
+    "source": "BOOST-03",
+    "section": "1.2 AI 新增长嘉宾与机构"
+  },
+  {
+    "id": "R115",
+    "track": "growth",
+    "tracks": [
+      "growth"
+    ],
+    "name": "神策官网",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.sensorsdata.cn/",
+    "source": "BOOST-03",
+    "section": "1.2 AI 新增长嘉宾与机构"
+  },
+  {
+    "id": "R116",
+    "track": "growth",
+    "tracks": [
+      "growth"
+    ],
+    "name": "Sensors AGW",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://sensorsdata.cn/engines/SensorsAGW.html",
+    "source": "BOOST-03",
+    "section": "1.2 AI 新增长嘉宾与机构"
+  },
+  {
+    "id": "R117",
+    "track": "growth",
+    "tracks": [
+      "growth"
+    ],
+    "name": "Sensors AI WorkBuddy",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://sensorsdata.cn/engines/SensorsAI-workbuddy.html",
+    "source": "BOOST-03",
+    "section": "1.2 AI 新增长嘉宾与机构"
+  },
+  {
+    "id": "R118",
+    "track": "growth",
+    "tracks": [
+      "growth"
+    ],
+    "name": "官方发布复盘",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.sensorsdata.cn/blog/20260629",
+    "source": "BOOST-03",
+    "section": "1.2 AI 新增长嘉宾与机构"
+  },
+  {
+    "id": "R119",
+    "track": "growth",
+    "tracks": [
+      "growth"
+    ],
+    "name": "GitHub 组织",
+    "aliases": [],
+    "kind": "开源仓库/组织",
+    "url": "https://github.com/sensorsdata",
+    "source": "BOOST-03",
+    "section": "1.2 AI 新增长嘉宾与机构"
+  },
+  {
+    "id": "R120",
+    "track": "growth",
+    "tracks": [
+      "growth"
+    ],
+    "name": "AGI Villa 社区目录",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://agivilla.com/community/",
+    "source": "BOOST-03",
+    "section": "1.2 AI 新增长嘉宾与机构"
+  },
+  {
+    "id": "R121",
+    "track": "growth",
+    "tracks": [
+      "growth"
+    ],
+    "name": "公开活动议程",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.aiec-conf.com/",
+    "source": "BOOST-03",
+    "section": "1.2 AI 新增长嘉宾与机构"
+  },
+  {
+    "id": "R122",
+    "track": "global",
+    "tracks": [
+      "global"
+    ],
+    "name": "中文版官网",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://soloent.cn/",
+    "source": "BOOST-03",
+    "section": "1.3 Build for the World 嘉宾与项目"
+  },
+  {
+    "id": "R123",
+    "track": "global",
+    "tracks": [
+      "global"
+    ],
+    "name": "关于我们",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://soloent.cn/zh/about",
+    "source": "BOOST-03",
+    "section": "1.3 Build for the World 嘉宾与项目"
+  },
+  {
+    "id": "R124",
+    "track": "global",
+    "tracks": [
+      "global"
+    ],
+    "name": "FAQ",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://soloent.cn/zh/articles/faq",
+    "source": "BOOST-03",
+    "section": "1.3 Build for the World 嘉宾与项目"
+  },
+  {
+    "id": "R125",
+    "track": "global",
+    "tracks": [
+      "global"
+    ],
+    "name": "国际版说明",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://soloent.cn/zh/articles/xin-shou-di-yi-tian-zhi-yin",
+    "source": "BOOST-03",
+    "section": "1.3 Build for the World 嘉宾与项目"
+  },
+  {
+    "id": "R126",
+    "track": "global",
+    "tracks": [
+      "global"
+    ],
+    "name": "Xmind 官网",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://xmind.com/",
+    "source": "BOOST-03",
+    "section": "1.3 Build for the World 嘉宾与项目"
+  },
+  {
+    "id": "R127",
+    "track": "global",
+    "tracks": [
+      "global"
+    ],
+    "name": "中文站",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://xmind.cn/",
+    "source": "BOOST-03",
+    "section": "1.3 Build for the World 嘉宾与项目"
+  },
+  {
+    "id": "R128",
+    "track": "global",
+    "tracks": [
+      "global"
+    ],
+    "name": "Xmind AI 文章",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://xmind.cn/blog/lets-talk-about-xmind-and-ai",
+    "source": "BOOST-03",
+    "section": "1.3 Build for the World 嘉宾与项目"
+  },
+  {
+    "id": "R129",
+    "track": "global",
+    "tracks": [
+      "global"
+    ],
+    "name": "公开创始人文章",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://xmind.cn/cn/blog/what-makes-me-say-no-to-vc--xmind-founder-brian-sun/",
+    "source": "BOOST-03",
+    "section": "1.3 Build for the World 嘉宾与项目"
+  },
+  {
+    "id": "R130",
+    "track": "global",
+    "tracks": [
+      "global"
+    ],
+    "name": "Okou 官网",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.okou.ai/",
+    "source": "BOOST-03",
+    "section": "1.3 Build for the World 嘉宾与项目"
+  },
+  {
+    "id": "R131",
+    "track": "global",
+    "tracks": [
+      "global"
+    ],
+    "name": "英文产品页",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.okou.ai/en",
+    "source": "BOOST-03",
+    "section": "1.3 Build for the World 嘉宾与项目"
+  },
+  {
+    "id": "R132",
+    "track": "global",
+    "tracks": [
+      "global"
+    ],
+    "name": "Attribuly 官网",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://attribuly.com/",
+    "source": "BOOST-03",
+    "section": "1.3 Build for the World 嘉宾与项目"
+  },
+  {
+    "id": "R133",
+    "track": "global",
+    "tracks": [
+      "global"
+    ],
+    "name": "条款页",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://attribuly.com/policies/terms-of-service/",
+    "source": "BOOST-03",
+    "section": "1.3 Build for the World 嘉宾与项目"
+  },
+  {
+    "id": "R134",
+    "track": "global",
+    "tracks": [
+      "global"
+    ],
+    "name": "Alex Li 公开资料",
+    "aliases": [],
+    "kind": "公开账号/频道",
+    "url": "https://www.linkedin.com/in/alexliju",
+    "source": "BOOST-03",
+    "section": "1.3 Build for the World 嘉宾与项目"
+  },
+  {
+    "id": "R135",
+    "track": "lab",
+    "tracks": [
+      "lab"
+    ],
+    "name": "掘金作品页",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://juejin.cn/vibe-work/7714983677893935147",
+    "source": "BOOST-03",
+    "section": "1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R136",
+    "track": "lab",
+    "tracks": [
+      "lab"
+    ],
+    "name": "掘金作品页",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://juejin.cn/vibe-work/7718975857604460571",
+    "source": "BOOST-03",
+    "section": "1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R137",
+    "track": "lab",
+    "tracks": [
+      "lab"
+    ],
+    "name": "产品主页",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://easyinput.pro/",
+    "source": "BOOST-03",
+    "section": "1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R138",
+    "track": "lab",
+    "tracks": [
+      "lab"
+    ],
+    "name": "WaytoAGI 硬件课程说明",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.waytoagi.com/en/kb/columns/yufhwbwduiyxtykcru7cfkagnwb",
+    "source": "BOOST-03",
+    "section": "1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R139",
+    "track": "lab",
+    "tracks": [
+      "lab"
+    ],
+    "name": "掘金作品页",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://juejin.cn/vibe-work/7716654737869783103",
+    "source": "BOOST-03",
+    "section": "1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R140",
+    "track": "lab",
+    "tracks": [
+      "lab"
+    ],
+    "name": "Router One 官网",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://router.one/",
+    "source": "BOOST-03",
+    "section": "1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R141",
+    "track": "lab",
+    "tracks": [
+      "lab"
+    ],
+    "name": "关于页",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://router.one/about",
+    "source": "BOOST-03",
+    "section": "1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R142",
+    "track": "lab",
+    "tracks": [
+      "lab"
+    ],
+    "name": "掘金作品页",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://juejin.cn/vibe-work/7714204275157762058",
+    "source": "BOOST-03",
+    "section": "1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R143",
+    "track": "lab",
+    "tracks": [
+      "lab"
+    ],
+    "name": "PICO 中国官网",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.picoxr.com/cn",
+    "source": "BOOST-03",
+    "section": "1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R144",
+    "track": "lab",
+    "tracks": [
+      "lab"
+    ],
+    "name": "PICO 开发者频道",
+    "aliases": [],
+    "kind": "公开账号/频道",
+    "url": "https://www.youtube.com/@PICOXR",
+    "source": "BOOST-03",
+    "section": "1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R145",
+    "track": "lab",
+    "tracks": [
+      "lab"
+    ],
+    "name": "TextIn 官网",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.textin.com/",
+    "source": "BOOST-03",
+    "section": "1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R146",
+    "track": "lab",
+    "tracks": [
+      "lab"
+    ],
+    "name": "关于我们",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.textin.com/about",
+    "source": "BOOST-03",
+    "section": "1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R147",
+    "track": "lab",
+    "tracks": [
+      "lab"
+    ],
+    "name": "合合信息 TextIn 产品说明",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://www.intsig.com/public/textin/product/textin-text.shtml",
+    "source": "BOOST-03",
+    "section": "1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R148",
+    "track": "lab",
+    "tracks": [
+      "lab"
+    ],
+    "name": "观猹主站",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://watcha.cn/",
+    "source": "BOOST-03",
+    "section": "1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R149",
+    "track": "lab",
+    "tracks": [
+      "lab"
+    ],
+    "name": "产品图鉴",
+    "aliases": [],
+    "kind": "官网/产品页",
+    "url": "https://watcha.cn/products?tag_id=8",
+    "source": "BOOST-03",
+    "section": "1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R150",
+    "track": "lab",
+    "tracks": [
+      "lab"
+    ],
+    "name": "官方文档",
+    "aliases": [],
+    "kind": "官方文档",
+    "url": "https://docs.watcha.cn/",
+    "source": "BOOST-03",
+    "section": "1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R151",
+    "track": "lab",
+    "tracks": [
+      "lab"
+    ],
+    "name": "App Store",
+    "aliases": [],
+    "kind": "应用商店",
+    "url": "https://apps.apple.com/cn/app/%E8%A7%82%E7%8C%B9/id6760836969",
+    "source": "BOOST-03",
+    "section": "1.4 展区直达词典与 A03 作者补齐"
+  },
+  {
+    "id": "R152",
+    "track": "lab",
+    "tracks": [
+      "lab"
+    ],
+    "name": "PICO XR 官方 X 账号 @PICOXR",
+    "aliases": [],
+    "kind": "公开账号/频道",
+    "url": "https://x.com/picoxr/with_replies",
+    "source": "BOOST-03",
+    "section": "1.4 展区直达词典与 A03 作者补齐"
+  }
+]

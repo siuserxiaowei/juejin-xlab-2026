@@ -1,30 +1,45 @@
-# 掘金 XLab 2026：AI 带来的新生意 · 全天深度复盘学习手册
+# 掘金 XLab 2026：AI 带来的新生意 · 全天深度复盘图文学习手册 v3
 
 > 在线阅读：<https://siuserxiaowei.github.io/juejin-xlab-2026/>
 
-2026 年 12 月 26 日，稀土掘金在深圳大中华希尔顿酒店举办 2026 JueJinXLab 年度大会（主题「AI 带来的新生意」）。本仓库是这场大会的全天深度复盘与交互式学习手册：把上午主论坛约 5.3 万字逐字稿、下午四个分会场约 21.3 万字回放与整理材料，拆成 15 个高密度正文章节、一张交互学习工作台和一份折叠附录。
+2026 年 12 月 26 日，稀土掘金在深圳大中华希尔顿酒店举办 2026 JueJinXLab 年度大会（主题「AI 带来的新生意」）。本仓库是这场大会的全天深度复盘与交互式图文学习手册：上午主论坛三源对齐稿 + 全天 5 路官方回放，经 25 个 Agent 全流程精读，拆成 15 个高密度正文章节、一张四合一学习工作台和两份折叠附录。
+
+## v3 体量
+
+| 资产 | 数量 | 位置 |
+|---|---|---|
+| 现场实拍与 PPT 帧（WebP，点击灯箱放大） | 57 张 | `assets/slides/` |
+| 原生 SVG 架构与业务流程图（构建时内联） | 20 张 | `src/svg_diagrams/` |
+| 可抄作业 SOP（按会场 / 角色筛选、一键复制） | 80 条 | `src/data/playbook.json` |
+| 生产工程模板（Schema / 契约 / YAML / Prompt / Checklist） | 6 套 | `src/data/templates.json` |
+| 嘉宾公司 / 产品 / 开源直达资源（全部 HTTPS） | 152 条 | `src/data/resources.json` |
+| 追问 · 盲点 · 彩蛋 | 35 · 25 · 18 | `src/data/questions.json` 等 |
+| 转写勘误词典 | 128 条 | `src/data/errata.json` |
+| 搜狐官方回放入口 | 5 路 | `src/data/replays.json` |
 
 ## 内容
 
-- **导读与全局地图**：五会场时间轴、15 张章节卡片一键直达、「全天五个会场其实在讲同一件事」五步链。
-- **上午主论坛 5 章**：宋蕴真开场（杰文斯悖论与外置注意力）、张治强（产业重构与回本周期算法）、张宏波（MoonBit 架构全拆解）、石乐欧（空间计算与旧地翻新）、60 分钟压轴圆桌（老麦 × 周琪 × 王自如五轮交锋与完整推理链）。
-- **Agent 实践专场 5 章**：古思为（Auto 规范、PR babysitter、stand-in）、Archer（ego(lite) 架构、两层 Skill、CodeAct、准流式视觉主循环）、尤毅（Router Agents 四层架构）、柳宣泽（企业 Context 三要素）、李子骅（Code Review Agent 与隐性决策），附 10 条可抄作业的架构模式。
-- **下午分会场 3 章**：TRAE OPC 一人公司五步闭环、AI 新增长 13 条获客与转化 SOP、出海 Build for the World 五讲与 10 条打法，含播客开放麦与 21 展区。
-- **思辨与学习 2 章**：5 条共识 × 4 处分歧 × 红队 A/B/C/D 去水分过滤器；30 问、20 盲点、现场彩蛋与 2027 Q1 行动路线图。
-- **学习工作台**：42 条 SOP 按会场与角色筛选、一键复制；搜狐五路官方回放直达；章节阅读进度；四类人群可勾选行动清单（数据只存本机 `localStorage`，前缀 `juejin-xlab-2026:`）。
-- **附录（折叠）**：66 组转写勘误词典（可筛选）、五大议程冲突裁决、口述与课件数字口径表、素材覆盖说明、公开来源索引。
+- **导读与全局地图**：五会场时间轴、章节卡片一键直达、现场证据图与全天主线总图。
+- **上午主论坛 5 章**：宋蕴真、张治强、张宏波（MoonBit）、石乐欧、60 分钟压轴圆桌（老麦 × 周琪 × 王自如）。
+- **Agent 实践专场 5 章**：古思为、Archer、尤毅、柳宣泽、李子骅，附 6 套生产工程模板与公开工程证据。
+- **下午分会场 3 章**：TRAE OPC、AI 新增长现场（截图层）、出海 Build for the World。
+- **思辨与学习 2 章**：共识 × 分歧 × 红队过滤器；35 问、25 盲点、18 彩蛋与 2027 Q1 路线图。
+- **学习工作台（4 Tab）**：实战 SOP · 生产模板 · 直达资源 · 复习打卡与 5 路回放；阅读进度与勾选只存本机 `localStorage`（前缀 `juejin-xlab-2026:`）。
+- **附录 A / B（折叠）**：128 条勘误与五大冲突裁决；152 条公开资源、5 路回放与多模型协作说明（大表可筛选）。
 
 ## 目录结构
 
 ```text
 juejin-xlab-2026/
+├── assets/slides/          # 57 张现场实拍与 PPT 帧（WebP）
 ├── src/
-│   ├── template.html       # 页面骨架：顶栏、Hero、目录、正文、页脚
-│   ├── styles.css          # 纸白 + 深墨 + 掘金蓝的书刊排版与响应式
-│   ├── app.js              # 进度、目录联动、全站高亮检索、工作台筛选、勾选持久化
-│   ├── chapters/           # ch00–ch17 Markdown 源（含 :::tldr / :::quote / :::chain 等自定义块）
-│   └── data/               # playbook.json（42 条 SOP）、actions.json、errata.json、replays.json
-├── scripts/check.py        # 上线前自检：本机路径 / 令牌 / 群 ID / 旧模型字样 / 断开锚点
+│   ├── template.html       # 页面骨架：顶栏、Hero、目录、正文、灯箱、页脚
+│   ├── styles.css          # 纸白 + 深墨 + 掘金蓝书刊排版、画廊、SVG 卡、代码卡、工作台、灯箱
+│   ├── app.js              # 进度、目录联动、全站检索、4 Tab 工作台、复制、勾选同步、灯箱
+│   ├── chapters/           # ch00–ch17 Markdown 源（:::tldr / :::quote / :::chain、<!-- SVG:... --> 占位、![图注](assets/slides/...)）
+│   ├── svg_diagrams/       # 20 张原生 SVG + svg_manifest.json（图题与图注）
+│   └── data/               # playbook / templates / resources / questions / blindspots / easter_eggs / actions / errata / replays / meta
+├── scripts/check.py        # 全量自检：卫生扫描、57/57 图、20/20 SVG、锚点与 id、外链 rel、JS 语法、标签配平
 ├── build.py                # 零依赖构建：src/ → index.html / styles.css / app.js / data_workbench.js
 └── index.html styles.css app.js data_workbench.js   # 构建产物（GitHub Pages 直出）
 ```
@@ -33,10 +48,10 @@ juejin-xlab-2026/
 
 ```bash
 python3 build.py              # 修改 src/ 后重建（零第三方依赖）
-python3 scripts/check.py      # 上线前卫生自检
+python3 scripts/check.py      # 上线前全量自检（退出码 0 = 通过）
 python3 -m http.server 8000   # 本地预览 http://localhost:8000/
 ```
 
 ## 说明
 
-社区独立公益整理，基于大会当天授权转写、参会者整理稿、直播截图与公开议程，由多路模型分视角精读、交叉核验后合稿。嘉宾口述数字未经审计，口径与勘误统一见附录。站点不包含原始录音、完整逐字稿或未脱敏截图，与文中任何厂商无合作或分佣关系。
+社区独立公益整理，基于大会当天授权转写、5 路官方回放、参会者整理稿、直播截图与公开议程，由多路模型分视角精读、交叉核验后合稿。搜狐主论坛回放标称 01:58:52，墙钟约 09:38:42–11:37:34，止于圆桌议题三老麦发言（01:58:50 句中截断），后半以飞书完整轴补齐。嘉宾口述数字未经审计，口径与勘误统一见附录。站点不包含原始录音、完整逐字稿或未脱敏截图，与文中任何厂商无合作或分佣关系。

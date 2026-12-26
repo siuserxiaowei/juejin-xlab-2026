@@ -1,0 +1,94 @@
+[
+  {
+    "id": "T01",
+    "name": "模板 1｜双时序 Agent 记忆 Schema（JSON + PostgreSQL）",
+    "summary": "双时序事实、决策与来源记录，区分 event_time 与 recorded_at",
+    "source": "BOOST-02 §2 模板 1",
+    "snippets": [
+      {
+        "language": "json",
+        "code": "{\n  \"memory_id\": \"mem_01JX9K8W2R\",\n  \"tenant_id\": \"acme\",\n  \"scope\": {\"kind\": \"project\", \"id\": \"checkout\"},\n  \"type\": \"decision\",\n  \"subject\": \"shipping_discount_threshold\",\n  \"content\": \"订单满 100 元包邮，门槛按折后商品金额计算\",\n  \"event_time\": {\"from\": \"2026-06-01T00:00:00Z\", \"to\": null},\n  \"recorded_at\": \"2026-12-26T10:20:00Z\",\n  \"validity\": \"active\",\n  \"revision\": 3,\n  \"supersedes\": [\"mem_01JX8OLD\"],\n  \"source\": {\n    \"kind\": \"pr_discussion\",\n    \"id\": \"PR-1842\",\n    \"locator\": {\"file\": \"docs/checkout.md\", \"line_start\": 42, \"line_end\": 56},\n    \"hash\": \"sha256:replace-with-source-hash\"\n  },\n  \"owner\": {\"kind\": \"team\", \"id\": \"commerce\"},\n  \"acl\": {\"read\": [\"team:commerce\"], \"use_for_execution\": [\"role:reviewer\"]},\n  \"confidence\": 0.93,\n  \"freshness\": 0.86,\n  \"conflict\": {\"status\": \"resolved\", \"related_ids\": [\"mem_01JX8OLD\"]},\n  \"retrieval\": {\n    \"keywords\": [\"包邮\", \"折后价\", \"shipping\", \"discount\"],\n    \"embedding_model\": \"embedding-model\",\n    \"embedding_ref\": \"vector://mem_01JX9K8W2R\",\n    \"graph_entities\": [\"checkout\", \"shipping_discount\"]\n  },\n  \"injection_policy\": {\n    \"default\": \"suggest\",\n    \"allow_auto_action\": false,\n    \"required_evidence\": [\"source_locator\", \"active_validity\", \"acl_pass\"]\n  },\n  \"audit\": {\n    \"created_by\": \"agent:reviewer\",\n    \"last_reviewed_at\": \"2026-12-26T10:25:00Z\",\n    \"last_reviewed_by\": \"human:approver\"\n  }\n}"
+      },
+      {
+        "language": "sql",
+        "code": "create extension if not exists btree_gist;\n\ncreate table agent_memory (\n  memory_id           text primary key,\n  tenant_id           text not null,\n  scope_kind          text not null check (scope_kind in ('user','project','team','org')),\n  scope_id            text not null,\n  memory_type         text not null check (memory_type in\n                       ('fact','decision','procedure','event','learning','preference','context')),\n  subject             text not null,\n  content             text not null,\n  event_from          timestamptz not null,\n  event_to            timestamptz,\n  recorded_at         timestamptz not null default now(),\n  valid_from          timestamptz not null,\n  valid_to            timestamptz,\n  validity            text not null default 'active'\n                      check (validity in ('active','soft_invalid','superseded','quarantined')),\n  revision            integer not null default 1 check (revision > 0),\n  confidence          numeric(4,3) not null check (confidence between 0 and 1),\n  freshness           numeric(4,3) not null check (freshness between 0 and 1),\n  owner_kind          text not null,\n  owner_id            text not null,\n  source_kind         text not null,\n  source_id           text not null,\n  source_locator      jsonb not null,\n  source_hash         text not null,\n  acl                 jsonb not null,\n  graph_entities      jsonb not null default '[]'::jsonb,\n  supersedes          text[] not null default '{}',\n  created_by          text not null,\n  last_reviewed_at    timestamptz,\n  last_reviewed_by    text,\n  created_at          timestamptz not null default now(),\n  updated_at          timestamptz not null default now(),\n  exclude using gist (\n    memory_id with =,\n    tstzrange(valid_from, coalesce(valid_to, 'infinity'::timestamptz), '[)') with &&\n  ) where (validity = 'active')\n);\n\ncreate index agent_memory_scope_time_idx on agent_memory\n  (tenant_id, scope_kind, scope_id, event_from desc, recorded_at desc);\ncreate index agent_memory_acl_idx on agent_memory using gin (acl);\ncreate index agent_memory_entities_idx on agent_memory using gin (graph_entities);\n\n-- 默认注入只返回当前有效、有权限且证据完整的记录。\nselect memory_id, content, source_locator, revision, confidence, freshness\nfrom agent_memory\nwhere tenant_id = $1\n  and scope_id = any($2::text[])\n  and validity = 'active'\n  and valid_from <= $3::timestamptz\n  and (valid_to is null or valid_to > $3::timestamptz)\n  and confidence >= $4\n  and acl @> $5::jsonb\norder by (0.55 * freshness + 0.30 * confidence + 0.15 * recency_score(recorded_at)) desc\nlimit $6;"
+      }
+    ]
+  },
+  {
+    "id": "T02",
+    "name": "模板 2｜Agent-facing Error + Human Takeover 契约（TypeScript + JSON）",
+    "summary": "Agent-facing 错误返回与人工接管状态机契约",
+    "source": "BOOST-02 §2 模板 2",
+    "snippets": [
+      {
+        "language": "ts",
+        "code": "export type TakeoverState =\n  | \"none\"\n  | \"requested\"\n  | \"waiting_human\"\n  | \"human_active\"\n  | \"returned\"\n  | \"cancelled\"\n  | \"expired\";\n\nexport type AgentErrorCode =\n  | \"IFRAME_NOT_READY\"\n  | \"STALE_SNAPSHOT\"\n  | \"PERMISSION_REQUIRED\"\n  | \"RATE_LIMITED\"\n  | \"SIDE_EFFECT_BLOCKED\"\n  | \"HUMAN_TAKEOVER_REQUIRED\"\n  | \"STATE_CONFLICT\"\n  | \"UNKNOWN\";\n\nexport interface AgentFacingError {\n  ok: false;\n  code: AgentErrorCode;\n  message_for_agent: string;\n  retryable: boolean;\n  retry_after_ms?: number;\n  failed_action: {\n    tool: string;\n    operation: string;\n    args_hash: string;\n  };\n  observed_state: {\n    snapshot_id?: string;\n    page_url?: string;\n    visible_refs?: string[];\n    state_version: number;\n  };\n  allowed_next_actions: Array<\n    | \"refresh_snapshot\"\n    | \"wait\"\n    | \"retry_same_action\"\n    | \"change_locator\"\n    | \"request_takeover\"\n    | \"abort\"\n  >;\n  human_required: boolean;\n  takeover_state: TakeoverState;\n  trace_id: string;\n}\n\nexport interface TakeoverRequest {\n  request_id: string;\n  task_id: string;\n  reason_code: \"OTP\" | \"PAYMENT\" | \"CAPTCHA\" | \"AMBIGUOUS_INTENT\" | \"POLICY\";\n  reason_for_human: string;\n  requested_scope: \"single_action\" | \"page\" | \"task\";\n  blocked_effect: string;\n  evidence: { snapshot_id: string; screenshot_ref?: string; trace_id: string };\n  expires_at: string;\n  state: \"requested\" | \"waiting_human\";\n}\n\nexport interface TakeoverResult {\n  request_id: string;\n  state: \"returned\" | \"cancelled\" | \"expired\";\n  human_action: \"approved\" | \"rejected\" | \"edited\" | \"none\";\n  result_snapshot_id?: string;\n  decision_note?: string;\n  actor_id?: string;\n  completed_at: string;\n}"
+      },
+      {
+        "language": "text",
+        "code": "requested -> waiting_human -> human_active -> returned\n                                  |\\-> cancelled\nwaiting_human -> expired"
+      },
+      {
+        "language": "json",
+        "code": "{\n  \"ok\": false,\n  \"code\": \"HUMAN_TAKEOVER_REQUIRED\",\n  \"message_for_agent\": \"支付确认需要持卡人完成一次人工确认。不要重试支付。请求 takeover 后等待 returned 状态。\",\n  \"retryable\": false,\n  \"failed_action\": {\"tool\": \"ego-browser\", \"operation\": \"submit_payment\", \"args_hash\": \"sha256:...\"},\n  \"observed_state\": {\"snapshot_id\": \"snap_1842_09\", \"page_url\": \"staging.example.test/checkout\", \"visible_refs\": [\"payment.confirm\"], \"state_version\": 17},\n  \"allowed_next_actions\": [\"request_takeover\", \"abort\"],\n  \"human_required\": true,\n  \"takeover_state\": \"waiting_human\",\n  \"trace_id\": \"trace_01JX9K8W2R\"\n}"
+      }
+    ]
+  },
+  {
+    "id": "T03",
+    "name": "模板 3｜多 Agent 生产网关背压与人工审批门禁（YAML）",
+    "summary": "多 Agent 网关背压、路由、资源冻结与人工审批 YAML",
+    "source": "BOOST-02 §2 模板 3",
+    "snippets": [
+      {
+        "language": "yaml",
+        "code": "apiVersion: agent.platform/v1\nkind: ProductionGatewayPolicy\nmetadata:\n  name: guarded-agent-runtime\n  policy_version: \"2026-12-26.1\"\n  owner: platform-sre\nspec:\n  routing:\n    default_model: \"provider/fast-general@pinned\"\n    routes:\n      - name: classify\n        when: { task_class: [classification, metadata_lookup], risk: [low] }\n        model: \"provider/cheap-fast@pinned\"\n        max_tokens: 4096\n      - name: implementation\n        when: { task_class: [coding, refactor], risk: [low, medium] }\n        model: \"provider/code-strong@pinned\"\n        max_tokens: 16384\n      - name: high_risk_review\n        when: { task_class: [security, payment, migration, privacy], risk: [high, critical] }\n        model: \"provider/reasoning-strong@pinned\"\n        max_tokens: 24576\n        require_independent_reviewer: true\n    fallback:\n      allowed: true\n      max_hops: 1\n      must_record: [requested_model, resolved_model, provider, reason, trace_id]\n      silent_downgrade: false\n  resources:\n    global:\n      max_running_agents: 8\n      max_running_subagents: 12\n      max_recursive_depth: 2\n      cpu_millicores: 12000\n      memory_mb: 24576\n      queue_limit: 32\n    per_tenant:\n      max_running_agents: 4\n      max_queue: 12\n      cpu_millicores: 6000\n      memory_mb: 12288\n    leases:\n      default_seconds: 900\n      max_seconds: 3600\n      renew_requires_heartbeat: true\n    backpressure:\n      on_cpu_pct: 75\n      on_memory_pct: 80\n      action: [admit_read_only, freeze_low_priority, preserve_primary]\n      freeze_order: [batch, exploratory, low_priority]\n      resume: fifo_by_priority\n      resume_requires: [resource_ok, lease_valid, parent_alive]\n  isolation:\n    tenant_boundary: hard\n    workspace: one_worktree_per_task\n    browser_profile: one_profile_per_principal\n    filesystem:\n      allow: [repo_read, task_worktree, /tmp/task-scratch]\n      deny: [credentials, host_home, other_worktrees, production_mounts]\n    network:\n      egress: allowlist\n      log_dns: true\n      block_private_ranges: true\n    credentials:\n      source: secret-manager\n      ttl_seconds: 600\n      scope_by: [tenant_id, task_id, tool_id]\n      rotate_after_use: true\n      revoke_on: [takeover_cancelled, task_expired, policy_violation]\n  context_handoff:\n    required_sections: [goal, verified_facts, constraints, changes, tests, open_questions, sources]\n    sanitize: [raw_transcript, private_system_fields, expired_credentials, unsupported_tool_args]\n    target_ack:\n      required: true\n      must_return: [understood_goal, constraints, missing_context]\n  approvals:\n    rules:\n      - name: write_production\n        when: { effect: [production_write, deploy] }\n        require: [human_approval, change_ticket, rollback_plan]\n      - name: external_side_effect\n        when: { effect: [send_email, purchase, publish, permission_change] }\n        require: [human_approval, scoped_preview]\n      - name: high_risk_pr\n        when: { risk: [high, critical] }\n        require: [independent_review, impacted_tests, human_approval]\n      - name: low_risk_pr\n        when: { risk: [low] }\n        require: [ci_green, review_evidence, audit_log]\n        auto_merge: false\n    timeout_action: deny_and_preserve_state\n    audit_fields: [approval_id, actor_id, decision, evidence_refs, decided_at, rollback_ref]\n  observability:\n    required_trace_fields:\n      - trace_id\n      - task_id\n      - tenant_id\n      - requested_model\n      - resolved_model\n      - provider\n      - route_reason\n      - queue_wait_ms\n      - resource_snapshot\n      - tool_calls\n      - approval_events\n      - result_status\n    retention_days: 90"
+      }
+    ]
+  },
+  {
+    "id": "T04",
+    "name": "模板 4｜企业文档 Context 清洗与元数据切块规范",
+    "summary": "企业文档解析、权限过滤、切块与来源回链规范",
+    "source": "BOOST-02 §2 模板 4",
+    "snippets": [
+      {
+        "language": "yaml",
+        "code": "document_context_policy:\n  version: \"1.0\"\n  source_contract:\n    accepted_types: [pdf, docx, xlsx, xls, pptx, ofd, png, jpg, zip]\n    max_file_bytes: 524288000\n    require_sha256: true\n    retain_original: true\n  parse:\n    detect_mime: true\n    ocr:\n      enabled: true\n      preserve_page_coordinates: true\n      preserve_handwriting_confidence: true\n    layout:\n      keep_headings: true\n      keep_lists: true\n      keep_tables: true\n      merge_cross_page_tables: true\n      remove_repeated_headers: true\n      remove_footer_noise: true\n      preserve_stamp_regions: true\n  normalize:\n    unicode: NFC\n    whitespace: collapse_repeated_spaces\n    never_remove: [amounts, dates, account_ids, negation, units, table_headers]\n    redact_before_embedding: [personal_id, secret, access_token]\n    redaction_log: required\n  chunk:\n    strategy: hierarchical_semantic_then_token_fallback\n    target_tokens: 512\n    max_tokens: 900\n    overlap_tokens: 96\n    keep_parent: true\n    table_policy: one_row_or_semantic_group\n    include_context_prefix: [doc_title, section_path, effective_date]\n  metadata_required:\n    - doc_id\n    - version_id\n    - source_hash\n    - tenant_id\n    - acl\n    - classification\n    - doc_title\n    - section_path\n    - element_id\n    - parent_id\n    - chunk_id\n    - page_start\n    - page_end\n    - bbox\n    - table_id\n    - entity_ids\n    - keywords\n    - effective_from\n    - effective_to\n    - parser_version\n    - embedding_model\n    - provenance\n  retrieval:\n    pre_filter_acl: true\n    channels: [bm25, keyword, entity, vector, parent, graph, temporal]\n    rerank: true\n    return_parent_context: true\n    require_source_locator: true\n    deny_if_acl_missing: true\n  execution:\n    modes: [answer_only, suggest, workflow_allowed, human_required]\n    default_mode: answer_only\n    workflow_allowed_requires: [acl_pass, source_locator, confidence_threshold, rule_match]\n    human_required_for: [payment, contract_commitment, legal_interpretation, regulated_report, irreversible_write]"
+      },
+      {
+        "language": "json",
+        "code": "{\n  \"chunk_id\": \"doc_1842:v7:p12:e44:c02\",\n  \"text\": \"文档：供应商合同 v7\\n章节：付款条款 > 逾期付款\\n……\",\n  \"parent_id\": \"doc_1842:v7:section:payment\",\n  \"source\": {\n    \"doc_id\": \"doc_1842\",\n    \"version_id\": \"v7\",\n    \"source_hash\": \"sha256:...\",\n    \"page_start\": 12,\n    \"page_end\": 13,\n    \"bbox\": [[72, 146, 524, 680]],\n    \"element_ids\": [\"e44\", \"e45\"],\n    \"table_id\": null\n  },\n  \"semantics\": {\n    \"doc_title\": \"供应商合同\",\n    \"section_path\": [\"付款条款\", \"逾期付款\"],\n    \"entities\": [\"supplier:acme\", \"contract:1842\"],\n    \"keywords\": [\"付款\", \"逾期\", \"违约金\"],\n    \"effective_from\": \"2026-01-01\",\n    \"effective_to\": null\n  },\n  \"security\": {\n    \"tenant_id\": \"acme\",\n    \"classification\": \"confidential\",\n    \"acl\": {\"groups\": [\"procurement\", \"legal\"], \"users\": []},\n    \"purpose\": [\"contract_review\", \"payment_workflow\"]\n  },\n  \"quality\": {\n    \"parser_version\": \"xparse@pinned\",\n    \"ocr_confidence\": 0.97,\n    \"structure_confidence\": 0.91,\n    \"provenance\": \"exact_text\",\n    \"embedding_model\": \"embedding-model@pinned\"\n  }\n}"
+      }
+    ]
+  },
+  {
+    "id": "T05",
+    "name": "模板 5｜多模型互审 + SOC 2 风险分层 Code Review Agent Prompt 与规则",
+    "summary": "多模型互审 Prompt、REVIEW.md 规则与风险分层",
+    "source": "BOOST-02 §2 模板 5",
+    "snippets": [
+      {
+        "language": "text",
+        "code": "你是 Review Agent。你的任务是验证实现是否正确、是否覆盖原始需求、是否引入隐性产品/业务/架构决策，以及受影响运行路径是否有证据。\n\n输入必须包含：\n- 原始需求与验收条件\n- PR 描述、全部 PR 评论和最新共识\n- 完整 diff、变更文件上下文、调用方、测试、历史和 blame\n- REVIEW.md、AGENTS.md、仓库检查、风险分类和合规控制映射\n\n执行顺序：\n1. 先复述目标、禁止做的事和验收条件。发现上下文缺口时停止并标记 NEED_CONTEXT。\n2. 建立变更影响图：入口、调用方、数据表、权限边界、外部副作用、受影响测试与运行场景。\n3. 对每个候选问题找最小反例。说明复现输入、触发路径、频率估计、影响、证据定位和修复副作用。\n4. 单独列出 AI 代做的隐性决策：产品规则、体验取舍、架构复杂化、状态路径、默认值、失败策略和数据保留。\n5. 判断需求语义是否漂移。代码实现 B 而原始需求是 A，即使测试通过，也必须升级人审。\n6. 用 severity、confidence、evidence_strength、author_likely_to_fix 四个维度排序，不按评论数量排序。\n7. 输出验证计划。静态测试不足时，把 diff 影响映射到沙盒场景，保留环境、账号、日志、trace 和失败回链。\n8. 对高风险变更，要求独立空白 Session 的第二模型复审。去重后重合问题是候选加权项，不能直接多数票合并。\n9. 最终把实现细节交给自动化，把产品、业务、架构、意图、合规和不可逆副作用上浮给人。\n\n禁止：\n- 只凭代码风格发 blocker\n- 只看 diff 不看调用方、历史、需求和评论\n- 把测试通过写成需求正确\n- 把模型自报的严重级别写成事实\n- 自动批准高风险、权限、付款、迁移、隐私和生产写入\n- 在无法运行环境时声称运行时验证通过"
+      },
+      {
+        "language": "markdown",
+        "code": "# Review rules v1.4\n\n## 证据与噪音\n- [ ] 每条 blocker 必须有可复现输入、调用路径、证据定位和反例分析。\n- [ ] 只有风格偏好、无影响的重构建议降级为 note。\n- [ ] 同一问题连续两轮未收敛，停止自动循环并转人工。\n\n## 需求与隐性决策\n- [ ] 对照原始需求、PR 描述、全部评论和最新共识。\n- [ ] 列出 Agent 代做的产品、业务、体验、架构和默认值决策。\n- [ ] 购物车、优惠、计费、权限和状态机必须说明规则来源。\n\n## 安全与合规\n- [ ] 权限、密钥、个人数据、外发、生产写入和迁移至少为 High。\n- [ ] SOC 2 控制项要映射到组织自己的控制编号、证据和责任人，不能用模型结论代替审计。\n- [ ] 高风险项必须人工确认，审批 ID、操作者、时间、证据和回滚点写入审计日志。\n\n## 多模型互审\n- [ ] 每个模型使用独立空白 Session 和同一版本规则。\n- [ ] 先归一化问题，再去重、统计重合、让主模型找反例，最后人工裁决语义项。\n- [ ] 模型意见一致只能提高候选优先级，不能直接触发合并。\n\n## 运行时验证\n- [ ] 按 diff 影响范围生成沙盒场景。\n- [ ] 沙盒记录镜像、依赖、账号、输入、日志、trace、截图和清理结果。\n- [ ] 未运行场景标记 UNVERIFIED，不能写成 PASS。"
+      }
+    ]
+  },
+  {
+    "id": "T06",
+    "name": "模板 6｜Agent 评测与运行时沙盒回归 Checklist",
+    "summary": "Agent 身份、记忆、资源、接管、评测、沙盒和发布门禁 Checklist",
+    "source": "BOOST-02 §2 模板 6",
+    "snippets": [
+      {
+        "language": "markdown",
+        "code": "# Agent production evaluation checklist v1.0\n\n## A. 身份、范围和数据\n- [ ] task_id、tenant_id、principal_id、workspace_id 已绑定。\n- [ ] Agent、模型、工具、Skill、规则和依赖版本已锁定。\n- [ ] 测试账号是隔离、最小权限、可撤销和可清理的。\n- [ ] 测试数据含正常、边界、过期、冲突、越权和恶意输入。\n\n## B. 记忆与 Context\n- [ ] 事件时间与记录时间分开记录。\n- [ ] 记忆含来源、版本、owner、ACL、confidence 和 validity。\n- [ ] 过期事实不会默认注入，但可以从变更链追溯。\n- [ ] 文档 chunk 能回到页码、元素、表格、版本和原文 hash。\n- [ ] 无权限查询没有文本泄露和存在性泄露。\n\n## C. 任务路由和资源\n- [ ] 记录 requested_model 与 resolved_model，包含 provider 和 fallback chain。\n- [ ] CPU、内存、并发、队列、递归深度、租约和冻结恢复可观测。\n- [ ] 主任务在子 Agent 资源耗尽时仍能保存状态并恢复。\n- [ ] 超预算、超时、模型不可用和工具错误都返回可解释错误。\n\n## D. Agent-facing 工具与人工接管\n- [ ] 每个工具返回 schema 版本、trace_id、snapshot/state_version。\n- [ ] 错误包含 retryable、allowed_next_actions 和 human_required。\n- [ ] 人工接管期间 Agent 写操作完全暂停。\n- [ ] OTP、支付、CAPTCHA、权限和歧义意图进入 takeover 状态机。\n- [ ] 接管结束、取消或超时后清理临时权限和页面状态。\n\n## E. Code Review 评测\n- [ ] 评测集包含真实缺陷、误报、需求漂移、隐性决策和回归样例。\n- [ ] 记录 precision、recall、采纳率、回归率、修复轮数、停止原因和成本。\n- [ ] 多模型在独立 Session 运行，结果完成去重、重合加权和主模型反例复核。\n- [ ] 高风险意见由人确认，模型多数票不能直接合并。\n- [ ] 规则文件、需求、PR 全部讨论和最新共识都在输入中。\n\n## F. 运行时沙盒\n- [ ] 根据 diff 影响图选择受影响场景，而不是只跑静态单测。\n- [ ] 关键路径至少覆盖登录、权限、表单、付款/写入和错误恢复（按业务适用）。\n- [ ] 浏览器、GPU、手机、外部 API 等缺失能力显式标记 UNVERIFIED。\n- [ ] 保留镜像 digest、依赖锁、输入 fixture、日志、截图、trace 和失败回链。\n- [ ] 账号、文件、浏览器 profile、队列和外部副作用已在 teardown 清理。\n\n## G. 发布门禁\n- [ ] Low/Medium/High/Critical 风险分类有证据和责任人。\n- [ ] 合规控制映射到组织自己的控制编号和证据库。\n- [ ] 生产写入、外发、权限变更、迁移和不可逆动作均有 approval_id。\n- [ ] 可回滚点、回滚命令和回滚演练结果已保存。\n- [ ] 最终报告区分 PASS、FAIL、UNVERIFIED、BLOCKED，禁止将未验证写成通过。"
+      }
+    ]
+  }
+]

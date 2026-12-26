@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 760" role="img" aria-label="Archer Agent 浏览器 Space + Skill + Takeover 契约">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#667085" />
+    </marker>
+  </defs>
+  <title id="title">Archer Agent 浏览器 Space + Skill + Takeover 契约</title>
+  <desc id="desc">浏览器同时服务人和 Agent，Space 隔离状态，Skill 保持薄入口，Takeover 在高风险动作前锁定人工。</desc>
+  <rect x="0" y="0" width="920" height="760" rx="0" fill="#fbfaf7" stroke="#e7e3da" stroke-width="0" />
+  <text x="42" y="35" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#0b5bd3">
+    <tspan x="42" dy="0">掘金大会 v3 · 视觉化学习手册</tspan>
+  </text>
+  <text x="42" y="70" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="25" font-weight="800" text-anchor="start" fill="#0f1729">
+    <tspan x="42" dy="0">Archer Agent 浏览器 Space + </tspan>
+    <tspan x="42" dy="33.75">Skill + Takeover 契约</tspan>
+  </text>
+  <text x="42" y="131" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#667085">
+    <tspan x="42" dy="0">浏览器同时服务人和 Agent，Space 隔离状态，Skill 保持薄入口</tspan>
+    <tspan x="42" dy="18.900000000000002">，Takeover 在高风险动作前锁定人工。</tspan>
+  </text>
+  <line x1="42" y1="152" x2="878" y2="152" stroke="#e7e3da" stroke-width="1" fill="none" stroke-linecap="round" />
+  <rect x="55" y="210" width="160" height="85" rx="16" fill="#eef5ff" stroke="#1e80ff" stroke-width="1.6" />
+  <text x="135.0" y="238" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#0f1729">
+    <tspan x="135.0" dy="0">Human Space</tspan>
+  </text>
+  <text x="135.0" y="263" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#39404f">
+    <tspan x="135.0" dy="0">观察 / 介入</tspan>
+  </text>
+  <rect x="55" y="390" width="160" height="85" rx="16" fill="#f3f0ff" stroke="#6b4fd8" stroke-width="1.6" />
+  <text x="135.0" y="418" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#0f1729">
+    <tspan x="135.0" dy="0">Task Space</tspan>
+  </text>
+  <text x="135.0" y="443" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#39404f">
+    <tspan x="135.0" dy="0">后台执行</tspan>
+  </text>
+  <rect x="280" y="285" width="175" height="105" rx="16" fill="#e8f7fa" stroke="#0f7490" stroke-width="1.6" />
+  <text x="367.5" y="313" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#0f1729">
+    <tspan x="367.5" dy="0">Chromium</tspan>
+  </text>
+  <text x="367.5" y="338" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#39404f">
+    <tspan x="367.5" dy="0">Browser 本体</tspan>
+  </text>
+  <rect x="500" y="190" width="150" height="85" rx="16" fill="#fff6e6" stroke="#b86b00" stroke-width="1.6" />
+  <text x="575.0" y="218" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#0f1729">
+    <tspan x="575.0" dy="0">Skill</tspan>
+  </text>
+  <text x="575.0" y="243" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#39404f">
+    <tspan x="575.0" dy="0">薄入口</tspan>
+  </text>
+  <rect x="500" y="330" width="150" height="85" rx="16" fill="#f3f0ff" stroke="#6b4fd8" stroke-width="1.6" />
+  <text x="575.0" y="358" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#0f1729">
+    <tspan x="575.0" dy="0">SDK</tspan>
+  </text>
+  <text x="575.0" y="383" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#39404f">
+    <tspan x="575.0" dy="0">稳定原语</tspan>
+  </text>
+  <rect x="500" y="470" width="150" height="85" rx="16" fill="#ecf8f2" stroke="#12805c" stroke-width="1.6" />
+  <text x="575.0" y="498" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#0f1729">
+    <tspan x="575.0" dy="0">Snapshot</tspan>
+  </text>
+  <text x="575.0" y="523" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#39404f">
+    <tspan x="575.0" dy="0">结构化状态</tspan>
+  </text>
+  <rect x="720" y="300" width="150" height="110" rx="16" fill="#eef5ff" stroke="#1e80ff" stroke-width="1.6" />
+  <text x="795.0" y="328" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#0f1729">
+    <tspan x="795.0" dy="0">Agent Loop</tspan>
+  </text>
+  <text x="795.0" y="353" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#39404f">
+    <tspan x="795.0" dy="0">observe → act</tspan>
+    <tspan x="795.0" dy="17.55">error → retry</tspan>
+  </text>
+  <line x1="215" y1="250" x2="280" y2="315" stroke="#1e80ff" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <line x1="215" y1="430" x2="280" y2="360" stroke="#6b4fd8" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <line x1="455" y1="325" x2="720" y2="350" stroke="#0f7490" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <line x1="575" y1="275" x2="575" y2="330" stroke="#b86b00" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <line x1="650" y1="372" x2="720" y2="372" stroke="#6b4fd8" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <line x1="455" y1="345" x2="500" y2="510" stroke="#12805c" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <line x1="650" y1="510" x2="720" y2="395" stroke="#12805c" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <rect x="690" y="520" width="190" height="92" rx="16" fill="#fff6e6" stroke="#b86b00" stroke-width="1.6" />
+  <text x="785" y="549" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="800" text-anchor="middle" fill="#b86b00">
+    <tspan x="785" dy="0">Takeover Gate</tspan>
+  </text>
+  <text x="785" y="579" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="13" font-weight="500" text-anchor="middle" fill="#39404f">
+    <tspan x="785" dy="0">human_active 时</tspan>
+    <tspan x="785" dy="17.55">Agent 写入暂停</tspan>
+  </text>
+  <path d="M 795 410 L 795 520" stroke="#b86b00" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <path d="M 690 566 C 600 620 420 620 200 440" stroke="#b86b00" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" marker-end="url(#arrow)" />
+  <rect x="85" y="635" width="750" height="50" rx="18" fill="#ffffff" stroke="#d8d2c5" stroke-width="1" />
+  <text x="460" y="666" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#39404f">
+    <tspan x="460" dy="0">Snapshot = 可定位节点 + iframe 边界 + </tspan>
+    <tspan x="460" dy="18.900000000000002">viewport 信息，而不只是一张截图。</tspan>
+  </text>
+</svg>

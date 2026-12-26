@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 690" role="img" aria-label="ElloMeta 空间计算资产复用管线">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#667085" />
+    </marker>
+  </defs>
+  <title id="title">ElloMeta 空间计算资产复用管线</title>
+  <desc id="desc">一次 XR 项目沉淀为可扫描、可重建、可复用、可扩展的数字资产管线。</desc>
+  <rect x="0" y="0" width="920" height="690" rx="0" fill="#fbfaf7" stroke="#e7e3da" stroke-width="0" />
+  <text x="42" y="35" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#0b5bd3">
+    <tspan x="42" dy="0">掘金大会 v3 · 视觉化学习手册</tspan>
+  </text>
+  <text x="42" y="70" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="25" font-weight="800" text-anchor="start" fill="#0f1729">
+    <tspan x="42" dy="0">ElloMeta 空间计算资产复用管线</tspan>
+  </text>
+  <text x="42" y="100" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#667085">
+    <tspan x="42" dy="0">一次 XR 项目沉淀为可扫描、可重建、可复用、可扩展的数字资产管线。</tspan>
+  </text>
+  <line x1="42" y1="121" x2="878" y2="121" stroke="#e7e3da" stroke-width="1" fill="none" stroke-linecap="round" />
+  <rect x="48" y="230" width="148" height="140" rx="17" fill="#eef5ff" stroke="#1e80ff" stroke-width="1.5" />
+  <text x="122" y="264" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#0f1729">
+    <tspan x="122" dy="0">采集</tspan>
+  </text>
+  <text x="122" y="305" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#39404f">
+    <tspan x="122" dy="0">PBR 扫描</tspan>
+    <tspan x="122" dy="18.900000000000002">空间重建</tspan>
+  </text>
+  <circle cx="122" cy="348" r="5" fill="#1e80ff" stroke="#e7e3da" stroke-width="0" />
+  <line x1="196" y1="300" x2="214" y2="300" stroke="#1e80ff" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <rect x="222" y="230" width="148" height="140" rx="17" fill="#f3f0ff" stroke="#6b4fd8" stroke-width="1.5" />
+  <text x="296" y="264" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#0f1729">
+    <tspan x="296" dy="0">资产库</tspan>
+  </text>
+  <text x="296" y="305" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#39404f">
+    <tspan x="296" dy="0">数字孪生</tspan>
+    <tspan x="296" dy="18.900000000000002">材质 / 结构</tspan>
+  </text>
+  <circle cx="296" cy="348" r="5" fill="#6b4fd8" stroke="#e7e3da" stroke-width="0" />
+  <line x1="370" y1="300" x2="388" y2="300" stroke="#6b4fd8" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <rect x="396" y="230" width="148" height="140" rx="17" fill="#fff6e6" stroke="#b86b00" stroke-width="1.5" />
+  <text x="470" y="264" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#0f1729">
+    <tspan x="470" dy="0">叙事层</tspan>
+  </text>
+  <text x="470" y="305" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#39404f">
+    <tspan x="470" dy="0">AIGC 内容</tspan>
+    <tspan x="470" dy="18.900000000000002">互动脚本</tspan>
+  </text>
+  <circle cx="470" cy="348" r="5" fill="#b86b00" stroke="#e7e3da" stroke-width="0" />
+  <line x1="544" y1="300" x2="562" y2="300" stroke="#b86b00" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <rect x="570" y="230" width="148" height="140" rx="17" fill="#e8f7fa" stroke="#0f7490" stroke-width="1.5" />
+  <text x="644" y="264" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#0f1729">
+    <tspan x="644" dy="0">场景复用</tspan>
+  </text>
+  <text x="644" y="305" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#39404f">
+    <tspan x="644" dy="0">VR / AR / MR</tspan>
+    <tspan x="644" dy="18.900000000000002">教育 / 文旅</tspan>
+  </text>
+  <circle cx="644" cy="348" r="5" fill="#0f7490" stroke="#e7e3da" stroke-width="0" />
+  <line x1="718" y1="300" x2="736" y2="300" stroke="#0f7490" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <rect x="744" y="230" width="148" height="140" rx="17" fill="#ecf8f2" stroke="#12805c" stroke-width="1.5" />
+  <text x="818" y="264" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#0f1729">
+    <tspan x="818" dy="0">业务动作</tspan>
+  </text>
+  <text x="818" y="305" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#39404f">
+    <tspan x="818" dy="0">展览、培训</tspan>
+    <tspan x="818" dy="18.900000000000002">工业与 FMCG</tspan>
+  </text>
+  <circle cx="818" cy="348" r="5" fill="#12805c" stroke="#e7e3da" stroke-width="0" />
+  <rect x="92" y="440" width="736" height="104" rx="18" fill="#ffffff" stroke="#e7e3da" stroke-width="1.2" />
+  <text x="115" y="470" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#0f1729">
+    <tspan x="115" dy="0">资产复用的三次增益</tspan>
+  </text>
+  <circle cx="130" cy="512" r="9" fill="#1e80ff" stroke="#e7e3da" stroke-width="0" />
+  <text x="148" y="508" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#1e80ff">
+    <tspan x="148" dy="0">同一资产</tspan>
+  </text>
+  <text x="148" y="530" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#667085">
+    <tspan x="148" dy="0">换空间与设备</tspan>
+  </text>
+  <circle cx="350" cy="512" r="9" fill="#b86b00" stroke="#e7e3da" stroke-width="0" />
+  <text x="368" y="508" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#b86b00">
+    <tspan x="368" dy="0">同一叙事</tspan>
+  </text>
+  <text x="368" y="530" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#667085">
+    <tspan x="368" dy="0">换受众与任务</tspan>
+  </text>
+  <circle cx="570" cy="512" r="9" fill="#12805c" stroke="#e7e3da" stroke-width="0" />
+  <text x="588" y="508" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#12805c">
+    <tspan x="588" dy="0">同一数据</tspan>
+  </text>
+  <text x="588" y="530" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#667085">
+    <tspan x="588" dy="0">回收行为反馈</tspan>
+  </text>
+  <path d="M 790 300 C 855 300 855 585 460 585 C 120 585 65 530 65 370" stroke="#d8d2c5" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#arrow)" />
+  <text x="460" y="622" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#39404f">
+    <tspan x="460" dy="0">沉浸体验只有接上业务动作，才会从项目变成资产。</tspan>
+  </text>
+</svg>

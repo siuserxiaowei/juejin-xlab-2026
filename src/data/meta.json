@@ -1,0 +1,12 @@
+{
+  "version": "2026-12-27.v3",
+  "sopCount": 80,
+  "resourceCount": 152,
+  "templateCount": 6,
+  "questionCount": 35,
+  "blindspotCount": 25,
+  "easterEggCount": 18,
+  "errataCount": 128,
+  "replayCount": 5,
+  "evidencePolicy": "现场原话、公开资料、工程推演与待补证信息分层；R4 增长场保持截图/接口缺口标记"
+}

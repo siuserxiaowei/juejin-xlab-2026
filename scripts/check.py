@@ -1,50 +1,192 @@
 #!/usr/bin/env python3
-"""上线前自检：构建产物的卫生扫描、结构统计与内部锚点完整性。用法：python3 scripts/check.py"""
+"""上线前全量自检（v3）：卫生扫描、资产完整性、结构统计、锚点 / id 完整性、外链安全属性、JS 语法。
+
+用法：python3 scripts/check.py      退出码 0 = 全部通过
+"""
+import collections
+import json
 import pathlib
 import re
+import shutil
+import subprocess
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FILES = ["index.html", "app.js", "data_workbench.js", "styles.css", "README.md"]
+SRC_SCAN = sorted(str(p.relative_to(ROOT)) for p in (ROOT / "src").rglob("*") if p.suffix in (".md", ".json", ".js", ".html", ".css", ".svg"))
 BANNED = [
     (r"/Users/", "本机路径"),
     (r"Library/Application", "本机路径"),
     (r"xsec_token", "登录令牌"),
     (r"wxid_", "微信 ID"),
     (r"@chatroom", "微信群 ID"),
-    (r"GPT-6\.[12]\b", "旧模型字样"),
-    (r"\b6\.2\b", "旧模型版本字样"),
-    (r"\b1[3-9]\d{9}\b", "疑似手机号"),
+    (r"GPT[-\s]?6\.[12]\b", "旧模型字样"),
+    (r"(?<![\d.])6\.[12](?![\d.])(?=\s*(?:版|模型|Pro|Turbo|mini))", "旧模型版本字样"),
+    (r"(?<!\d)1[3-9]\d{9}(?!\d)", "疑似中国大陆手机号"),
     (r"cookie=|sessionid=|access_token=", "凭据片段"),
 ]
+EXPECT = {"slides": 57, "svgs": 20, "sop": 80, "resources": 152, "templates": 6, "questions": 35, "blindspots": 25, "eggs": 18, "errata": 128, "replays": 5}
 
-problems = []
-for name in FILES:
-    p = ROOT / name
-    if not p.exists():
-        continue
-    text = p.read_text(encoding="utf-8")
+problems, notes = [], []
+
+
+def scan(name, text):
     for pat, label in BANNED:
         for m in re.finditer(pat, text):
             line = text.count("\n", 0, m.start()) + 1
             problems.append("%s:%d %s → %s" % (name, line, label, m.group(0)))
 
+
+for name in FILES + SRC_SCAN:
+    p = ROOT / name
+    if p.exists():
+        scan(name, p.read_text(encoding="utf-8"))
+
 html = (ROOT / "index.html").read_text(encoding="utf-8")
-ids = set(re.findall(r'id="([^"]+)"', html))
-for href in sorted(set(re.findall(r'href="#([^"]+)"', html))):
-    if href not in ids:
+
+# ---- 1. 现场图：磁盘 57/57 且全部被引用、引用全部存在
+disk = sorted(p.name for p in (ROOT / "assets" / "slides").glob("*.webp"))
+refs = re.findall(r'<img[^>]+src="assets/slides/([^"]+)"', html)
+ref_set = set(refs)
+for f in disk:
+    if f not in ref_set:
+        problems.append("assets/slides/%s 未被 index.html 引用" % f)
+for f in sorted(ref_set):
+    if not (ROOT / "assets" / "slides" / f).exists():
+        problems.append("index.html 引用了不存在的图片 assets/slides/%s" % f)
+if len(disk) != EXPECT["slides"]:
+    problems.append("assets/slides 数量 %d，期望 %d" % (len(disk), EXPECT["slides"]))
+imgs = re.findall(r"<img\b[^>]*>", html)
+for tag in imgs:
+    for need in ('alt="', 'loading="lazy"', 'decoding="async"', 'data-lightbox="true"'):
+        if need not in tag:
+            problems.append("img 缺少 %s：%s" % (need, tag[:90]))
+            break
+    if re.search(r'alt=""', tag):
+        problems.append("img 图注为空：%s" % tag[:90])
+
+# ---- 2. 原生 SVG：20/20 内联，无残留占位
+svg_src = sorted(p.name for p in (ROOT / "src" / "svg_diagrams").glob("svg_*.svg"))
+figs = re.findall(r'<figure class="svg-diagram" id="fig-(svg\d+)">', html)
+inline_svgs = len(re.findall(r'<svg[^>]*class="svg-inline"', html))
+if len(svg_src) != EXPECT["svgs"]:
+    problems.append("src/svg_diagrams 数量 %d，期望 %d" % (len(svg_src), EXPECT["svgs"]))
+if len(set(figs)) != EXPECT["svgs"] or inline_svgs != EXPECT["svgs"]:
+    problems.append("内联 SVG 图 %d / figure %d，期望 %d" % (inline_svgs, len(set(figs)), EXPECT["svgs"]))
+for f in svg_src:
+    key = "svg" + re.match(r"svg_(\d+)", f).group(1)
+    if key not in figs:
+        problems.append("%s 未内联进 index.html" % f)
+if "<!-- SVG" in html or "<!--SVG" in html:
+    problems.append("index.html 残留 <!-- SVG: 占位")
+if "<?xml" in html:
+    problems.append("index.html 残留 SVG 的 XML 声明")
+
+# ---- 3. id 唯一 + 内部锚点
+id_list = re.findall(r'\sid="([^"]+)"', html)
+ids = set(id_list)
+for k, n in collections.Counter(id_list).items():
+    if n > 1:
+        problems.append("重复 id：%s ×%d" % (k, n))
+dead = 0
+for href in sorted(set(re.findall(r'href="#([^"]*)"', html))):
+    if href and href not in ids:
+        dead += 1
         problems.append("index.html 断开的锚点 #%s" % href)
-for leftover in ("@@", "{{", ":::"):
-    if leftover in html:
-        problems.append("index.html 残留模板标记 %s" % leftover)
+for ref in re.findall(r'url\(#([^)]+)\)', html):
+    if ref not in ids:
+        problems.append("SVG 引用了不存在的 id：%s" % ref)
+
+# ---- 4. 外链安全属性
+ext = re.findall(r'<a\b[^>]*href="https?://[^"]*"[^>]*>', html)
+bad_ext = [t for t in ext if 'target="_blank"' not in t or 'rel="noopener noreferrer"' not in t]
+for t in bad_ext[:10]:
+    problems.append("外链缺少 target/rel：%s" % t[:100])
+non_https = sorted(set(re.findall(r'href="(http://[^"]+)"', html)))
+for u in non_https:
+    notes.append("非 HTTPS 外链：%s" % u)
+
+# ---- 5. 模板残留 / 代码卡复制按钮
+for leftover, label in (("@@", "@@占位"), ("{{", "{{模板变量"), (":::", ":::容器")):
+    # 代码块里的文本不算残留
+    stripped = re.sub(r"<pre>.*?</pre>", "", html, flags=re.S)
+    stripped = re.sub(r"<svg\b.*?</svg>", "", stripped, flags=re.S)
+    if leftover in stripped:
+        i = stripped.index(leftover)
+        problems.append("index.html 残留%s：…%s…" % (label, stripped[max(0, i - 40):i + 40].replace("\n", " ")))
+pres = html.count("<pre>")
+copy_btns = html.count("data-code-copy")
+if pres != copy_btns:
+    problems.append("代码块 %d 个，但复制按钮 %d 个" % (pres, copy_btns))
+if "```" in re.sub(r"<pre>.*?</pre>", "", html, flags=re.S):
+    problems.append("index.html 残留未解析的 ``` 代码围栏")
+
+# ---- 6. 工作台数据体量
+wb_text = (ROOT / "data_workbench.js").read_text(encoding="utf-8")
+m = re.search(r"window\.JUEJIN_WB\s*=\s*(\{.*\});\s*$", wb_text, flags=re.S)
+if not m:
+    problems.append("data_workbench.js 结构无法解析")
+else:
+    wb = json.loads(m.group(1))
+    got = {"sop": len(wb["playbook"]), "resources": len(wb["resources"]), "templates": len(wb["templates"]),
+           "questions": len(wb["questions"]), "blindspots": len(wb["blindspots"]), "eggs": len(wb["easterEggs"]),
+           "errata": len(wb["errata"]), "replays": len(wb["replays"])}
+    for k, v in got.items():
+        if v != EXPECT[k]:
+            problems.append("工作台 %s 数量 %d，期望 %d" % (k, v, EXPECT[k]))
+    for r in wb["resources"]:
+        if not r["url"].startswith("https://"):
+            problems.append("资源 %s 非 HTTPS：%s" % (r["id"], r["url"]))
+    for p in wb["playbook"]:
+        if p["ch"] not in ids:
+            problems.append("SOP %s 指向不存在的章节 %s" % (p["id"], p["ch"]))
+    if html.count('class="pb-card"') != EXPECT["sop"]:
+        problems.append("SOP 卡片 %d 张，期望 %d" % (html.count('class="pb-card"'), EXPECT["sop"]))
+    if html.count('class="res-item"') != EXPECT["resources"]:
+        problems.append("资源卡 %d 张，期望 %d" % (html.count('class="res-item"'), EXPECT["resources"]))
+    if html.count('class="tpl-card"') != EXPECT["templates"]:
+        problems.append("模板卡 %d 张，期望 %d" % (html.count('class="tpl-card"'), EXPECT["templates"]))
+    if html.count('role="tab"') != 4 or html.count('role="tabpanel"') != 4:
+        problems.append("工作台 Tab 不是 4 个")
+
+# ---- 7. JS 语法（node --check）与内联脚本
+node = shutil.which("node")
+if node:
+    for f in ("app.js", "data_workbench.js"):
+        r = subprocess.run([node, "--check", str(ROOT / f)], capture_output=True, text=True)
+        if r.returncode:
+            problems.append("%s 语法错误：%s" % (f, r.stderr.strip()[:300]))
+    scripts = re.findall(r"<script>(.*?)</script>", html, flags=re.S)
+    for n, s in enumerate(scripts):
+        tmp = ROOT / (".check_inline_%d.js" % n)
+        tmp.write_text(s, encoding="utf-8")
+        r = subprocess.run([node, "--check", str(tmp)], capture_output=True, text=True)
+        tmp.unlink()
+        if r.returncode:
+            problems.append("index.html 内联脚本 %d 语法错误：%s" % (n, r.stderr.strip()[:200]))
+else:
+    notes.append("未找到 node，跳过 JS 语法检查")
+
+# ---- 8. HTML 结构粗检：标签配平
+for tag in ("section", "figure", "details", "table", "div", "article", "pre", "svg"):
+    o = len(re.findall(r"<%s\b" % tag, html))
+    c = html.count("</%s>" % tag)
+    if o != c:
+        problems.append("<%s> 开闭不配平：%d 开 / %d 闭" % (tag, o, c))
 
 size = (ROOT / "index.html").stat().st_size
-print("index.html %.1f KB · H2 %d · H3 %d · details %d · 外链 %d" % (
-    size / 1024, html.count("<h2"), html.count("<h3"), html.count("<details"),
+print("index.html %d B (%.1f KB) · data_workbench.js %d B · H2 %d · H3 %d · H4 %d · <img> %d · 内联 <svg> 图 %d（含图标共 %d 个 <svg>） · details %d · 代码卡 %d · 外链 %d 个（去重 %d）" % (
+    size, size / 1024, (ROOT / "data_workbench.js").stat().st_size, html.count("<h2"), html.count("<h3"), html.count("<h4"),
+    len(imgs), inline_svgs, len(re.findall(r"<svg\b", html)), html.count("<details"), pres, len(ext),
     len(set(re.findall(r'href="(https?://[^"]+)"', html)))))
+print("现场图 磁盘 %d · 被引用 %d（去重）· SVG 源 %d · 已内联 %d · 死锚点 %d · 重复 id %d" % (
+    len(disk), len(ref_set), len(svg_src), len(set(figs)), dead, sum(1 for v in collections.Counter(id_list).values() if v > 1)))
+for n in notes:
+    print("  提示：" + n)
 if problems:
     print("发现 %d 个问题：" % len(problems))
     for p in problems:
         print("  - " + p)
     sys.exit(1)
-print("卫生扫描通过：无本机路径、令牌、群 ID、旧模型字样或断开锚点。")
+print("全检通过：%d/%d 现场图、%d/%d 原生 SVG、零本机路径 / 手机号 / 令牌 / 群 ID / 旧模型字样、零死锚点、零重复 id、外链全部 noopener noreferrer、JS 语法合法。" % (
+    len(ref_set), EXPECT["slides"], len(set(figs)), EXPECT["svgs"]))

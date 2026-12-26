@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 720" role="img" aria-label="OPC 14 天冷启动路径">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#667085" />
+    </marker>
+  </defs>
+  <title id="title">OPC 14 天冷启动路径</title>
+  <desc id="desc">两周内先做单一任务闭环，再用真实用户复测、收费问题和维护债务决定是否扩张。</desc>
+  <rect x="0" y="0" width="920" height="720" rx="0" fill="#fbfaf7" stroke="#e7e3da" stroke-width="0" />
+  <text x="42" y="35" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#0b5bd3">
+    <tspan x="42" dy="0">掘金大会 v3 · 视觉化学习手册</tspan>
+  </text>
+  <text x="42" y="70" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="25" font-weight="800" text-anchor="start" fill="#0f1729">
+    <tspan x="42" dy="0">OPC 14 天冷启动路径</tspan>
+  </text>
+  <text x="42" y="100" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#667085">
+    <tspan x="42" dy="0">两周内先做单一任务闭环，再用真实用户复测、收费问题和维护债务决定是否扩张。</tspan>
+  </text>
+  <line x1="42" y1="121" x2="878" y2="121" stroke="#e7e3da" stroke-width="1" fill="none" stroke-linecap="round" />
+  <rect x="48" y="220" width="120" height="178" rx="16" fill="#ffffff" stroke="#1e80ff" stroke-width="1.6" />
+  <text x="108" y="252" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="800" text-anchor="middle" fill="#1e80ff">
+    <tspan x="108" dy="0">D1–2</tspan>
+  </text>
+  <text x="108" y="286" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#0f1729">
+    <tspan x="108" dy="0">选一个真实任务</tspan>
+  </text>
+  <text x="108" y="335" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="500" text-anchor="middle" fill="#39404f">
+    <tspan x="108" dy="0">用户原话</tspan>
+    <tspan x="108" dy="16.200000000000003">成功条件</tspan>
+  </text>
+  <line x1="168" y1="305" x2="188" y2="305" stroke="#1e80ff" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <rect x="190" y="220" width="120" height="178" rx="16" fill="#ffffff" stroke="#6b4fd8" stroke-width="1.6" />
+  <text x="250" y="252" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="800" text-anchor="middle" fill="#6b4fd8">
+    <tspan x="250" dy="0">D3–4</tspan>
+  </text>
+  <text x="250" y="286" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#0f1729">
+    <tspan x="250" dy="0">做最小原型</tspan>
+  </text>
+  <text x="250" y="335" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="500" text-anchor="middle" fill="#39404f">
+    <tspan x="250" dy="0">单 Agent</tspan>
+    <tspan x="250" dy="16.200000000000003">可截图</tspan>
+  </text>
+  <line x1="310" y1="305" x2="330" y2="305" stroke="#6b4fd8" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <rect x="332" y="220" width="120" height="178" rx="16" fill="#ffffff" stroke="#0f7490" stroke-width="1.6" />
+  <text x="392" y="252" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="800" text-anchor="middle" fill="#0f7490">
+    <tspan x="392" dy="0">D5–7</tspan>
+  </text>
+  <text x="392" y="286" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#0f1729">
+    <tspan x="392" dy="0">现场复测</tspan>
+  </text>
+  <text x="392" y="335" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="500" text-anchor="middle" fill="#39404f">
+    <tspan x="392" dy="0">反例、回归</tspan>
+    <tspan x="392" dy="16.200000000000003">删酷功能</tspan>
+  </text>
+  <line x1="452" y1="305" x2="472" y2="305" stroke="#0f7490" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <rect x="474" y="220" width="120" height="178" rx="16" fill="#ffffff" stroke="#b86b00" stroke-width="1.6" />
+  <text x="534" y="252" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="800" text-anchor="middle" fill="#b86b00">
+    <tspan x="534" dy="0">D8–10</tspan>
+  </text>
+  <text x="534" y="286" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#0f1729">
+    <tspan x="534" dy="0">找首批用户</tspan>
+  </text>
+  <text x="534" y="335" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="500" text-anchor="middle" fill="#39404f">
+    <tspan x="534" dy="0">熟人之外</tspan>
+    <tspan x="534" dy="16.200000000000003">真实任务</tspan>
+  </text>
+  <line x1="594" y1="305" x2="614" y2="305" stroke="#b86b00" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <rect x="616" y="220" width="120" height="178" rx="16" fill="#ffffff" stroke="#12805c" stroke-width="1.6" />
+  <text x="676" y="252" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="800" text-anchor="middle" fill="#12805c">
+    <tspan x="676" dy="0">D11–12</tspan>
+  </text>
+  <text x="676" y="286" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#0f1729">
+    <tspan x="676" dy="0">收费验证</tspan>
+  </text>
+  <text x="676" y="335" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="500" text-anchor="middle" fill="#39404f">
+    <tspan x="676" dy="0">购买意愿</tspan>
+    <tspan x="676" dy="16.200000000000003">价格 / 信任</tspan>
+  </text>
+  <line x1="736" y1="305" x2="756" y2="305" stroke="#12805c" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <rect x="758" y="220" width="120" height="178" rx="16" fill="#ffffff" stroke="#c2412d" stroke-width="1.6" />
+  <text x="818" y="252" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="800" text-anchor="middle" fill="#c2412d">
+    <tspan x="818" dy="0">D13–14</tspan>
+  </text>
+  <text x="818" y="286" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#0f1729">
+    <tspan x="818" dy="0">发布门禁</tspan>
+  </text>
+  <text x="818" y="335" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="500" text-anchor="middle" fill="#39404f">
+    <tspan x="818" dy="0">隐私、真机</tspan>
+    <tspan x="818" dy="16.200000000000003">商店审核</tspan>
+  </text>
+  <rect x="75" y="470" width="770" height="120" rx="18" fill="#ffffff" stroke="#e7e3da" stroke-width="1.2" />
+  <text x="100" y="505" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#0f1729">
+    <tspan x="100" dy="0">每天都要留下三种证据</tspan>
+  </text>
+  <circle cx="125" cy="553" r="8" fill="#1e80ff" stroke="#e7e3da" stroke-width="0" />
+  <text x="143" y="549" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#1e80ff">
+    <tspan x="143" dy="0">任务结果</tspan>
+  </text>
+  <text x="143" y="571" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#667085">
+    <tspan x="143" dy="0">是否完成真实目标</tspan>
+  </text>
+  <circle cx="355" cy="553" r="8" fill="#b86b00" stroke="#e7e3da" stroke-width="0" />
+  <text x="373" y="549" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#b86b00">
+    <tspan x="373" dy="0">用户选择</tspan>
+  </text>
+  <text x="373" y="571" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#667085">
+    <tspan x="373" dy="0">是否愿意继续 / 购买</tspan>
+  </text>
+  <circle cx="585" cy="553" r="8" fill="#c2412d" stroke="#e7e3da" stroke-width="0" />
+  <text x="603" y="549" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#c2412d">
+    <tspan x="603" dy="0">维护债务</tspan>
+  </text>
+  <text x="603" y="571" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#667085">
+    <tspan x="603" dy="0">客服、退款、审核</tspan>
+  </text>
+</svg>

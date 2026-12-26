@@ -1,68 +1,770 @@
 [
- {"asr": "宋运珍 / 宋玉珍 / 宋丽珍", "fix": "宋蕴真", "scene": "主论坛", "note": "字节跳动开发者社区产品运营负责人；字形以官方议程为准"},
- {"asr": "张志强", "fix": "张治强", "scene": "主论坛", "note": "深圳市龙华数据有限公司党委副书记、总经理"},
- {"asr": "周琦 / 笨", "fix": "周琪（Ben）", "scene": "圆桌", "note": "锦秋基金董事总经理（议程口径）；基金官网职务栏写「投资人」"},
- {"asr": "王子如", "fix": "王自如", "scene": "圆桌", "note": "议程头衔「AI 领域创业者」，ZEALER 创始人为历史身份"},
- {"asr": "老曼 / 老外 / 少儿派", "fix": "老麦 / 少数派", "scene": "圆桌", "note": "老麦是花名，本人长文写明不姓麦"},
- {"asr": "Ziller / z", "fix": "ZEALER", "scene": "圆桌", "note": "王自如 2012 年创办的科技测评媒体"},
- {"asr": "SSPI.me / ssspai.com", "fix": "sspai.me → sspai.com", "scene": "圆桌", "note": "少数派三年后用 5000 元买回 .com 域名"},
- {"asr": "大税理论 / 大社理论", "fix": "大睡理论", "scene": "圆桌", "note": "「AI 进步太快，不如先养好身体」的网络说法"},
- {"asr": "Grabbot / Grokbot / GraphPad / growbot", "fix": "「龙虾」的后继个人助理产品（待核）", "scene": "圆桌", "note": "王自如举例 personal agent 被产品公司打磨成完整体，具体指哪款未定"},
- {"asr": "Clawcode / Claw code / clo code", "fix": "Claude Code", "scene": "圆桌 / Agent", "note": "编程 Agent，常与 Codex、Antigravity 并列比较"},
- {"asr": "Elomata / Alomita / ellowword", "fix": "ElloMeta XR Studio", "scene": "主论坛", "note": "石乐欧的工作室；ellowword 为早期 Hello World 概念的转写"},
- {"asr": "头衔 / x二", "fix": "头显 / XR", "scene": "主论坛", "note": "Vision Pro、Pico 等头戴显示设备"},
- {"asr": "高斯破建", "fix": "高斯泼溅（3D Gaussian Splatting）", "scene": "主论坛", "note": "石乐欧判断的下一个空间内容突破口"},
- {"asr": "Movie / Moby / Mumi / MUMMY / Mubit / 木米 / 乌密", "fix": "MoonBit", "scene": "主论坛", "note": "中文公司名月比特科技"},
- {"asr": "OPPO 5.5 / OPUS 5.5", "fix": "Claude Opus 5.5", "scene": "主论坛", "note": "张宏波认为的能力分水岭（约国庆前后）"},
- {"asr": "真理 / 真体 / 真理友好", "fix": "智能体 / 智能体友好", "scene": "主论坛", "note": "MoonBit 定位「为智能体设计的通用编程语言」"},
- {"asr": "Go 已有 43000 多个库", "fix": "MoonBit 已有 43000 多个包", "scene": "主论坛", "note": "00:41:31 处 ASR 把 MoonBit 识别成 Go，00:50:30 处口径一致"},
- {"asr": "Okamo", "fix": "OCaml", "scene": "主论坛", "note": "Rust 第一版编译器用 OCaml 写成"},
- {"asr": "Glean", "fix": "Gleam", "scene": "主论坛", "note": "瑞士学者论文中与 MoonBit 对比的低语料语言"},
- {"asr": "Warp semi / Web Assembly", "fix": "WebAssembly（Wasm）", "scene": "主论坛", "note": "MoonBit 语言级沙箱依托的虚拟机"},
- {"asr": "SMM / SMU 硬件加速", "fix": "SIMD 硬件加速", "scene": "主论坛", "note": "加解压等算法性能接近 C"},
- {"asr": "Cock", "fix": "Coq（形式化验证 C 编译器移植）", "scene": "主论坛", "note": "口述把 Coq 生态迁移到 MoonBit，得到完全形式化验证的 C 编译器"},
- {"asr": "BANG / CLOUDCODE / Onserving", "fix": "Bun / Claude Code / Anthropic", "scene": "主论坛", "note": "Bun 运行时 11 天从 Zig 迁到 Rust 的案例"},
- {"asr": "Vessel", "fix": "Vercel", "scene": "主论坛", "note": "迁移到 Cloudflare 的例子"},
- {"asr": "Build 123D / K KICAD", "fix": "Build123d / KiCad", "scene": "主论坛", "note": "一晚移植到浏览器的 CAD 与 PCB 软件"},
- {"asr": "Rustdesk / MumiDesk", "fix": "RustDesk / MoonBit 定制版远程桌面", "scene": "主论坛", "note": "两天做出的个人定制版"},
- {"asr": "a级来 / 头肯 / 偷肯", "fix": "AGI / Token", "scene": "主论坛", "note": "PDF 第三方转写常见近音"},
- {"asr": "AI 分罪类 / AI 分类", "fix": "AI-friendly 改造", "scene": "主论坛", "note": "宋蕴真：字节内部把飞书 lark CLI 等工具改成面向 Agent"},
- {"asr": "英拉 / 英法", "fix": "infra（基础设施）", "scene": "主论坛", "note": "做模型和 infra 的人处在兴奋期"},
- {"asr": "跟随 AI", "fix": "端侧 AI", "scene": "主论坛", "note": "电力革命中小型电机的类比"},
- {"asr": "外支注意力", "fix": "外置注意力", "scene": "主论坛", "note": "宋蕴真提出的增量消费假说"},
- {"asr": "西土掘金 / 系统学生", "fix": "稀土掘金", "scene": "主论坛", "note": "主办方"},
- {"asr": "TRA E 专场 o PC / TARE", "fix": "TRAE OPC Code to Business", "scene": "报幕 / 官方页", "note": "官方前端合作方字段也误拼为 TARE"},
- {"asr": "beautiful the world", "fix": "Build for the World", "scene": "报幕", "note": "出海分会场全称「Build for the World — 如何为全球创造」"},
- {"asr": "艺人公司 / a人公司", "fix": "一人公司（OPC）", "scene": "报幕", "note": "One Person Company"},
- {"asr": "波克开放麦", "fix": "播客开放麦", "scene": "报幕", "note": "全天四场，朱峰总主持"},
- {"asr": "TRADE 活动", "fix": "TRAE 活动", "scene": "圆桌", "note": "周琪：从人人都是产品经理到人人都是开发者"},
- {"asr": "new cop auto", "fix": "Auto（长期运行 loop 的小型规范）", "scene": "Agent · 古思为", "note": "前缀名称待核，不扩写成正式产品名"},
- {"asr": "look / long run / 路虎 / 骆驼", "fix": "loop / long-running loop", "scene": "Agent · 古思为", "note": "语境稳定"},
- {"asr": "honey / honors / hans / 哈尼斯 / 哈哈", "fix": "harness", "scene": "Agent", "note": "Agent 运行外壳；个别处可能混入内部项目名"},
- {"asr": "麦塔丽塔字段", "fix": "metadata 字段", "scene": "Agent · 古思为", "note": "人和机器都能读懂的元数据"},
- {"asr": "PR baby sitter / PPR babysitter", "fix": "PR babysitter", "scene": "Agent · 古思为", "note": "看护 CI 队列的 Agent"},
- {"asr": "Jason l / Vector BM20 / cyber", "fix": "JSONL / BM25 / (open)Cypher", "scene": "Agent · 古思为", "note": "上下文数据库能力描述"},
- {"asr": "knowledge mam", "fix": "Nowledge Mem", "scene": "Agent · 古思为", "note": "Nowledge Labs 的团队记忆产品"},
- {"asr": "EGO brother / ego light / eagle light / EGOLET", "fix": "ego(lite)", "scene": "Agent · Archer", "note": "人和 Agent 共用的浏览器"},
- {"asr": "bross use / browser youth / broster use", "fix": "browser use", "scene": "Agent · Archer", "note": "浏览器自动化赛道"},
- {"asr": "play right / pay right / pro right", "fix": "Playwright", "scene": "Agent · Archer", "note": "只借鉴语法，底层 SDK 自研"},
- {"asr": "node JS / nova GS / V八 / C加加", "fix": "Node.js / V8 / C++", "scene": "Agent · Archer", "note": "sidecar 执行模型生成的 JS"},
- {"asr": "CDB 通道 / comment 内核", "fix": "CDP 通道 / Chromium 内核", "scene": "Agent · Archer", "note": "CDP 只作 fallback"},
- {"asr": "code act / minus / cloud flair", "fix": "CodeAct / Manus / Cloudflare", "scene": "Agent · Archer", "note": "Cloudflare 后来提出 code mode"},
- {"asr": "RPI / luck CLI", "fix": "RPA / Lark CLI（候选）", "scene": "Agent · Archer", "note": "CLI 覆盖不到的后台操作交给浏览器"},
- {"asr": "root agent / root one / 刘意", "fix": "Router Agents / RouterOne / 尤毅", "scene": "Agent · 尤毅", "note": "模型路由与多 Agent 平台"},
- {"asr": "安全的 / 安静的（指代 agent）", "fix": "agent / sub-agent", "scene": "Agent · 尤毅", "note": "全段高频近音，不是「安全」的意思"},
- {"asr": "绘画", "fix": "会话（session）", "scene": "Agent · 尤毅", "note": "跨引擎会话交接"},
- {"asr": "HMHHMAC", "fix": "HMAC 类等长替换（候选）", "scene": "Agent · 尤毅", "note": "只说明密钥保护思路，不代表实现细节"},
- {"asr": "work body", "fix": "WorkBuddy", "scene": "Agent", "note": "国内办公 Agent 产品"},
- {"asr": "Text In / taxi", "fix": "TextIn", "scene": "Agent · 柳宣泽", "note": "合合信息企业文档解析产品"},
- {"asr": "dot flow", "fix": "DocFlow（候选）", "scene": "Agent · 柳宣泽", "note": "合合信息公开资料中的流程编排产品"},
- {"asr": "reg / 哈里斯 agent", "fix": "RAG / Harness Agent", "scene": "Agent · 柳宣泽", "note": "568 题对比口径"},
- {"asr": "黑地尔 / header / 黑底", "fix": "HeyDeer", "scene": "Agent · 李子骅", "note": "李子骅创办的 Code Review Agent 产品"},
- {"asr": "call review / co review", "fix": "code review", "scene": "Agent · 李子骅", "note": "高频近音"},
- {"asr": "position", "fix": "precision", "scene": "Agent · 李子骅", "note": "与 recall 成对出现的评测指标"},
- {"asr": "work through / walk through", "fix": "walk-through", "scene": "Agent · 李子骅", "note": "列出 PR 中隐性决策的功能"},
- {"asr": "gay lab 的 M2", "fix": "GitLab 的 MR", "scene": "Agent · 李子骅", "note": "合并请求"},
- {"asr": "云迹灵犀", "fix": "珠海云途觉晓科技有限公司（云途觉晓）", "scene": "TRAE · 宋鑫", "note": "聚合页错误抽取；官方议程与南方日报互证"},
- {"asr": "Iterx CLI / Iterx A1", "fix": "词元开物 IterxAI 开源 CLI / 桌面雕刻机", "scene": "TRAE · 鹿诚龙", "note": "VibeHardware 案例"}
+  {
+    "asr": "宋运珍 / 宋玉珍 / 宋丽珍",
+    "fix": "宋蕴真",
+    "scene": "主论坛",
+    "note": "字节跳动开发者社区产品运营负责人；字形以官方议程为准"
+  },
+  {
+    "asr": "张志强",
+    "fix": "张治强",
+    "scene": "主论坛",
+    "note": "深圳市龙华数据有限公司党委副书记、总经理"
+  },
+  {
+    "asr": "周琦 / 笨",
+    "fix": "周琪（Ben）",
+    "scene": "圆桌",
+    "note": "锦秋基金董事总经理（议程口径）；基金官网职务栏写「投资人」"
+  },
+  {
+    "asr": "王子如",
+    "fix": "王自如",
+    "scene": "圆桌",
+    "note": "议程头衔「AI 领域创业者」，ZEALER 创始人为历史身份"
+  },
+  {
+    "asr": "老曼 / 老外 / 少儿派",
+    "fix": "老麦 / 少数派",
+    "scene": "圆桌",
+    "note": "老麦是花名，本人长文写明不姓麦"
+  },
+  {
+    "asr": "Ziller / z",
+    "fix": "ZEALER",
+    "scene": "圆桌",
+    "note": "王自如 2012 年创办的科技测评媒体"
+  },
+  {
+    "asr": "SSPI.me / ssspai.com",
+    "fix": "sspai.me → sspai.com",
+    "scene": "圆桌",
+    "note": "少数派三年后用 5000 元买回 .com 域名"
+  },
+  {
+    "asr": "大税理论 / 大社理论",
+    "fix": "大睡理论",
+    "scene": "圆桌",
+    "note": "「AI 进步太快，不如先养好身体」的网络说法"
+  },
+  {
+    "asr": "Grabbot / Grokbot / GraphPad / growbot",
+    "fix": "「龙虾」的后继个人助理产品（待核）",
+    "scene": "圆桌",
+    "note": "王自如举例 personal agent 被产品公司打磨成完整体，具体指哪款未定"
+  },
+  {
+    "asr": "Clawcode / Claw code / clo code",
+    "fix": "编程 Agent",
+    "scene": "圆桌 / Agent",
+    "note": "编程 Agent，常与 编程 Agent、其他编程 Agent 并列比较"
+  },
+  {
+    "asr": "Elomata / Alomita / ellowword",
+    "fix": "ElloMeta XR Studio",
+    "scene": "主论坛",
+    "note": "石乐欧的工作室；ellowword 为早期 Hello World 概念的转写"
+  },
+  {
+    "asr": "头衔 / x二",
+    "fix": "头显 / XR",
+    "scene": "主论坛",
+    "note": "Vision Pro、Pico 等头戴显示设备"
+  },
+  {
+    "asr": "高斯破建",
+    "fix": "高斯泼溅（3D Gaussian Splatting）",
+    "scene": "主论坛",
+    "note": "石乐欧判断的下一个空间内容突破口"
+  },
+  {
+    "asr": "Movie / Moby / Mumi / MUMMY / Mubit / 木米 / 乌密",
+    "fix": "MoonBit",
+    "scene": "主论坛",
+    "note": "中文公司名月比特科技"
+  },
+  {
+    "asr": "OPPO 5.5 / 近音词",
+    "fix": "前沿模型",
+    "scene": "主论坛",
+    "note": "张宏波认为的能力分水岭（约国庆前后）"
+  },
+  {
+    "asr": "真理 / 真体 / 真理友好",
+    "fix": "智能体 / 智能体友好",
+    "scene": "主论坛",
+    "note": "MoonBit 定位「为智能体设计的通用编程语言」"
+  },
+  {
+    "asr": "Go 已有 43000 多个库",
+    "fix": "MoonBit 已有 43000 多个包",
+    "scene": "主论坛",
+    "note": "00:41:31 处 ASR 把 MoonBit 识别成 Go，00:50:30 处口径一致"
+  },
+  {
+    "asr": "Okamo",
+    "fix": "OCaml",
+    "scene": "主论坛",
+    "note": "Rust 第一版编译器用 OCaml 写成"
+  },
+  {
+    "asr": "Glean",
+    "fix": "Gleam",
+    "scene": "主论坛",
+    "note": "瑞士学者论文中与 MoonBit 对比的低语料语言"
+  },
+  {
+    "asr": "Warp semi / Web Assembly",
+    "fix": "WebAssembly（Wasm）",
+    "scene": "主论坛",
+    "note": "MoonBit 语言级沙箱依托的虚拟机"
+  },
+  {
+    "asr": "SMM / SMU 硬件加速",
+    "fix": "SIMD 硬件加速",
+    "scene": "主论坛",
+    "note": "加解压等算法性能接近 C"
+  },
+  {
+    "asr": "Cock",
+    "fix": "Coq（形式化验证 C 编译器移植）",
+    "scene": "主论坛",
+    "note": "口述把 Coq 生态迁移到 MoonBit，得到完全形式化验证的 C 编译器"
+  },
+  {
+    "asr": "BANG / CLOUDCODE / Onserving",
+    "fix": "Bun / 编程 Agent / 模型厂商",
+    "scene": "主论坛",
+    "note": "Bun 运行时 11 天从 Zig 迁到 Rust 的案例"
+  },
+  {
+    "asr": "Vessel",
+    "fix": "Vercel",
+    "scene": "主论坛",
+    "note": "迁移到 Cloudflare 的例子"
+  },
+  {
+    "asr": "Build 123D / K KICAD",
+    "fix": "Build123d / KiCad",
+    "scene": "主论坛",
+    "note": "一晚移植到浏览器的 CAD 与 PCB 软件"
+  },
+  {
+    "asr": "Rustdesk / MumiDesk",
+    "fix": "RustDesk / MoonBit 定制版远程桌面",
+    "scene": "主论坛",
+    "note": "两天做出的个人定制版"
+  },
+  {
+    "asr": "a级来 / 头肯 / 偷肯",
+    "fix": "AGI / Token",
+    "scene": "主论坛",
+    "note": "PDF 第三方转写常见近音"
+  },
+  {
+    "asr": "AI 分罪类 / AI 分类",
+    "fix": "AI-friendly 改造",
+    "scene": "主论坛",
+    "note": "宋蕴真：字节内部把飞书 lark CLI 等工具改成面向 Agent"
+  },
+  {
+    "asr": "英拉 / 英法",
+    "fix": "infra（基础设施）",
+    "scene": "主论坛",
+    "note": "做模型和 infra 的人处在兴奋期"
+  },
+  {
+    "asr": "跟随 AI",
+    "fix": "端侧 AI",
+    "scene": "主论坛",
+    "note": "电力革命中小型电机的类比"
+  },
+  {
+    "asr": "外支注意力",
+    "fix": "外置注意力",
+    "scene": "主论坛",
+    "note": "宋蕴真提出的增量消费假说"
+  },
+  {
+    "asr": "西土掘金 / 系统学生",
+    "fix": "稀土掘金",
+    "scene": "主论坛",
+    "note": "主办方"
+  },
+  {
+    "asr": "TRA E 专场 o PC / TARE",
+    "fix": "TRAE OPC Code to Business",
+    "scene": "报幕 / 官方页",
+    "note": "官方前端合作方字段也误拼为 TARE"
+  },
+  {
+    "asr": "beautiful the world",
+    "fix": "Build for the World",
+    "scene": "报幕",
+    "note": "出海分会场全称「Build for the World — 如何为全球创造」"
+  },
+  {
+    "asr": "艺人公司 / a人公司",
+    "fix": "一人公司（OPC）",
+    "scene": "报幕",
+    "note": "One Person Company"
+  },
+  {
+    "asr": "波克开放麦",
+    "fix": "播客开放麦",
+    "scene": "报幕",
+    "note": "全天四场，朱峰总主持"
+  },
+  {
+    "asr": "TRADE 活动",
+    "fix": "TRAE 活动",
+    "scene": "圆桌",
+    "note": "周琪：从人人都是产品经理到人人都是开发者"
+  },
+  {
+    "asr": "new cop auto",
+    "fix": "Auto（长期运行 loop 的小型规范）",
+    "scene": "Agent · 古思为",
+    "note": "前缀名称待核，不扩写成正式产品名"
+  },
+  {
+    "asr": "look / long run / 路虎 / 骆驼",
+    "fix": "loop / long-running loop",
+    "scene": "Agent · 古思为",
+    "note": "语境稳定"
+  },
+  {
+    "asr": "honey / honors / hans / 哈尼斯 / 哈哈",
+    "fix": "harness",
+    "scene": "Agent",
+    "note": "Agent 运行外壳；个别处可能混入内部项目名"
+  },
+  {
+    "asr": "麦塔丽塔字段",
+    "fix": "metadata 字段",
+    "scene": "Agent · 古思为",
+    "note": "人和机器都能读懂的元数据"
+  },
+  {
+    "asr": "PR baby sitter / PPR babysitter",
+    "fix": "PR babysitter",
+    "scene": "Agent · 古思为",
+    "note": "看护 CI 队列的 Agent"
+  },
+  {
+    "asr": "Jason l / Vector BM20 / cyber",
+    "fix": "JSONL / BM25 / (open)Cypher",
+    "scene": "Agent · 古思为",
+    "note": "上下文数据库能力描述"
+  },
+  {
+    "asr": "knowledge mam",
+    "fix": "Nowledge Mem",
+    "scene": "Agent · 古思为",
+    "note": "Nowledge Labs 的团队记忆产品"
+  },
+  {
+    "asr": "EGO brother / ego light / eagle light / EGOLET",
+    "fix": "ego(lite)",
+    "scene": "Agent · Archer",
+    "note": "人和 Agent 共用的浏览器"
+  },
+  {
+    "asr": "bross use / browser youth / broster use",
+    "fix": "browser use",
+    "scene": "Agent · Archer",
+    "note": "浏览器自动化赛道"
+  },
+  {
+    "asr": "play right / pay right / pro right",
+    "fix": "Playwright",
+    "scene": "Agent · Archer",
+    "note": "只借鉴语法，底层 SDK 自研"
+  },
+  {
+    "asr": "node JS / nova GS / V八 / C加加",
+    "fix": "Node.js / V8 / C++",
+    "scene": "Agent · Archer",
+    "note": "sidecar 执行模型生成的 JS"
+  },
+  {
+    "asr": "CDB 通道 / comment 内核",
+    "fix": "CDP 通道 / Chromium 内核",
+    "scene": "Agent · Archer",
+    "note": "CDP 只作 fallback"
+  },
+  {
+    "asr": "code act / minus / cloud flair",
+    "fix": "CodeAct / Manus / Cloudflare",
+    "scene": "Agent · Archer",
+    "note": "Cloudflare 后来提出 code mode"
+  },
+  {
+    "asr": "RPI / luck CLI",
+    "fix": "RPA / Lark CLI（候选）",
+    "scene": "Agent · Archer",
+    "note": "CLI 覆盖不到的后台操作交给浏览器"
+  },
+  {
+    "asr": "root agent / root one / 刘意",
+    "fix": "Router Agents / RouterOne / 尤毅",
+    "scene": "Agent · 尤毅",
+    "note": "模型路由与多 Agent 平台"
+  },
+  {
+    "asr": "安全的 / 安静的（指代 agent）",
+    "fix": "agent / sub-agent",
+    "scene": "Agent · 尤毅",
+    "note": "全段高频近音，不是「安全」的意思"
+  },
+  {
+    "asr": "绘画",
+    "fix": "会话（session）",
+    "scene": "Agent · 尤毅",
+    "note": "跨引擎会话交接"
+  },
+  {
+    "asr": "HMHHMAC",
+    "fix": "HMAC 类等长替换（候选）",
+    "scene": "Agent · 尤毅",
+    "note": "只说明密钥保护思路，不代表实现细节"
+  },
+  {
+    "asr": "work body",
+    "fix": "WorkBuddy",
+    "scene": "Agent",
+    "note": "国内办公 Agent 产品"
+  },
+  {
+    "asr": "Text In / taxi",
+    "fix": "TextIn",
+    "scene": "Agent · 柳宣泽",
+    "note": "合合信息企业文档解析产品"
+  },
+  {
+    "asr": "dot flow",
+    "fix": "DocFlow（候选）",
+    "scene": "Agent · 柳宣泽",
+    "note": "合合信息公开资料中的流程编排产品"
+  },
+  {
+    "asr": "reg / 哈里斯 agent",
+    "fix": "RAG / Harness Agent",
+    "scene": "Agent · 柳宣泽",
+    "note": "568 题对比口径"
+  },
+  {
+    "asr": "黑地尔 / header / 黑底",
+    "fix": "HeyDeer",
+    "scene": "Agent · 李子骅",
+    "note": "李子骅创办的 Code Review Agent 产品"
+  },
+  {
+    "asr": "call review / co review",
+    "fix": "code review",
+    "scene": "Agent · 李子骅",
+    "note": "高频近音"
+  },
+  {
+    "asr": "position",
+    "fix": "precision",
+    "scene": "Agent · 李子骅",
+    "note": "与 recall 成对出现的评测指标"
+  },
+  {
+    "asr": "work through / walk through",
+    "fix": "walk-through",
+    "scene": "Agent · 李子骅",
+    "note": "列出 PR 中隐性决策的功能"
+  },
+  {
+    "asr": "gay lab 的 M2",
+    "fix": "GitLab 的 MR",
+    "scene": "Agent · 李子骅",
+    "note": "合并请求"
+  },
+  {
+    "asr": "云迹灵犀",
+    "fix": "珠海云途觉晓科技有限公司（云途觉晓）",
+    "scene": "TRAE · 宋鑫",
+    "note": "聚合页错误抽取；官方议程与南方日报互证"
+  },
+  {
+    "asr": "Iterx CLI / Iterx A1",
+    "fix": "词元开物 IterxAI 开源 CLI / 桌面雕刻机",
+    "scene": "TRAE · 鹿诚龙",
+    "note": "VibeHardware 案例"
+  },
+  {
+    "asr": "李子华、子华、子化",
+    "fix": "李子骅",
+    "scene": "Agent · R2",
+    "note": "姓名按议程核字形，引用原话时可保留 ASR 形态并注明规范化。"
+  },
+  {
+    "asr": "柳轩泽、和和信息",
+    "fix": "柳宣泽、合合信息",
+    "scene": "Agent · R2",
+    "note": "姓名与公司按议程核对。"
+  },
+  {
+    "asr": "尤易、游总、友谊、越野",
+    "fix": "尤毅",
+    "scene": "Agent · R2",
+    "note": "只作议程规范名，不能声称现场清晰自报。"
+  },
+  {
+    "asr": "Ego Light、EgoLite、Eagle Lite",
+    "fix": "Ego(lite)",
+    "scene": "Agent · R2",
+    "note": "品牌规范候选，待原音/公开资料复核。"
+  },
+  {
+    "asr": "Citro Labs",
+    "fix": "Citro Labs（待核）",
+    "scene": "Agent · R2",
+    "note": "只保留音轨写法，不擅自换成其他公司名。"
+  },
+  {
+    "asr": "黑deer、黑地儿、黑Deer",
+    "fix": "HeyDeer",
+    "scene": "Agent · R2",
+    "note": "产品语境和议程支持，正文统一英文品牌。"
+  },
+  {
+    "asr": "Core Review、Core Reveal",
+    "fix": "Code Review / AI Code Review",
+    "scene": "Agent · R2",
+    "note": "由持续代码审查语境支持。"
+  },
+  {
+    "asr": "Cloud Code、Codecode",
+    "fix": "编程 Agent（候选）",
+    "scene": "Agent · R2",
+    "note": "与 编程 Agent 并列时可作候选，保留回听提示。"
+  },
+  {
+    "asr": "NewCorp Auto",
+    "fix": "NewCorp Auto",
+    "scene": "Agent · R2",
+    "note": "讲者在长期 loop 语境中直接使用，大小写按此写。"
+  },
+  {
+    "asr": "Dactor、doctor",
+    "fix": "Doctor（项目名候选）",
+    "scene": "Agent · R2",
+    "note": "项目正式拼写待复核。"
+  },
+  {
+    "asr": "howdb、how DB",
+    "fix": "HowDB/howdb（待核）",
+    "scene": "Agent · R2",
+    "note": "只记录上下文数据库方向，不补正式仓库名。"
+  },
+  {
+    "asr": "Hardness/Hannes/harmony",
+    "fix": "harness",
+    "scene": "Agent · R2",
+    "note": "仅在通用 Agent 技术语境规范化，疑似项目名时不替换。"
+  },
+  {
+    "asr": "Harness Adapter",
+    "fix": "Harness Adapter",
+    "scene": "Agent · R2",
+    "note": "与 Model Adapter 对照，置信度高。"
+  },
+  {
+    "asr": "Skillsopt",
+    "fix": "SkillsOpt（大小写待核）",
+    "scene": "Agent · R2",
+    "note": "论文/项目名不作硬改。"
+  },
+  {
+    "asr": "Longchain",
+    "fix": "LangChain",
+    "scene": "Agent · R2",
+    "note": "常见技术语境支持，若原音指内部项目需回听。"
+  },
+  {
+    "asr": "LORA/Lora",
+    "fix": "LoRA",
+    "scene": "Agent · R2",
+    "note": "技术术语规范化。"
+  },
+  {
+    "asr": "graph-rag",
+    "fix": "GraphRAG/graph RAG",
+    "scene": "Agent · R2",
+    "note": "保留产品/论文官方大小写待核。"
+  },
+  {
+    "asr": "PR baby sitter",
+    "fix": "PR babysitter",
+    "scene": "Agent · R2",
+    "note": "讲者明确为长期 loop 看护。"
+  },
+  {
+    "asr": "root-adjint/root-one",
+    "fix": "Router Agents/RouterOne（候选）",
+    "scene": "Agent · R2",
+    "note": "议题和网关语境支持，正式产品名待核。"
+  },
+  {
+    "asr": "Tax In/Taxin/Taxing",
+    "fix": "TextIn",
+    "scene": "Agent · R2",
+    "note": "议程与产品语境支持。"
+  },
+  {
+    "asr": "Dockflow/Dock Flow",
+    "fix": "DocFlow",
+    "scene": "Agent · R2",
+    "note": "议题与产品语境支持。"
+  },
+  {
+    "asr": "文档 XPass",
+    "fix": "xParse（候选）或“统一文档处理层”",
+    "scene": "Agent · R2",
+    "note": "不把现场近音升级为确定产品名。"
+  },
+  {
+    "asr": "playwrite/Play right",
+    "fix": "Playwright",
+    "scene": "Agent · R2",
+    "note": "浏览器自动化语境支持。"
+  },
+  {
+    "asr": "Sidecut",
+    "fix": "sidecar/sidekick（待核）",
+    "scene": "Agent · R2",
+    "note": "不固化为正式进程名。"
+  },
+  {
+    "asr": "准流逝/准流适",
+    "fix": "准流式",
+    "scene": "Agent · R2",
+    "note": "讲者定义为稳定关键帧驱动。"
+  },
+  {
+    "asr": "Work Through/Woflow",
+    "fix": "Workthrough/Walkthrough（候选）",
+    "scene": "Agent · R2",
+    "note": "产品拼写待核，正文写“隐性决策查看功能”。"
+  },
+  {
+    "asr": "Salk2/Salk 2",
+    "fix": "SOC 2",
+    "scene": "Agent · R2",
+    "note": "企业审计语境支持，仍不替代合规意见。"
+  },
+  {
+    "asr": "position（与 recall 并列）",
+    "fix": "precision（候选）",
+    "scene": "Agent · R2",
+    "note": "语境推断，不能写成已核指标名称。"
+  },
+  {
+    "asr": "HMM/HMHHAC/HMMAC",
+    "fix": "HMAC（候选）",
+    "scene": "Agent · R2",
+    "note": "机制和算法未核验，只写等长替换/还原思路。"
+  },
+  {
+    "asr": "Astral/Astra/6.3Astral",
+    "fix": "Astra（上下文候选）",
+    "scene": "Agent · R2",
+    "note": "不将模型示例扩写成运行环境事实。"
+  },
+  {
+    "asr": "Antoine 测试",
+    "fix": "automated test/运行时自动测试（候选）",
+    "scene": "Agent · R2",
+    "note": "不替换成具体测试框架或品牌。"
+  },
+  {
+    "asr": "绝金X Lab",
+    "fix": "掘金X Lab / JueJinX Lab",
+    "scene": "TRAE · R3",
+    "note": "大会名规范，正文可直接用规范名"
+  },
+  {
+    "asr": "Trade、TWIT、TWI、Tray、True、TREY、吹/锤/崔",
+    "fix": "TRAE",
+    "scene": "TRAE · R3",
+    "note": "统一品牌词；引语中可保留原样并标“ASR”"
+  },
+  {
+    "asr": "艺人公司",
+    "fix": "一人公司",
+    "scene": "TRAE · R3",
+    "note": "上下文与议程一致"
+  },
+  {
+    "asr": "张凯文、凯文",
+    "fix": "张楷文；“凯文”保留为音轨自称",
+    "scene": "TRAE · R3",
+    "note": "公开名单规范名与现场自称分层"
+  },
+  {
+    "asr": "陆成龙、成龙、程龙",
+    "fix": "鹿诚龙",
+    "scene": "TRAE · R3",
+    "note": "公开名单规范名，音轨异写需保留"
+  },
+  {
+    "asr": "用 TWIT 去 Wipe Hardware",
+    "fix": "用 TRAE 去 VibeHardware",
+    "scene": "TRAE · R3",
+    "note": "议程规范标题"
+  },
+  {
+    "asr": "黑可松",
+    "fix": "黑客松",
+    "scene": "TRAE · R3",
+    "note": "语境明确的同音误识"
+  },
+  {
+    "asr": "拍拍话、排排话",
+    "fix": "拍拍画",
+    "scene": "TRAE · R3",
+    "note": "公开作品名与正文多次支持"
+  },
+  {
+    "asr": "古籍万象制度、古吉",
+    "fix": "古籍万象智读",
+    "scene": "TRAE · R3",
+    "note": "公开作品名"
+  },
+  {
+    "asr": "Trayfellow、崔让古吉动起来",
+    "fix": "TRAE Fellow、用 TRAE 让古籍动起来",
+    "scene": "TRAE · R3",
+    "note": "品牌与身份被拆成同音字"
+  },
+  {
+    "asr": "颁布、班部",
+    "fix": "搬布 Bambuu",
+    "scene": "TRAE · R3",
+    "note": "公开议程产品名"
+  },
+  {
+    "asr": "动作针、动作真、动作声、动作证",
+    "fix": "动作帧 MotionFrame",
+    "scene": "TRAE · R3",
+    "note": "音轨同时出现 Motion Frame，公开作品名支持"
+  },
+  {
+    "asr": "云涂绝小",
+    "fix": "云途觉晓；机构全称为珠海云途觉晓科技有限公司",
+    "scene": "TRAE · R3",
+    "note": "公开规范口径；不写成宋鑫现场自报全称"
+  },
+  {
+    "asr": "一声人脉",
+    "fix": "一生人脉",
+    "scene": "TRAE · R3",
+    "note": "前后多处一致"
+  },
+  {
+    "asr": "到这里今天的 TWIT 专场",
+    "fix": "到这里今天的 TRAE 专场",
+    "scene": "TRAE · R3",
+    "note": "场名规范化"
+  },
+  {
+    "asr": "郭皓文 vs 公开名单 郭昊闻",
+    "fix": "正文写“郭昊闻（现场自报郭皓文）”，待人工核名",
+    "scene": "TRAE · R3（待核）",
+    "note": "未决；禁止静默改写"
+  },
+  {
+    "asr": "黄富城、傅诚 vs 公开名单 黄付承；本人 Kairo/凯尔",
+    "fix": "正文写“黄付承（音轨黄富城/Kairo）”并保留原样",
+    "scene": "TRAE · R3（待核）",
+    "note": "未决；禁止静默改写"
+  },
+  {
+    "asr": "Attic CLI、Atex CLI、ITX CLI",
+    "fix": "写“硬件 CLI（转录异写）”；IterxAI CLI 只作候选，不当确定名称",
+    "scene": "TRAE · R3（待核）",
+    "note": "中；禁止静默改写"
+  },
+  {
+    "asr": "WipeCoding",
+    "fix": "写“疑似 Vibe Coding”，引用保留 ASR",
+    "scene": "TRAE · R3（待核）",
+    "note": "中低；禁止静默改写"
+  },
+  {
+    "asr": "Computer UZI",
+    "fix": "写“疑似 Computer Use”，不当正式产品名",
+    "scene": "TRAE · R3（待核）",
+    "note": "中；禁止静默改写"
+  },
+  {
+    "asr": "P2D",
+    "fix": "写“疑似 PRD”，保留音轨原样",
+    "scene": "TRAE · R3（待核）",
+    "note": "中；禁止静默改写"
+  },
+  {
+    "asr": "该版本",
+    "fix": "维持原样，不擅自改成其他模型",
+    "scene": "TRAE · R3（待核）",
+    "note": "低；禁止静默改写"
+  },
+  {
+    "asr": "AOE 的太空数据地座",
+    "fix": "维持原样，标太空数据底座/缩写待核",
+    "scene": "TRAE · R3（待核）",
+    "note": "低；禁止静默改写"
+  },
+  {
+    "asr": "流程率（MotionFrame 问答）",
+    "fix": "只写“完成一次动作分析的用户该指标更高”，不改写成留存率",
+    "scene": "TRAE · R3（待核）",
+    "note": "中低；禁止静默改写"
+  },
+  {
+    "asr": "[01:05:13]“工艺”",
+    "fix": "上下文疑似“公益”，正文不替换原话",
+    "scene": "TRAE · R3（待核）",
+    "note": "中低；禁止静默改写"
+  },
+  {
+    "asr": "古司为 / 古思维",
+    "fix": "古思为",
+    "scene": "Agent · R2",
+    "note": "公开议程与终稿规范名；现场 ASR 近音，正文保留证据层"
+  },
+  {
+    "asr": "Archer / 阿彻",
+    "fix": "Archer",
+    "scene": "Agent · R2",
+    "note": "讲者现场清晰自报英文名，保留英文写法"
+  },
+  {
+    "asr": "云涂绝小 / 云途觉晓",
+    "fix": "珠海云途觉晓科技有限公司（云途觉晓）",
+    "scene": "TRAE · R3",
+    "note": "公开规范口径；宋鑫现场清晰自报姓名，机构全称按公开资料核对"
+  },
+  {
+    "asr": "杜盈翠 / 杜银翠 / Mango",
+    "fix": "杜银翠（Xmind）",
+    "scene": "出海 · R5",
+    "note": "姓名按公开议程与 Xmind 公开资料核对，音轨异写不当作新人物"
+  },
+  {
+    "asr": "吴安琪 / 吴安琪资本",
+    "fix": "吴安琪",
+    "scene": "出海 · R5",
+    "note": "姓名按出海议程；机构身份单独标注为大观资本，未扩写未核职务"
+  },
+  {
+    "asr": "灵蟹创作 / Solo Ent / SoloEnt",
+    "fix": "灵蟹创作 SoloEnt（专名待核）",
+    "scene": "出海 · R5",
+    "note": "音轨核实为 AI 写小说创作工具与个人文本创作者方案，专名保持待核"
+  }
 ]

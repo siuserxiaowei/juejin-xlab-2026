@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 650" role="img" aria-label="杰文斯悖论与注意力流转">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#667085" />
+    </marker>
+  </defs>
+  <title id="title">杰文斯悖论与注意力流转</title>
+  <desc id="desc">每 Token 价格下降并不自动降低总消耗，新增任务与 Agent 调用会把注意力转成更多推理需求。</desc>
+  <rect x="0" y="0" width="920" height="650" rx="0" fill="#fbfaf7" stroke="#e7e3da" stroke-width="0" />
+  <text x="42" y="35" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#0b5bd3">
+    <tspan x="42" dy="0">掘金大会 v3 · 视觉化学习手册</tspan>
+  </text>
+  <text x="42" y="70" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="25" font-weight="800" text-anchor="start" fill="#0f1729">
+    <tspan x="42" dy="0">杰文斯悖论与注意力流转</tspan>
+  </text>
+  <text x="42" y="100" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#667085">
+    <tspan x="42" dy="0">每 Token 价格下降并不自动降低总消耗，新增任务与 Agent 调用会把</tspan>
+    <tspan x="42" dy="18.900000000000002">注意力转成更多推理需求。</tspan>
+  </text>
+  <line x1="42" y1="121" x2="878" y2="121" stroke="#e7e3da" stroke-width="1" fill="none" stroke-linecap="round" />
+  <rect x="70" y="160" width="540" height="390" rx="16" fill="#ffffff" stroke="#e7e3da" stroke-width="1.2" />
+  <text x="95" y="190" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#0f1729">
+    <tspan x="95" dy="0">三条需要同时观察的曲线</tspan>
+  </text>
+  <line x1="110" y1="490" x2="570" y2="490" stroke="#d8d2c5" stroke-width="1" fill="none" stroke-linecap="round" />
+  <line x1="110" y1="230" x2="110" y2="490" stroke="#d8d2c5" stroke-width="1" fill="none" stroke-linecap="round" />
+  <text x="565" y="514" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#667085">
+    <tspan x="565" dy="0">时间</tspan>
+  </text>
+  <text x="98" y="220" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#667085">
+    <tspan x="98" dy="0">量</tspan>
+  </text>
+  <path d="M 120 270 C 220 300 295 355 400 420 C 470 460 520 474 560 478" stroke="#1e80ff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="260" y="315" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#0b5bd3">
+    <tspan x="260" dy="0">每 Token 价格 ↓</tspan>
+  </text>
+  <path d="M 120 448 C 220 432 300 390 390 320 C 470 258 520 236 560 225" stroke="#b86b00" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="370" y="255" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#b86b00">
+    <tspan x="370" dy="0">任务数 / Agent 调用 ↑</tspan>
+  </text>
+  <path d="M 120 455 C 215 450 300 425 390 372 C 470 324 525 300 560 288" stroke="#12805c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+  <text x="330" y="390" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#12805c">
+    <tspan x="330" dy="0">总推理 Token ↑</tspan>
+  </text>
+  <rect x="650" y="175" width="210" height="100" rx="16" fill="#eef5ff" stroke="#1e80ff" stroke-width="1.2" />
+  <text x="665" y="205" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#0f1729">
+    <tspan x="665" dy="0">成本变量</tspan>
+  </text>
+  <text x="665" y="235" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#39404f">
+    <tspan x="665" dy="0">把调用迁移到本地 / 边缘路径</tspan>
+  </text>
+  <rect x="650" y="300" width="210" height="100" rx="16" fill="#fff6e6" stroke="#b86b00" stroke-width="1.2" />
+  <text x="665" y="330" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#0f1729">
+    <tspan x="665" dy="0">机会变量</tspan>
+  </text>
+  <text x="665" y="360" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#39404f">
+    <tspan x="665" dy="0">把新增调用转成可计价结果</tspan>
+  </text>
+  <rect x="650" y="425" width="210" height="100" rx="16" fill="#ecf8f2" stroke="#12805c" stroke-width="1.2" />
+  <text x="665" y="455" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#0f1729">
+    <tspan x="665" dy="0">注意力器官</tspan>
+  </text>
+  <text x="665" y="485" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#39404f">
+    <tspan x="665" dy="0">物理与数字外置，承接更多任务</tspan>
+  </text>
+  <line x1="610" y1="225" x2="650" y2="225" stroke="#1e80ff" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <line x1="610" y1="350" x2="650" y2="350" stroke="#b86b00" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <line x1="610" y1="475" x2="650" y2="475" stroke="#12805c" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+</svg>

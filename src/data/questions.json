@@ -1,0 +1,212 @@
+[
+  {
+    "id": "Q01",
+    "track": "main",
+    "text": "【主论坛】当代码供给骤增而需求侧不变，第一笔新生意究竟来自效率、分发还是责任承担？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q02",
+    "track": "main",
+    "text": "【主论坛】一个 Agent 的演示成功，如何证明它能在真实权限、真实数据和失败回滚下完成任务？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q03",
+    "track": "main",
+    "text": "【主论坛】模型能力趋同时，产品判断、数据来源和交付责任谁构成护城河？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q04",
+    "track": "main",
+    "text": "【主论坛】如果结果收费替代项目收费，验收失败由谁赔付，边界写在哪一页合同里？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q05",
+    "track": "main",
+    "text": "【主论坛】“短剧供给超过消费”时，增长瓶颈是产能、注意力还是付费意愿，分母分别是什么？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q06",
+    "track": "main",
+    "text": "【主论坛】企业购买的是软件、工作量还是结果，三种报价的复购和毛利如何分开算？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q07",
+    "track": "main",
+    "text": "【主论坛】AI 生成的速度提升是否被审核、返工、合规和客服成本抵消？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q08",
+    "track": "main",
+    "text": "【主论坛】现场热度高于实际使用时，主办方和产品方会公布哪一个反向指标？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q09",
+    "track": "trae",
+    "text": "【TRAE OPC】“用户想要”怎样改写成同屏可判定、一次任务可复测的验收条件？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q10",
+    "track": "trae",
+    "text": "【TRAE OPC】第一位付费用户来自作者熟人圈时，怎样证明需求能跨出熟人信任？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q11",
+    "track": "trae",
+    "text": "【TRAE OPC】哪一个看起来最酷的功能被实测删除，删除后核心任务是否更容易完成？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q12",
+    "track": "trae",
+    "text": "【TRAE OPC】通讯录、训练视频、古籍内容进入模型前，数据最小化和本地处理由谁签字？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q13",
+    "track": "trae",
+    "text": "【TRAE OPC】一年发布很多 App 后，维护、审核、客服和退款债务怎样计入产品矩阵？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q14",
+    "track": "trae",
+    "text": "【TRAE OPC】人工收费门禁放在付款前、结果交付前还是高风险动作前，为什么？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q15",
+    "track": "trae",
+    "text": "【TRAE OPC】核心能力买断和模型可变成本订阅怎样拆，调用失败与退款由哪一档承担？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q16",
+    "track": "agent",
+    "text": "【Agent】当 Agent 拥有员工权限时，谁能看到上下文、谁能撤销动作、谁对误操作负责？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q17",
+    "track": "agent",
+    "text": "【Agent】无状态易重启、有状态省上下文，长任务如何用恢复点而不是口号选择模式？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q18",
+    "track": "agent",
+    "text": "【Agent】代码可运行却做错需求时，评测应检查语义、PR 讨论还是最终业务结果？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q19",
+    "track": "agent",
+    "text": "【Agent】多 Agent 并行后出现冲突，中心编排的冻结、重试和人工接管条件是否可回放？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q20",
+    "track": "agent",
+    "text": "【Agent】企业文档回答若缺来源回链，准确率再高是否仍然不能进入生产？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q21",
+    "track": "agent",
+    "text": "【Agent】跨工具协作的共享产物归谁所有，换订阅或换模型后能否继续访问？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q22",
+    "track": "growth",
+    "text": "【AI 新增长】播放量不能证明购买，那一条可公开复核的事件才算“信任影响选择”？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q23",
+    "track": "growth",
+    "text": "【AI 新增长】推荐内容带来的试用与自然搜索试用，如何用来源参数和对照组区分？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q24",
+    "track": "growth",
+    "text": "【AI 新增长】AI 把内容做多后，用户记住的是品牌、主播、模板还是某个模型？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q25",
+    "track": "growth",
+    "text": "【AI 新增长】27 次发布或大量收藏的分母、时间窗和复购数据在哪里，缺哪一项就不能下结论？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q26",
+    "track": "growth",
+    "text": "【AI 新增长】收藏、点赞、社群人数与再次打开、付费、退款之间，漏斗断在哪一步？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q27",
+    "track": "growth",
+    "text": "【AI 新增长】广告规则由 Agent 生成时，影子投放与人工审批怎样阻止错误预算被放大？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q28",
+    "track": "global",
+    "text": "【出海】先找谁付费再做本地化，付款方是终端用户、平台、代理商还是企业采购？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q29",
+    "track": "global",
+    "text": "【出海】同一产品换了语言却换不了平台原生叙事，哪些页面和客服流程必须重做？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q30",
+    "track": "global",
+    "text": "【出海】国内首单验证与海外品牌目标冲突时，应把它当现金流、样本还是错误方向？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q31",
+    "track": "global",
+    "text": "【出海】历史归因收入和未来预测机会如何分栏，预测何时才可以转成已实现回款？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q32",
+    "track": "global",
+    "text": "【出海】跨时区支持、退款、税费、合规与交付责任，哪一项会先吃掉增长毛利？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q33",
+    "track": "lab",
+    "text": "【开放麦】当观众说“难懂”时，是主题复杂、主持串联失效还是产品没有可体验结果？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q34",
+    "track": "lab",
+    "text": "【开放麦】开放麦的信任优势能否转成可追踪试用，而不只是听众对主播的熟悉感？",
+    "source": "BOOST-03 Q"
+  },
+  {
+    "id": "Q35",
+    "track": "lab",
+    "text": "【展区/微信】出海场“人多很热”与增长场“像模型推荐现场”同时成立时，下一次活动应优化流量还是内容匹配？",
+    "source": "BOOST-03 Q"
+  }
+]
