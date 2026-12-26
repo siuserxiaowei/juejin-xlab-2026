@@ -607,6 +607,124 @@
     });
   }
 
+  /* ---------------- v3.2 · 三主题（明 / 纸 / 暗）+ 星尘粒子氛围 ---------------- */
+  var root = document.documentElement;
+  var THEMES = ["light", "sepia", "dark"];
+  var THEME_NAME = { light: "极光明昼", sepia: "暖杏纸质", dark: "深空峰会夜" };
+  var THEME_COLOR = { light: "#f5f7fc", sepia: "#f3ebdc", dark: "#070b18" };
+  var reduceMQ = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
+  function rawSet(k, v) { try { localStorage.setItem(PREFIX + k, v); } catch (e) { /* 隐私模式忽略 */ } }
+  function applyTheme(t, announce) {
+    if (THEMES.indexOf(t) < 0) t = "dark";
+    root.setAttribute("data-theme", t);
+    $$("[data-theme-set]").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-theme-set") === t ? "true" : "false"); });
+    var meta = $('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", THEME_COLOR[t]);
+    if (announce) toast("已切换：" + THEME_NAME[t]);
+    if (dust) dust.recolor();
+  }
+  function applyFx(on, announce) {
+    root.setAttribute("data-fx", on ? "on" : "off");
+    var b = $("#fxToggle");
+    if (b) { b.setAttribute("aria-pressed", on ? "true" : "false"); b.title = "星尘粒子氛围：" + (on ? "开" : "关"); }
+    if (dust) { if (on) dust.start(); else dust.stop(); }
+    if (announce) toast(on ? "星尘氛围已开启" : "星尘氛围已关闭");
+  }
+
+  /* 轻量星尘连线层：低密度、≤30fps、页面隐藏即暂停、尊重减少动态效果 */
+  var dust = (function () {
+    var cv = $("#atmoDust");
+    if (!cv || !cv.getContext) return null;
+    var ctx = cv.getContext("2d");
+    var W = 0, H = 0, dpr = 1, pts = [], raf = 0, last = 0, running = false;
+    var star = "120,170,255", link = "90,150,255", warm = "245,180,80";
+    function recolor() {
+      var cs = getComputedStyle(root);
+      star = (cs.getPropertyValue("--dust-star") || star).trim() || star;
+      link = (cs.getPropertyValue("--dust-link") || link).trim() || link;
+      warm = (cs.getPropertyValue("--dust-warm") || warm).trim() || warm;
+      if (!running) draw();
+    }
+    function resize() {
+      dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+      W = window.innerWidth; H = window.innerHeight;
+      cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+      cv.style.width = W + "px"; cv.style.height = H + "px";
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var n = Math.max(18, Math.min(64, Math.round(W * H / 24000)));
+      while (pts.length < n) pts.push(spawn());
+      pts.length = n;
+    }
+    function spawn() {
+      return { x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .16, vy: (Math.random() - .5) * .12 - .03,
+        r: Math.random() * 1.3 + .4, a: Math.random() * .5 + .25, w: Math.random() < .14, ph: Math.random() * 6.28 };
+    }
+    function draw(t) {
+      ctx.clearRect(0, 0, W, H);
+      var i, j, p, q, dx, dy, d2, max = 118 * 118;
+      for (i = 0; i < pts.length; i++) {
+        p = pts[i];
+        for (j = i + 1; j < pts.length; j++) {
+          q = pts[j]; dx = p.x - q.x; dy = p.y - q.y; d2 = dx * dx + dy * dy;
+          if (d2 < max) {
+            ctx.strokeStyle = "rgba(" + link + "," + ((1 - d2 / max) * .16).toFixed(3) + ")";
+            ctx.lineWidth = .6; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke();
+          }
+        }
+      }
+      for (i = 0; i < pts.length; i++) {
+        p = pts[i];
+        var tw = t ? (.72 + .28 * Math.sin(t / 1400 + p.ph)) : 1;
+        ctx.fillStyle = "rgba(" + (p.w ? warm : star) + "," + (p.a * tw).toFixed(3) + ")";
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.2832); ctx.fill();
+      }
+    }
+    function step(t) {
+      if (!running) return;
+      raf = requestAnimationFrame(step);
+      if (t - last < 33) return; // ≈30fps 上限
+      last = t;
+      for (var i = 0; i < pts.length; i++) {
+        var p = pts[i];
+        p.x += p.vx; p.y += p.vy;
+        if (p.x < -10) p.x = W + 10; else if (p.x > W + 10) p.x = -10;
+        if (p.y < -10) p.y = H + 10; else if (p.y > H + 10) p.y = -10;
+      }
+      draw(t);
+    }
+    function start() {
+      if (running || document.hidden || (reduceMQ && reduceMQ.matches)) return;
+      running = true; last = 0; raf = requestAnimationFrame(step);
+    }
+    function stop() { running = false; cancelAnimationFrame(raf); }
+    resize(); recolor();
+    var rT = 0;
+    window.addEventListener("resize", function () { clearTimeout(rT); rT = setTimeout(function () { resize(); if (!running) draw(); }, 160); });
+    document.addEventListener("visibilitychange", function () {
+      if (document.hidden) stop(); else if (root.getAttribute("data-fx") === "on") start();
+    });
+    return { start: start, stop: stop, recolor: recolor };
+  })();
+
+  $$("[data-theme-set]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var t = b.getAttribute("data-theme-set");
+      rawSet("theme", t); applyTheme(t, true);
+    });
+  });
+  var fxBtn = $("#fxToggle");
+  if (fxBtn) fxBtn.addEventListener("click", function () {
+    var on = root.getAttribute("data-fx") !== "on";
+    if (on && reduceMQ && reduceMQ.matches) { toast("系统已开启「减少动态效果」，星尘保持关闭"); return; }
+    rawSet("fx", on ? "on" : "off"); applyFx(on, true);
+  });
+  if (reduceMQ) {
+    var onRM = function () { if (reduceMQ.matches) applyFx(false); };
+    if (reduceMQ.addEventListener) reduceMQ.addEventListener("change", onRM); else if (reduceMQ.addListener) reduceMQ.addListener(onRM);
+  }
+  applyTheme(root.getAttribute("data-theme") || "dark");
+  applyFx(root.getAttribute("data-fx") === "on" && !(reduceMQ && reduceMQ.matches));
+
   buildReadingPanel();
   renderRead();
   if (location.hash) onHash();
