@@ -1,0 +1,1614 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026 JueJinXLab 掘金年度大会 · 全天深度复盘手册</title>
+  <meta name="description" content="2026 JueJinXLab 年度大会（深圳）全天深度复盘手册：60 秒核心结论与红队去水分评审、上午 5.3 万字主论坛原话与时间戳拆解、5 大公开议程冲突实证裁决、下午四大分会场与搜狐回放、现场 61 图与附件解析、全网舆情及 2027 Q1 行动清单。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+  <!-- Sticky Single-Row Topbar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top" aria-label="返回顶部">
+        <span class="brand-mark">XLAB·26</span>
+        <span class="brand-title">掘金大会复盘手册</span>
+      </a>
+
+      <div class="nav-group">
+        <nav class="primary-nav" aria-label="主导航">
+          <a class="nav-link" href="#summary">核心结论</a>
+          <a class="nav-link" href="#morning">上午主论坛</a>
+          <a class="nav-link" href="#conflicts">冲突裁决</a>
+          <a class="nav-link" href="#afternoon">下午与影像</a>
+          <a class="nav-link" href="#roadmap">共识与路线</a>
+          <a class="nav-link" href="#sources">来源边界</a>
+        </nav>
+
+        <div class="search-box" role="search">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5"></path>
+          </svg>
+          <input id="desktopSearchInput" class="search-input" type="search" placeholder="检索嘉宾、原话…" aria-label="站内检索">
+          <button id="desktopSearchClear" class="search-clear" type="button" aria-label="清空检索">×</button>
+        </div>
+
+        <button id="mobileSearchToggle" class="mobile-search-toggle" type="button" aria-label="展开站内检索" aria-expanded="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Horizontal Scroll Nav & Collapsible Search -->
+  <div class="mobile-nav-strip" aria-label="移动端导航">
+    <div class="mobile-nav-scroll">
+      <a class="nav-link" href="#summary">核心结论</a>
+      <a class="nav-link" href="#morning">上午主论坛</a>
+      <a class="nav-link" href="#conflicts">冲突裁决</a>
+      <a class="nav-link" href="#afternoon">下午与影像</a>
+      <a class="nav-link" href="#roadmap">共识与路线</a>
+      <a class="nav-link" href="#sources">来源边界</a>
+    </div>
+  </div>
+
+  <div id="mobileSearchDrawer" class="mobile-search-drawer" role="search">
+    <div class="search-box" style="display:flex; width:100%;">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"></circle>
+        <path d="M20 20l-3.5-3.5"></path>
+      </svg>
+      <input id="mobileSearchInput" class="search-input" type="search" placeholder="检索嘉宾、原话、时间戳…" aria-label="移动端站内检索">
+      <button id="mobileSearchClear" class="search-clear" type="button" aria-label="清空检索">×</button>
+    </div>
+  </div>
+
+  <!-- Live Search Match Status Bar -->
+  <div id="searchStatusBar" class="search-status-bar" aria-live="polite">
+    <div class="container search-status-inner">
+      <span id="searchStatusText"></span>
+      <div class="search-status-actions">
+        <button id="searchNextBtn" class="btn-text" type="button">下一个匹配 →</button>
+        <button id="searchResetBtn" class="btn-text" type="button">清空</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero: Calm Editorial First Screen -->
+  <section id="top" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-pill">
+        <span class="hero-pill-dot" aria-hidden="true"></span>
+        <span>2026.12.26 · 深圳大中华希尔顿酒店 · 全天深度复盘手册</span>
+      </div>
+
+      <h1 class="hero-title">2026 JueJinXLab 掘金年度大会 · 全天深度复盘手册</h1>
+
+      <p class="hero-subtitle">
+        围绕「AI 带来的新生意」全源复盘：完整保留上午 5.3 万字主论坛原话与精确时间戳、红队去水分评审、现场两极口碑与 10 平台舆情、微信 61 图与 3 份可读附件解析、5 大公开冲突裁决、下午四大分会场与搜狐回放入口，以及 2027 Q1 可执行路线图。
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#summary">60 秒核心结论</a>
+        <a class="btn btn-secondary" href="#afternoon">下午四大分会场</a>
+      </div>
+
+      <div class="hero-metrics">
+        <div class="metric-card">
+          <span class="metric-value">5.3 万字</span>
+          <span class="metric-label">上午主论坛 5 场实录</span>
+          <span class="metric-sub">09:39–12:34 精确时间码 · 含 59 分钟压轴圆桌</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">4 + 1</span>
+          <span class="metric-label">下午四大分会场 + 开放麦</span>
+          <span class="metric-sub">含 61 张现场图片分类、3 份可读附件与 21 展位口径</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">5 处</span>
+          <span class="metric-label">公开议程冲突实证裁决</span>
+          <span class="metric-sub">多源官网交叉闭环 + 官方前端脚本错配根因</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">5 路</span>
+          <span class="metric-label">搜狐官方直播 / 回放入口</span>
+          <span class="metric-sub">总场及四分会场 21:13–21:23 快照状态直达</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- ================================================================
+         Section 1: 60s Core Conclusions + Red-Team 3 Filters + Grading
+         ================================================================ -->
+    <section id="summary" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">01 · EXECUTIVE BRIEF &amp; RED-TEAM AUDIT</div>
+            <h2 class="section-title">60 秒核心结论与红队去水分评审</h2>
+            <p class="section-lead">先抓最硬的边界句，再用带前提的实战过滤器与 A/B/C/D 含金量分级，把宏大叙事与可落地判断彻底分开。</p>
+          </div>
+          <span class="badge badge-neutral">事实 · 原话 · 现场口碑 · 推演严格分层</span>
+        </div>
+
+        <div class="takeaway-list">
+          <article class="takeaway-card" data-searchable>
+            <span class="takeaway-num">01</span>
+            <div class="takeaway-body">
+              <h3>上午最有用的不是趋势判断，而是四句「边界句」</h3>
+              <p>纯内容生成已经没有壁垒（石乐欧 <code>01:15:19</code>）、疯狂烧 Token 是巨头的生意（王自如 <code>01:59:48</code>）、场景爆发顺序取决于结果验证成本（周琪 <code>01:53:41</code>）、门外汉能做 Demo 但做不出生产级软件产品（王自如 <code>01:51:10</code>）。四句均在实录逐字稿中精确定位。</p>
+            </div>
+          </article>
+
+          <article class="takeaway-card" data-searchable>
+            <span class="takeaway-num">02</span>
+            <div class="takeaway-body">
+              <h3>收费方式正从卖功能向「卖结果」迁移</h3>
+              <p>周琪指出商业收费正经历「卖项目 / 卖 License → 卖 Token（他称之为最差情况）→ 卖服务、卖结果，去碰企业人力预算」（<code>01:43:14</code>、<code>02:18:13</code>）；张治强同样强调软件从「提供功能」转向「交付结果」（<code>00:25:04</code>）。</p>
+            </div>
+          </article>
+
+          <article class="takeaway-card" data-searchable>
+            <span class="takeaway-num">03</span>
+            <div class="takeaway-body">
+              <h3>唯一重点打标原话出自圆桌超时后的 <code>02:05:14</code>（约 11:44）</h3>
+              <p>王自如指出：要做出极致用户体验并与通用模型拉开差异，须先完成原始资本积累，依托「商业运营能力、产品审美、Originality、一定融资能力、讲故事能力、营销能力」六项能力。此时已晚于印刷议程的圆桌结束时间 11:40。</p>
+            </div>
+          </article>
+
+          <article class="takeaway-card" data-searchable>
+            <span class="takeaway-num">04</span>
+            <div class="takeaway-body">
+              <h3>现场评价两极，两种说法同时成立</h3>
+              <p>微信现场群里同时出现 12:42 的「没听出啥价值」与「这几个大佬的几句话的价值可是超过一顿饭」。红队解释非常直观：按印刷议程 11:40 提前离场的人，刚好错过了圆桌后半段最能用的算账与避坑原话。</p>
+            </div>
+          </article>
+
+          <article class="takeaway-card takeaway-card--wide" data-searchable>
+            <span class="takeaway-num">05</span>
+            <div class="takeaway-body">
+              <h3>亮眼口述数字全部打折单列，不直接进入结论句</h3>
+              <p>MoonBit 43,000+ 个库与 Token 少 12%、Cognition 780 亿美元市值、石乐欧 86 天烧 200 多亿 Token、书法老师小红书卖 30 多万、张治强 20 万降到 5 万与核电宝 1 亿元——全部属于嘉宾口述、未外核数字，只保留底层机制。</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Red-Team 3 Practical Filters -->
+        <div class="subsection-bar">
+          <h3 class="subsection-title">红队 3 条带前提的实战过滤器</h3>
+          <span class="badge badge-vermilion">独立红队去水分审校 · 不替代原话</span>
+        </div>
+
+        <div class="filter-grid">
+          <article class="filter-card" data-searchable>
+            <div class="filter-card-head">
+              <span class="filter-code">FILTER · F1</span>
+              <span class="badge badge-cobalt">周琪 · 01:53:41 / 02:18:13</span>
+            </div>
+            <h4>验证成本过滤</h4>
+            <p class="filter-rule">只做结果能被低成本验证、能形成数据闭环的场景，并避开模型厂商当前的主线功能。</p>
+            <div class="filter-meta">
+              <div class="filter-meta-row">
+                <strong>适用前提</strong>
+                <p>你能拿到真实业务数据，并能清晰定义输出的「对 / 错」验收规则。</p>
+              </div>
+              <div class="filter-meta-row">
+                <strong>不适用边界</strong>
+                <p>「财务报表是下一站」只是周琪的猜测；财务出错的合规代价远不是一次代码 CI 失败。</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="filter-card" data-searchable>
+            <div class="filter-card-head">
+              <span class="filter-code">FILTER · F2</span>
+              <span class="badge badge-cobalt">王自如 · 02:00:39 / 01:51:10</span>
+            </div>
+            <h4>现金地板过滤</h4>
+            <p class="filter-rule">产品月收入盖不住它消耗的模型订阅，就还不算生意；能上线、能维护、能收钱，才是程序员相对「门外汉 Demo」的真正差距。</p>
+            <div class="filter-meta">
+              <div class="filter-meta-row">
+                <strong>适用前提</strong>
+                <p>你已经在持续支付模型订阅和 API 算力账单。</p>
+              </div>
+              <div class="filter-meta-row">
+                <strong>不适用边界</strong>
+                <p>「月入 1 万、覆盖 4 个 $200 Ultra」是口述算例，要保留的是算账算法而非这个精确门槛。</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="filter-card" data-searchable>
+            <div class="filter-card-head">
+              <span class="filter-code">FILTER · F3</span>
+              <span class="badge badge-cobalt">石乐欧 · 01:15:19 / 01:25:11</span>
+            </div>
+            <h4>客户与稀缺资产过滤</h4>
+            <p class="filter-rule">通用内容生成已经没有壁垒；真正有用的是原来就付钱的老客户，加上别人拿不到的稀缺场景与 IP 资产。</p>
+            <div class="filter-meta">
+              <div class="filter-meta-row">
+                <strong>适用前提</strong>
+                <p>手里已经有 B 端老客户池或独家行业 / 线下资产。</p>
+              </div>
+              <div class="filter-meta-row">
+                <strong>不适用边界</strong>
+                <p>从零开始的 OPC 无法复制「15 年老客户」，必须先通过极窄痛点拿到首个付费用户。</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Red-Team A/B/C/D Grading Table -->
+        <div class="subsection-bar">
+          <h3 class="subsection-title">红队含金量 A / B / C / D 逐场分级评审</h3>
+          <span class="badge badge-neutral">A 一手有前提 · B 正确废话 · C 商业叙事/PR · D 人生价值观</span>
+        </div>
+
+        <div class="table-wrap" data-searchable>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>场次 / 嘉宾</th>
+                <th>可留 A 级（一手有前提、难现场编造）</th>
+                <th>主要 B / C / D 级（须打折剥离）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>宋蕴真开场</strong></td>
+                <td>飞书 lark CLI 等存量工具面向 Agent 改造（<strong>A−</strong>）</td>
+                <td>70/40/4 年工业革命周期类比与「外置注意力」（<strong>B</strong>）；掘金社区转型（<strong>C</strong> 主办方 PR）</td>
+              </tr>
+              <tr>
+                <td><strong>张治强</strong></td>
+                <td>无独立 A 级（偏产业方宏观视角）</td>
+                <td>五大赛道与五项稀缺要素（<strong>B</strong>，缺少排除项）；20 万降到 5 万、核电宝 1 亿（<strong>C</strong> 口述未外核）</td>
+              </tr>
+              <tr>
+                <td><strong>张宏波 / MoonBit</strong></td>
+                <td>语言即 Agent 的 harness、多 worktree 编译验证闭环摩擦（<strong>A / A−</strong>）</td>
+                <td>壁垒从 100 英尺变 10 英尺（<strong>B</strong> 比喻）；全部自测发布数据（<strong>C</strong> 未外核）</td>
+              </tr>
+              <tr>
+                <td><strong>石乐欧 / ElloMeta</strong></td>
+                <td>纯内容无壁垒（伤及自身作品集的诚实判断）、旧地翻新（<strong>A</strong>）</td>
+                <td>86 天烧 200 多亿 Token、在谈项目清单、HE5 平台化口径（<strong>C</strong>）</td>
+              </tr>
+              <tr>
+                <td><strong>压轴圆桌</strong></td>
+                <td>周琪验证成本论与「三不要」、王自如算力账与 Demo/生产级分野、老麦去滤镜（<strong>A</strong>）</td>
+                <td>ZEALER 营收、Cognition 780 亿、书法老师 30 万（<strong>C</strong> 单例）；不负债、大睡理论、回归手艺（<strong>D</strong> 个人价值观）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout-banner callout-banner--ochre" data-searchable>
+          <div>
+            <strong>红队明确警示「不要按发言气势下注的三件事」：</strong>
+            <p>① 不要押注 MoonBit 在可见周期内削平主流语言生态；② 不要把张治强的五大赛道与宋蕴真的「外置注意力」直接当成可执行的本周机会清单；③ 不要照搬老麦转述的书法老师单例（无分母、无失败对照）或「回去做餐饮按摩」。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 2: Morning Main Forum Deep Review + Live Sentiment
+         ================================================================ -->
+    <section id="morning" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">02 · MORNING MAIN FORUM (09:39–12:34)</div>
+            <h2 class="section-title">上午主论坛 5 场实录与精确时间戳复盘</h2>
+            <p class="section-lead">录音相对时间 <code>00:00:00</code> 对应墙上时间 <code>09:39:00</code>，全长 2 小时 55 分 16 秒（导出 215 段、约 5.3 万字纯正文）。严格保留双时间口径与声纹混叠勘误。</p>
+          </div>
+          <span class="badge badge-cobalt">印刷议程 vs 现场实录双口径并存</span>
+        </div>
+
+        <!-- Dual Caliber Schedule Table -->
+        <div class="table-wrap" data-searchable>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>印刷议程（原计划）</th>
+                <th>环节与主讲人（官方字形核正）</th>
+                <th>现场实录（墙上时间）</th>
+                <th>录音相对时间</th>
+                <th>差异与证据边界</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="mono-cell">08:30–09:30</td>
+                <td>签到（第三方转引称 08:40–09:30 有乐队暖场）</td>
+                <td class="mono-cell">未录到</td>
+                <td class="mono-cell">—</td>
+                <td>现场群 09:13 出现「还有歌听」一线线索</td>
+              </tr>
+              <tr>
+                <td class="mono-cell">09:30–09:40</td>
+                <td><strong>宋蕴真开场致辞</strong>（字节跳动开发者社区产品运营负责人）</td>
+                <td class="mono-cell">09:39–09:54</td>
+                <td class="mono-cell">00:00:00–00:15:13</td>
+                <td>从句中切入，开场头段未录到；实际延至约 09:54</td>
+              </tr>
+              <tr>
+                <td class="mono-cell">09:40–10:10</td>
+                <td><strong>张治强主题演讲</strong>（深圳市龙华数据有限公司党委副书记、总经理）</td>
+                <td class="mono-cell">09:55–10:09</td>
+                <td class="mono-cell">00:16:03–00:30:39</td>
+                <td>实质发言约 14.5 分钟</td>
+              </tr>
+              <tr>
+                <td class="mono-cell">10:10–10:40</td>
+                <td><strong>张宏波主题演讲</strong>（月比特科技创始人、IDEA 研究院荣誉首席科学家）</td>
+                <td class="mono-cell">10:10–10:39</td>
+                <td class="mono-cell">00:31:08–01:00:52</td>
+                <td>与原计划基本一致；ASR 将 MoonBit 误转多处，已统一还原</td>
+              </tr>
+              <tr>
+                <td class="mono-cell">10:40–11:10</td>
+                <td><strong>石乐欧（Leo）主题演讲</strong>（ElloMeta XR Studio 创始人）</td>
+                <td class="mono-cell">10:40–11:08</td>
+                <td class="mono-cell">01:01:33–01:29:20</td>
+                <td>与原计划基本一致；品牌对外统一写 ElloMeta XR Studio</td>
+              </tr>
+              <tr>
+                <td class="mono-cell">11:10–11:40</td>
+                <td><strong>压轴圆桌《聊聊 AI 带来的新生意》</strong>（宋蕴真主持；老麦、周琪、王自如）</td>
+                <td class="mono-cell"><strong>11:09–12:09</strong></td>
+                <td class="mono-cell"><strong>01:30:53–02:30:19</strong></td>
+                <td><strong>实录约 59.4 分钟，超时约 30 分钟，无观众 Q&amp;A</strong>；11:40 节点落在第三轮</td>
+              </tr>
+              <tr>
+                <td class="mono-cell">11:40–11:55</td>
+                <td><strong>主论坛合影与下午预告</strong></td>
+                <td class="mono-cell">12:09–12:14</td>
+                <td class="mono-cell">02:30:19–02:35:46</td>
+                <td>合影、下午 A/B/C/D 四会场与 13:00 开放麦预告、凭餐券取餐</td>
+              </tr>
+              <tr>
+                <td class="mono-cell">11:55–13:30</td>
+                <td>午休（12:14–12:34 为散场后环境声）</td>
+                <td class="mono-cell">12:14–12:34</td>
+                <td class="mono-cell">02:35:46–02:55:16</td>
+                <td>仅零散闲聊与疑似外放（约 128 字），<strong>不摘任何观点</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout-banner" data-searchable>
+          <div>
+            <strong>说话人核实口径与三处声纹混叠勘误（引用必看）：</strong>
+            <p>10 组匿名语音聚类经「司仪公开报幕 + 本人自述/圆桌互称」双原话核实，对应 7 位实名发言人（宋蕴真含开场与圆桌两段）、1 位全程未留名的上午主会场司仪（严禁用其他会场主持人补齐）与 1 组散场环境声。三处声纹串线已剥离校准：① <code>00:46:48</code> 张宏波演讲中的单字噪点并非王自如；② <code>01:31:36</code>「我叫王自如啊，过气网红」被误并入主持人段首，实为王自如自介；③ <code>02:06:51</code>「是不是不打算睡了？老麦呢？……」被误并入王自如段末，实为宋蕴真接话。</p>
+          </div>
+        </div>
+
+        <!-- Morning Session Filter Tabs -->
+        <div class="pill-tabs" role="tablist" aria-label="上午主论坛场次筛选">
+          <button class="pill-tab is-active" type="button" role="tab" aria-selected="true" data-morning-tab data-filter="all">全部 5 场</button>
+          <button class="pill-tab" type="button" role="tab" aria-selected="false" data-morning-tab data-filter="song">01 宋蕴真开场</button>
+          <button class="pill-tab" type="button" role="tab" aria-selected="false" data-morning-tab data-filter="zhang-zq">02 张治强</button>
+          <button class="pill-tab" type="button" role="tab" aria-selected="false" data-morning-tab data-filter="zhang-hb">03 张宏波 MoonBit</button>
+          <button class="pill-tab" type="button" role="tab" aria-selected="false" data-morning-tab data-filter="shi">04 石乐欧 ElloMeta</button>
+          <button class="pill-tab" type="button" role="tab" aria-selected="false" data-morning-tab data-filter="panel">05 压轴圆桌（59 分钟）</button>
+        </div>
+
+        <div class="session-stack">
+          <!-- Session 1: Song Yunzhen -->
+          <article class="session-card" data-morning-item="song" data-searchable>
+            <div class="session-card-head">
+              <div>
+                <div class="session-kicker">SESSION 01 · 实录 09:39–09:54（相对 00:00:00–00:15:13 · 5,339 字）</div>
+                <h3>AI 周期、杰文斯悖论与「外置注意力」</h3>
+                <p class="session-speaker">宋蕴真 · 字节跳动开发者社区产品运营负责人</p>
+              </div>
+              <div class="session-tags">
+                <span class="badge badge-cobalt">开场续段实录</span>
+                <span class="badge badge-ochre">假说类比需打折</span>
+              </div>
+            </div>
+            <div class="session-grid">
+              <ul class="bullet-list">
+                <li><strong>周期定位（<code>00:01:11</code>）：</strong>「我自己更倾向于这两个阶段之间，偏向铺基础这一块」，因为还有大量存量系统可以做 AI-friendly 改造；很多产品死掉，是因为只做了套壳，很快就被 AI 替代。</li>
+                <li><strong>工业革命周期类比（<code>00:03:27</code>）：</strong>蒸汽机约 70 年、电力约 40 年、ChatGPT 至今约 4 年，推测本轮周期也许十几年到 20 年（属预测非结论）。</li>
+                <li><strong>字节内部存量工具改造（<code>00:04:41</code>）：</strong>飞书 lark CLI 等内部工具正从面向人改成面向 Agent 以及 Agent 之间的协作（红队评 A− 一线观察）。</li>
+                <li><strong>杰文斯悖论这次未必生效（<code>00:07:47</code> / <code>00:11:19</code>）：</strong>Token 替代的是高收入脑力劳动，而人的注意力已被占满，「你只有有注意力，你才能把钱花出去」。</li>
+                <li><strong>「外置注意力」（<code>00:11:49</code>）：</strong>物理形态是机器人（如替你带娃去医院并触发打车等衍生消费），数字形态是 Personal Agent 集群。科技媒体 @雷科技 10:53 发微博转述该观点，为当天最早出圈概念。</li>
+                <li><strong>掘金社区转型（<code>00:13:03</code>）：</strong>从内容社区转向连接独立开发者与小团队、真实用户、媒体与资方；另于 <code>00:12:18</code> 提及前一日同酒店的「一个 bot 的论坛」（对应 12-25 晚 WayToBot Personal Agent 大会）。</li>
+              </ul>
+              <div>
+                <div class="caveat-box">
+                  <h4>证据与红队边界</h4>
+                  <ul>
+                    <li>录音从句中切入，09:30–09:39 前段缺失，不倒推为完整主旨演讲。</li>
+                    <li>工业革命时长类比与「外置注意力」当前不可证伪，归为 B 级假说；掘金转型属 C 级主办方自述。</li>
+                  </ul>
+                </div>
+                <div class="framework-box">
+                  <h4>可复用框架 · 注意力预算模型（推演）</h4>
+                  <p>新增消费 ≈ 新增可支配注意力 × 转化率。抢存量注意力需与巨头正面竞争；替用户代管注意力，切入的是增量市场。</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Session 2: Zhang Zhiqiang -->
+          <article class="session-card" data-morning-item="zhang-zq" data-searchable>
+            <div class="session-card-head">
+              <div>
+                <div class="session-kicker">SESSION 02 · 实录 09:55–10:09（相对 00:16:03–00:30:39 · 4,502 字）</div>
+                <h3>《技术浪潮与产业重构：当 AI 让智能变得廉价，什么将重新变得昂贵？》</h3>
+                <p class="session-speaker">张治强 · 深圳市龙华数据有限公司党委副书记、总经理</p>
+              </div>
+              <div class="session-tags">
+                <span class="badge badge-cobalt">产业方框架</span>
+                <span class="badge badge-ochre">含口述未外核数字</span>
+              </div>
+            </div>
+            <div class="session-grid">
+              <ul class="bullet-list">
+                <li><strong>本质差异（<code>00:18:03</code>）：</strong>「前几次都是一个工具，但这一次呢，他参与了我们这个智能，参与了我们的判断、认知和执行」。</li>
+                <li><strong>第一条规律（<code>00:19:26</code> / <code>00:20:15</code>）：</strong>成本下降会改变经济可行性的边界（口述案例：企业系统约 20 万降到约 5 万跨过老板 ROI 门槛；可控核聚变「核电宝」样品成本约 1 亿元难以商品化）。</li>
+                <li><strong>五个产业判断（<code>00:23:31</code> 起）：</strong>进入智能规模交付竞争阶段；未来 3–5 年算力从资源竞争转向运行效率竞争；模型能力趋同后，高质量行业数据与业务反馈成壁垒；软件受冲击最大，从「提供功能」走向「交付结果」（<code>00:25:04</code>）；最大增长来自传统产业重构。</li>
+                <li><strong>五大机会（<code>00:26:00</code>）：</strong>AI 基础设施工程系统、AI 原生应用、垂直产业融合、长尾个性化需求、OPC 一人公司与小团队。</li>
+                <li><strong>重新变贵的五要素（<code>00:29:37</code>）：</strong>提出问题的能力、判断能力、场景、信任、责任；个人从代码实现者转向系统设计者。</li>
+              </ul>
+              <div>
+                <div class="caveat-box">
+                  <h4>口述未外核与红队评语</h4>
+                  <ul>
+                    <li><strong>口述未外核：</strong>20 万降到 5 万、核电宝 1 亿元均无独立外核出处。</li>
+                    <li><strong>红队评 B：</strong>五大赛道没有排除项，看起来最像结论却最难指导本周做什么；缺少政企客户与验收责任的独立开发者难以直接照搬。</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Session 3: Zhang Hongbo -->
+          <article class="session-card" data-morning-item="zhang-hb" data-searchable>
+            <div class="session-card-head">
+              <div>
+                <div class="session-kicker">SESSION 03 · 实录 10:10–10:39（相对 00:31:08–01:00:52 · 12,518 字）</div>
+                <h3>《当 AI 开始写代码，为什么还值得做一门新语言？》</h3>
+                <p class="session-speaker">张宏波 · 月比特科技创始人、IDEA 研究院荣誉首席科学家（MoonBit）</p>
+              </div>
+              <div class="session-tags">
+                <span class="badge badge-cobalt">工程闭环 A 级洞察</span>
+                <span class="badge badge-ochre">全部自测数据未外核</span>
+              </div>
+            </div>
+            <div class="session-grid">
+              <ul class="bullet-list">
+                <li><strong>生态壁垒收缩（<code>00:40:01</code>）：</strong>先发生态壁垒「从原来的 100 英尺变成 10 英尺」，后发优势更明显（比喻非测量值）。</li>
+                <li><strong>语言设计目标反转（<code>00:37:20</code>）：</strong>过去追求人写得顺手，现在智能体几秒即可读完数百页文档，语言决定 Agent 交付的性能、安全与可验证上限。</li>
+                <li><strong>「编程语言就是你最好的 harness」（<code>00:36:41</code>）：</strong>明确系张宏波转述海外网红观点（ASR 记「土豆姐」，身份未核实），非本人首创。</li>
+                <li><strong>两类软件形态（<code>00:44:20–00:56:37</code>）：</strong>日抛型自动化脚本需要语言级 Wasm 沙箱；基石型高性能软件需要 SIMD/Native 与 <code>moon proof</code> 形式化验证。</li>
+                <li><strong>多 worktree 摩擦（<code>00:42:15</code>）：</strong>并行开十几个 AI worktree 时 Rust 编译慢、磁盘占用大，拖慢 Agent 验证闭环（自述 2T 硬盘每天都在删文件）。</li>
+                <li><strong>留有余地（<code>00:59:36</code>）：</strong>Fortran → C → CUDA → 智能体时代，「不一定是 MoonBit……但一定会出现一个专门为智能体设计的编程语言」。外部补证：MoonBit 官方 X 于 12-21 宣布超 1,000 万美元天使轮（美团领投）；<code>00:37:50</code> 提及 Bun 移植经读特 11-25 专访记录为 Zig → Rust 约 54 万行、11 天、最多并行 64 个 Claude、API 成本约 17 万美元；<code>01:00:12</code> 所提「以太坊联合创始人」推断可能对应 Charles Hoskinson 12-01 发布 Silverfire 库（非评价原话）。</li>
+              </ul>
+              <div>
+                <div class="caveat-box">
+                  <h4>口述未外核自测数据（勿当外部基准）</h4>
+                  <ul>
+                    <li><code>00:47:53</code>：Opus 5.5 写 SQLite，MoonBit 比 Rust 省 12% Token、语料仅约 1%；<code>00:47:02</code> 称瑞士论文对比 Gleam 通过率高近一倍（缺论文名与设置）。</li>
+                    <li><code>00:49:52 / 00:50:30</code>：下载量 300 万涨至近 1,600 万；包生态从 2,500 涨至 43,000+ 库并预测明年底约 40 万（社区帖提醒 11 月底为 3.6 万且均为团队自测）。</li>
+                    <li><code>00:32:31 / 00:57:38</code>：数百万行静态分析重写快近 10 倍、两天定制 RustDesk、17MB 断网沙箱 Office（无仓库与测试集）。</li>
+                    <li>现场群反馈偏两极：既有「现在是软广吗」「语速太快需要中译中」的受众错配吐槽，也有技术向群友将其脚本模式类比 Groovy 之于 Java。</li>
+                  </ul>
+                </div>
+                <div class="framework-box">
+                  <h4>稳健采纳策略（红队审校）</h4>
+                  <p>不要因一场演讲切换主语言；把精力用在现有栈的沙箱隔离、压短单轮编译/测试闭环耗时，以及高价值模块的形式化校验。</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Session 4: Shi Leo -->
+          <article class="session-card" data-morning-item="shi" data-searchable>
+            <div class="session-card-head">
+              <div>
+                <div class="session-kicker">SESSION 04 · 实录 10:40–11:08（相对 01:01:33–01:29:20 · 7,935 字）</div>
+                <h3>《当 AI 遇见空间计算，现实世界值得重新做一遍》</h3>
+                <p class="session-speaker">石乐欧（Leo） · ElloMeta XR Studio 创始人</p>
+              </div>
+              <div class="session-tags">
+                <span class="badge badge-sage">反常识 A 级诚实判断</span>
+                <span class="badge badge-ochre">含口述未外核数字</span>
+              </div>
+            </div>
+            <div class="session-grid">
+              <ul class="bullet-list">
+                <li><strong>86 天高强度体感（<code>01:02:31</code> / <code>01:02:52</code>）：</strong>口述「真正接触和使用 AI 才 86 天，花了 200 多亿 Token」；公司在上海成立约 15 年，2009 年从平面设计起步。</li>
+                <li><strong>内容生产已无壁垒（<code>01:14:08</code>）：</strong>数字资产与动画备齐后，花 5 小时即可把 MR 作品做成手柄可玩游戏。</li>
+                <li><strong>炫技做内容不构成生意（<code>01:15:19</code>）：</strong>引用投资人朋友圈「挂了一宿的 AI，做了 100 个游戏」，直言「大家愉悦一下自己就可以了」。</li>
+                <li><strong>「旧地翻新」（<code>01:25:11</code>）：</strong>「我们一直在旧的土地里面进行翻新，我们一直在倒腾我们自己的老客户，老的业务」。</li>
+                <li><strong>稀缺 IP 与场景清单（<code>01:10:45</code> / <code>01:28:12</code>）：</strong>重庆十八梯文化遗产项目（称 12 月 28 日上线）、复旦与浙大文保合作、武汉非遗快闪、佛山家居虚拟看房、与上海商务委洽谈的工业设备虚拟出海（属在谈/在做列表，无签约审计）。</li>
+                <li><strong>多规格场地模板（<code>01:18:32</code>）：</strong>与 VR CREATIVE 合作的 HE5 方案可适配 50 / 100 / 150 平米场地（见到非项目制经常性收入前，宜视为交付模板而非平台公司）。</li>
+              </ul>
+              <div>
+                <div class="caveat-box">
+                  <h4>口述未外核边界</h4>
+                  <ul>
+                    <li>「86 天烧 200 多亿 Token」是成本口述而非产出证明；在谈项目未核实签约金额。</li>
+                    <li>「旧地翻新」的威力依赖 15 年既有 B 端信任池。</li>
+                  </ul>
+                </div>
+                <div class="framework-box">
+                  <h4>可复用框架 · 旧地翻新三层（推演）</h4>
+                  <p>老客户（既有信任） → 稀缺资产（独家 IP / 场地 / 行业数据） → 平台化模板（一套方案适配多规格交付）。</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Session 5: Roundtable -->
+          <article class="session-card" data-morning-item="panel" data-searchable>
+            <div class="session-card-head">
+              <div>
+                <div class="session-kicker">SESSION 05 · 实录 11:09–12:09（相对 01:30:53–02:30:19 · 约 59.4 分钟 · 五轮）</div>
+                <h3>压轴圆桌《聊聊 AI 带来的新生意》</h3>
+                <p class="session-speaker">主持：宋蕴真 · 嘉宾：老麦（少数派创始人）、周琪（锦秋基金董事总经理）、王自如（AI 领域创业者，原 ZEALER 创始人）</p>
+              </div>
+              <div class="session-tags">
+                <span class="badge badge-vermilion">全场信息密度最高</span>
+                <span class="badge badge-cobalt">印刷 11:40 · 实录至 ~12:09</span>
+              </div>
+            </div>
+
+            <p style="margin:0 0 18px; color:var(--ink-secondary); font-size:14.5px;">
+              官方破题角度：「当用户说一款 AI 产品挺好用，团队怎样判断这是尝鲜还是长期付费需求」。五轮依次围绕产业周期、开发者分化、Token 机会、大睡理论与「现在不要做什么」展开。
+            </p>
+
+            <!-- Three-Party Matrix -->
+            <div class="table-wrap" style="margin-bottom:20px;">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>轮次与时间</th>
+                    <th>周琪（锦秋基金 · 投资人）</th>
+                    <th>王自如（AI 创业者 · 营收实战）</th>
+                    <th>老麦（少数派 · 产品与社区）</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>一、周期位置</strong><br><span class="mono-cell">11:10–11:16<br>01:31:55</span></td>
+                    <td>（<code>01:35:53</code>）一级市场最热是半导体、AI for Science 与具身智能；应用层今年「最不赚钱」，全链给数据中心瓶颈打工；半导体两三年后产能释放能否接住需求存在不确定性。</td>
+                    <td>（<code>01:32:45</code>）以 AI 带动全球 GDP 两位数增长为「天亮」标尺，「我们还在前一天晚上的八九点」。</td>
+                    <td>（<code>01:34:34</code>）传统行业与硬件量产依然要靠人工死磕，不能只看线上叙事。</td>
+                  </tr>
+                  <tr>
+                    <td><strong>二、开发者分化</strong><br><span class="mono-cell">11:16–11:31<br>01:37:26</span></td>
+                    <td>（<code>01:41:36–01:43:14</code>）收费从项目 / License → 卖 Token（最差）→ 卖服务、卖结果，切入人力预算；产品「做出来最不重要」，定义清楚与商业化才关键。</td>
+                    <td>（<code>01:50:44 / 01:51:10</code>）Programmer 遇身份危机，「对手是原来在门外的人」；但门外汉只能做 Demo，生产级产品仍是程序员优势。须第一天赚钱（口述 ZEALER 三条片 5 万到客单 1,000 万、营收 400 万到过亿，未外核）。</td>
+                    <td>（<code>01:38:31–01:40:03</code>）口述一位书法老师用快捷指令把待办放锁屏，在小红书卖了 30 多万，后脱离程序员自己用 AI 写 App（未外核单例）。</td>
+                  </tr>
+                  <tr>
+                    <td><strong>三、Token 机会</strong><br><span class="mono-cell">11:31–11:44<br>01:52:04</span></td>
+                    <td>（<code>01:53:41–01:54:22</code>）爆发顺序不看市场大，看<strong>结果验证成本有多低</strong>及能否建数据闭环做后训练：Coding → Math → 下一个可能是财务报表（推测）。</td>
+                    <td>（<code>01:59:48–02:05:59</code>）<strong>「疯狂烧 Token 是巨头的机会」</strong>；先算账「一个月能不能挣 1 万块买 4 个 Ultra」（<code>02:00:39</code>）；认同 AI 原生产品终须成为后训练公司（<code>02:03:48</code>）；以「龙虾/Grabbot（专名待核）」谈垂直极致体验；<code>02:05:14</code> 给出六项能力原话。</td>
+                    <td>（<code>01:56:34–01:59:34</code>）希望 AI 平权让个体赚点小钱、过富足平和生活，也可回到餐饮、咖啡、按摩等线下人际手艺。</td>
+                  </tr>
+                  <tr>
+                    <td><strong>四、大睡理论</strong><br><span class="mono-cell">11:44–11:56<br>02:05:59</span></td>
+                    <td>（<code>02:10:43–02:11:48</code>）业务随模型变强受益的人（如水管工）「你就睡吧」；多数人眼下应<strong>建好自己的模型评测体系</strong>（实测 Claude、Codex、Gemini 体感差异显著）。</td>
+                    <td>（<code>02:06:51 / 02:13:02</code>）阶层未固化前不能睡，先问本月 Token 用满没；补两段前辈叮嘱「别着急，永远有机会」与「你只有一次开枪机会」，劝勿追热词，引《科技相对论》slogan「慢几步，深几度」。</td>
+                    <td>（<code>02:07:58</code>）学 7 年中医讲阴阳平衡，结合同事肿瘤手术与父母突发疾病触动：不躺平但求平衡，守住「高效工作，品质生活」。</td>
+                  </tr>
+                  <tr>
+                    <td><strong>五、不要做什么</strong><br><span class="mono-cell">11:56–12:09<br>02:17:36</span></td>
+                    <td>（<code>02:18:13</code>）<strong>三不要：</strong>① 不要做在模型主线上（建站、写代码、纯信息交互）；② 不要再卖传统 License；③ 不要做太多终局假设（口述 Cognition 780 亿美金市值，未外核）。</td>
+                    <td>（<code>02:23:41–02:27:42</code>）做事别设限，「人教人教不会，事教人一遍就会」。人生<strong>三不要：</strong>① 千万不要负债（自嘲欠了一个亿）；② 不要停；③ 不要着急。「谁先干不重要，谁先干出名」。</td>
+                    <td>（<code>02:19:51–02:21:46</code>）<strong>两不要：</strong>① 别以为套个工作流能做一辈子，分分钟有更聪明的人摧毁体系；② 别被媒体和创投片面信息误导（自述天使轮后赴京融资被「三句话拍死」）。另补 <code>02:28:27</code> 用 <code>sspai.me</code> 三年后花 5,000 元买回 <code>sspai.com</code>。</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="callout-banner" style="margin-bottom:20px;">
+              <p><strong>主持人宋蕴真收尾（<code>02:29:15</code>）：</strong>不要试图过多占用用户的注意力，要面向「节省注意力」的机制去设计产品。</p>
+            </div>
+
+            <!-- 11:44 Highlight Quote -->
+            <div class="quote-highlight">
+              <div class="quote-highlight-meta">
+                <span>重点打标原话精确溯源 · 录音 02:05:14.970（墙上约 11:44:15）</span>
+                <span>王自如 · 极致体验与通用模型拉开差异的六项能力</span>
+              </div>
+              <blockquote>
+                「但是今天想要做成真正的极致用户体验和通用模型之间做出差异，我认为还需要有很多的原始资本的积累……商业运营能力、产品的审美、Originality、一定的融资能力、你讲故事的能力，还有营销能力。」
+              </blockquote>
+              <p class="quote-highlight-note">
+                <strong>分工拆解与红队修订：</strong>前三项（商业运营、产品审美、Originality）决定能否做出值钱差异（产品力）；后三项（融资、讲故事、营销）决定能否把价值换成资本与用户（资本力）。红队提醒：后三项只是放大器——<strong>在已经有人愿意为差异持续付钱的前提下</strong>，它们才会放大护城河。
+              </p>
+            </div>
+
+            <!-- Four Real Clashes -->
+            <div class="clash-grid">
+              <div class="clash-item">
+                <h5>交锋 ① · 大钱还是小钱</h5>
+                <p>王自如要第一天赚钱并向上跨越，老麦希望个体赚小钱过平和生活。底层一致：<strong>两人都要求先有正向现金流</strong>，差别只在目标天花板。</p>
+              </div>
+              <div class="clash-item">
+                <h5>交锋 ② · 小团队能不能做后训练</h5>
+                <p>周琪主张建数据闭环做后训练，王自如认同但点出原始资本门槛。路径是先切窄垂直场景拿现金流与真实反馈数据，再进入后训练。</p>
+              </div>
+              <div class="clash-item">
+                <h5>交锋 ③ · 睡还是不睡</h5>
+                <p>王自如认为不能睡，老麦要阴阳平衡，周琪认为随模型变好而受益的工种可睡。共识是拒绝瞎忙，分歧在投入强度。</p>
+              </div>
+              <div class="clash-item">
+                <h5>交锋 ④ · 产品重要还是商业化重要</h5>
+                <p>周琪说「做出来最不重要」，王自如强调审美与 Originality。前者说的是「实现」，后者说的是「定义与审美」——两人都确认<strong>实现本身已不再值钱</strong>。</p>
+              </div>
+            </div>
+
+            <!-- Live Audience Polarized Feedback -->
+            <div class="sentiment-box">
+              <div class="sentiment-col">
+                <h4>现场两极口碑 · 质疑与压迫感反馈（微信群一线实况）</h4>
+                <p>「有点吓人 / 有被压力到 / 过于直白」「先把你打懵了，然后输出」「非常会抓用户心理……有一些表演性人格」，以及 12:42 的「没听出啥价值」。另有现场体感吐槽「里面真的太太热了」「走道都是满的」，以及多名参会者持续追问 PPT、分会场录屏与「一人用 AI 开发的 App 如何上架应用市场」。</p>
+              </div>
+              <div class="sentiment-col">
+                <h4>现场两极口碑 · 认可与高价值反馈（微信群一线实况）</h4>
+                <p>「非常 real / 都是大实话」「有人当面再怼一次，比网上刷帖好」「思路好清晰，口条好顺」「刚才老麦都说的挺含蓄的，自如直接带节奏」，以及「这几个大佬的几句话的价值可是超过一顿饭」。现场还提供免费麦当劳套餐、咖啡与下午茶歇。</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 10-Platform Public Sentiment Summary -->
+        <div class="subsection-bar">
+          <h3 class="subsection-title">全网 10 平台当日舆情扫描（截至 13:48 快照）</h3>
+          <span class="badge badge-neutral">社媒观点不等于官方事实 · 如实记录零命中平台</span>
+        </div>
+
+        <div class="table-wrap" data-searchable>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>平台</th>
+                <th>当日命中规模</th>
+                <th>代表内容与信息差观察</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>X / Twitter</strong></td>
+                <td class="mono-cell">13 条</td>
+                <td>11:44 参会者整理圆桌金句（王自如「赚钱的感觉是可以培养」「疯狂烧 token 是巨头的生意」、老麦「普通人的生意很有搞头」）；另有「走道都是满的」「免费麦当劳」及前一日同酒店 WayToBot 1,200+ 报名 / 600+ 到场背景。</td>
+              </tr>
+              <tr>
+                <td><strong>稀土掘金沸点</strong></td>
+                <td class="mono-cell">103 / 200 条</td>
+                <td>74 条（71.8%）为统一话术的展位集章打卡模板帖，29 条原创（含王自如金句「AI 时代，你想干嘛就干嘛，你一定会失败的，兄弟」及明基编程显示器、观猹摊位返图）。</td>
+              </tr>
+              <tr>
+                <td><strong>微博</strong></td>
+                <td class="mono-cell">20+ 条</td>
+                <td><strong>@王自如AI</strong> 本人 11:33 发文感谢稀土掘金邀请附 3 张现场图；<strong>@雷科技</strong> 10:53 转述宋蕴真「物理外置注意力 / 数字外置注意力」观点；其余多为现场返图打卡。</td>
+              </tr>
+              <tr>
+                <td><strong>小红书</strong></td>
+                <td class="mono-cell">22 条</td>
+                <td>10:48–13:24 现场返图短帖，含最早一批切入下午 TRAE 分会场的笔记，及 12-25 参展方词元开物 IterxAI 预热帖。</td>
+              </tr>
+              <tr>
+                <td><strong>V2EX</strong></td>
+                <td class="mono-cell">0 直接 / 1 共振</td>
+                <td>无大会直接帖，但 12-25 热帖讨论「软件公司客户已能用 Agent 自建小系统」，与圆桌「懂业务的门外汉」判断形成场外共振。</td>
+              </tr>
+              <tr>
+                <td><strong>公众号 / 知乎 / 即刻 / B 站</strong></td>
+                <td class="mono-cell">0 条（截至 13:45）</td>
+                <td>如实记录截至采集时未检出当日大会长文或切片（B 站「掘金」被 NBA 丹佛掘金队视频严重稀释）。深度带核验复盘存在明显会后信息差窗口。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 3: 5 Public Agenda Conflict Verdicts
+         ================================================================ -->
+    <section id="conflicts" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">03 · FACT VERIFICATION</div>
+            <h2 class="section-title">5 大公开议程冲突实证裁决卡</h2>
+            <p class="section-lead">针对预热稿、官方前端脚本与第三方聚合页之间的姓名、机构及主持人分歧，全部经由官方公告、机构官网与独立媒体交叉核验给出可复查裁决。</p>
+          </div>
+          <span class="badge badge-sage">5 / 5 全部完成公开多源闭环</span>
+        </div>
+
+        <div class="verdict-grid">
+          <!-- C1 -->
+          <article class="verdict-card" data-searchable>
+            <div class="verdict-head">
+              <span class="verdict-id">CONFLICT · C1</span>
+              <span class="badge badge-sage">已裁决 · 保留历史冲突</span>
+            </div>
+            <h3>周琪（Ben）所属机构与职务</h3>
+            <div class="verdict-adopt">
+              <strong>采用口径：</strong>周琪（Ben），<strong>锦秋基金董事总经理</strong>（锦秋官网团队页写作「投资人」，两处官方表述并列保留）。
+            </div>
+            <p class="verdict-detail">
+              <strong>冲突来源：</strong>早期聚合页曾出现「绿松基金」误写。经核验掘金官方活动页、12-21 议程公告、锦秋基金官网团队页及录音 <code>01:31:04</code> 本人自报均确认系锦秋基金；Yat's List 当前 revision 4 亦已更正。早期误写成因无公开 diff 可溯。
+            </p>
+            <div class="source-links">
+              <a class="ext-link" href="https://juejin.cn/post/7721559128947507209" target="_blank" rel="noopener noreferrer">掘金官方公告 ↗</a>
+              <a class="ext-link" href="https://jinqiucapital.com/" target="_blank" rel="noopener noreferrer">锦秋基金官网 ↗</a>
+              <a class="ext-link" href="https://yatslist.com/e/qy8sq7/" target="_blank" rel="noopener noreferrer">Yat's List rev.4 ↗</a>
+            </div>
+          </article>
+
+          <!-- C2 -->
+          <article class="verdict-card" data-searchable>
+            <div class="verdict-head">
+              <span class="verdict-id">CONFLICT · C2</span>
+              <span class="badge badge-sage">已裁决 · 阶段口径演进</span>
+            </div>
+            <h3>王自如正式头衔口径</h3>
+            <div class="verdict-adopt">
+              <strong>采用口径：</strong>主头衔采用 <strong>AI 领域创业者</strong>，背景备注「原 ZEALER 创始人」。
+            </div>
+            <p class="verdict-detail">
+              <strong>冲突来源：</strong>12-04 开放报名预热稿沿用旧标签「ZEALER 创始人」，12-21 正式公告与官方活动页统一调整为「AI 领域创业者」。财联社 2025-06 报道印证其从 ZEALER、格力转向 AI 二次创业的时间线。
+            </p>
+            <div class="source-links">
+              <a class="ext-link" href="https://juejin.cn/post/7715277685957738505" target="_blank" rel="noopener noreferrer">12-04 预热稿 ↗</a>
+              <a class="ext-link" href="https://juejin.cn/post/7721559128947507209" target="_blank" rel="noopener noreferrer">12-21 正式公告 ↗</a>
+              <a class="ext-link" href="https://www.cls.cn/detail/2050943" target="_blank" rel="noopener noreferrer">财联社报道 ↗</a>
+            </div>
+          </article>
+
+          <!-- C3 -->
+          <article class="verdict-card" data-searchable>
+            <div class="verdict-head">
+              <span class="verdict-id">CONFLICT · C3</span>
+              <span class="badge badge-sage">已闭环 · 一手署名佐证</span>
+            </div>
+            <h3>老麦身份与称呼核验</h3>
+            <div class="verdict-adopt">
+              <strong>采用口径：</strong><strong>老麦（少数派创始人）</strong>，公开常用花名，本人自述「不姓麦」。
+            </div>
+            <p class="verdict-detail">
+              <strong>核验依据：</strong>补足此前缺失的独立一手佐证——少数派官网《少数派十周年：创始人老麦的十问十答》由老麦本人署名，明确记录创始人履历及花名由来，与大会官方议程及现场自报完全一致。
+            </p>
+            <div class="source-links">
+              <a class="ext-link" href="https://sspai.com/post/72041" target="_blank" rel="noopener noreferrer">少数派十周年长文 ↗</a>
+              <a class="ext-link" href="https://juejin.cn/activity/xlab2026" target="_blank" rel="noopener noreferrer">掘金活动页 ↗</a>
+            </div>
+          </article>
+
+          <!-- C4 -->
+          <article class="verdict-card" data-searchable>
+            <div class="verdict-head">
+              <span class="verdict-id">CONFLICT · C4</span>
+              <span class="badge badge-sage">已裁决 · 孤立抽取错误</span>
+            </div>
+            <h3>陈姗姗（Sandra）姓名与公司名</h3>
+            <div class="verdict-adopt">
+              <strong>采用口径：</strong><strong>陈姗姗（Sandra，网名三爪），灵蟹创作 SoloEnt 创始人兼 CEO</strong>。
+            </div>
+            <p class="verdict-detail">
+              <strong>冲突来源：</strong>联谱第三方页面孤立写作「陈赛思 / 灵麓创作」。经核验掘金官方公告、SoloEnt 官网、Sandra 个人官网及快科技、TOM、搜狐三家独立报道，六方高度一致，联谱属孤立信息抽取错误。
+            </p>
+            <div class="source-links">
+              <a class="ext-link" href="https://soloent.cn/zh/about" target="_blank" rel="noopener noreferrer">SoloEnt 官网 ↗</a>
+              <a class="ext-link" href="https://sandrass.com/" target="_blank" rel="noopener noreferrer">Sandra 个人官网 ↗</a>
+              <a class="ext-link" href="https://news.mydrivers.com/1/1174/1174894.htm" target="_blank" rel="noopener noreferrer">快科技报道 ↗</a>
+              <a class="ext-link" href="https://lianpu.com/event/2026-juejin-x-lab-annual-conference" target="_blank" rel="noopener noreferrer">冲突样本（联谱）↗</a>
+            </div>
+          </article>
+
+          <!-- C5 + Root Cause + Secondary Correction -->
+          <article class="verdict-card verdict-card--full" data-searchable>
+            <div class="verdict-head">
+              <span class="verdict-id">CONFLICT · C5 + 前端源码根因 + 次级核正</span>
+              <span class="badge badge-vermilion">实证定位官方 JS 复制粘贴错配</span>
+            </div>
+            <h3>AI 新增长现场主持人归属（苏鹏 vs 梅晨斐）与官方前端错配根因</h3>
+            <div class="verdict-adopt">
+              <strong>采用口径：</strong><strong>苏鹏</strong>主持「AI 新增长现场」（16:30–17:30 压轴圆桌改由韩昂序主持、苏鹏转任嘉宾）；<strong>梅晨斐</strong>主持「出海分会场：Build for the World」。次级核正：TRAE 分会场嘉宾宋鑫公司统一采用<strong>珠海云途觉晓科技有限公司（云途觉晓）</strong>，不采信第三方误写「云迹灵犀」。
+            </div>
+            <p class="verdict-detail">
+              <strong>物理时间与多源实证：</strong>12-21 官方人工校审公告及快科技、TOM、搜狐报道均明载苏鹏主持增长场。两场均于 13:30 同步开场，且梅晨斐 13:30–13:50 正在出海分会场主讲《年度出海观察》，物理上不可能同时主持增长场。增长分会场合作方在官方正确文本中未明列，当前保留待核实。
+            </p>
+            <div class="code-bug-box" aria-label="官方前端脚本错配根因">
+// 官方活动页数据包 ab12768.js 中的 Oe 数组错配实证：
+// 1. 「增长分会场」卡片直接复制了上一项「出海分会场」元数据：
+partner: { label: "合作方", name: "出海同学会" }, host: "梅晨斐"
+// 2. 同一数组还将 TRAE 合作方拼写为 "TARE"
+// 结论：Yat's List 等聚合页抓取官方活动页时继承了该配置 Bug，并非凭空编造。
+            </div>
+            <div class="source-links">
+              <a class="ext-link" href="https://juejin.cn/post/7721559128947507209" target="_blank" rel="noopener noreferrer">12-21 人工校审公告 ↗</a>
+              <a class="ext-link" href="https://lf-web-assets.juejin.cn/obj/juejin-web/xitu_juejin_web/ab12768.js" target="_blank" rel="noopener noreferrer">官方前端包 ab12768.js ↗</a>
+              <a class="ext-link" href="https://news.tom.com/202612/4941018188.html" target="_blank" rel="noopener noreferrer">TOM 资讯 ↗</a>
+              <a class="ext-link" href="https://m.sohu.com/a/1117764058_104421" target="_blank" rel="noopener noreferrer">搜狐报道 ↗</a>
+              <a class="ext-link" href="https://epaper.nfnews.com/nfdaily/html/202607/02/content_10174612.html" target="_blank" rel="noopener noreferrer">南方日报（宋鑫/云途觉晓）↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 4: Afternoon Tracks + Sohu Replays + 61 Images & 3 Docs
+         ================================================================ -->
+    <section id="afternoon" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">04 · AFTERNOON TRACKS, REPLAYS &amp; FIELD VISUALS</div>
+            <h2 class="section-title">下午四大分会场、搜狐官方回放与现场 61 图 / 附件解析</h2>
+            <p class="section-lead">结合官方议程、20:49 会后更新、21:13–21:23 搜狐公开直播接口快照、61 张微信现场图片分类及 3 份可读附件整理；未完成逐人带时间码转写前，保留「待逐字回放补齐」状态。</p>
+          </div>
+          <span class="badge badge-ochre">议程 · 平台快照 · 现场附件严格分层</span>
+        </div>
+
+        <!-- Sohu Official Replay Strip -->
+        <div class="subsection-bar" style="margin-top:0;">
+          <h3 class="subsection-title">搜狐官方五路公开直播 / 回放入口</h3>
+          <span class="badge badge-neutral">2026-12-26 21:13–21:23 接口快照 · 动态计数不换算质量</span>
+        </div>
+
+        <div class="sohu-grid">
+          <a class="sohu-card" href="https://3g.k.sohu.com/lr/n1094378320" target="_blank" rel="noopener noreferrer" data-searchable>
+            <span class="badge badge-sage" style="align-self:flex-start;">回放可看 · liveStatus=3</span>
+            <span class="sohu-card-title">年度大会总场</span>
+            <span class="sohu-card-stats">213,064 观看 · 12,480 赞 · .m3u8 可读</span>
+            <span class="sohu-card-cta">打开搜狐官方回放 ↗</span>
+          </a>
+
+          <a class="sohu-card" href="https://3g.k.sohu.com/lr/n1094392079" target="_blank" rel="noopener noreferrer" data-searchable>
+            <span class="badge badge-sage" style="align-self:flex-start;">回放可看 · liveStatus=3</span>
+            <span class="sohu-card-title">Agent 实践专场</span>
+            <span class="sohu-card-stats">93,697 观看 · 8,433 赞 · HLS ~3h30m</span>
+            <span class="sohu-card-cta">打开搜狐官方回放 ↗</span>
+          </a>
+
+          <a class="sohu-card" href="https://3g.k.sohu.com/lr/n1094413077" target="_blank" rel="noopener noreferrer" data-searchable>
+            <span class="badge badge-sage" style="align-self:flex-start;">回放可看 · liveStatus=3</span>
+            <span class="sohu-card-title">TRAE: OPC Code to Business</span>
+            <span class="sohu-card-stats">63,838 观看 · 3,628 赞 · .m3u8 可读</span>
+            <span class="sohu-card-cta">打开搜狐官方回放 ↗</span>
+          </a>
+
+          <a class="sohu-card" href="https://3g.k.sohu.com/lr/n1094367665" target="_blank" rel="noopener noreferrer" data-searchable>
+            <span class="badge badge-ochre" style="align-self:flex-start;">直播已结束 · playUrl=null</span>
+            <span class="sohu-card-title">AI 新增长现场</span>
+            <span class="sohu-card-stats">153,925 观看 · 14,384 赞 · 暂无回放流</span>
+            <span class="sohu-card-cta">查看搜狐直播页 ↗</span>
+          </a>
+
+          <a class="sohu-card" href="https://3g.k.sohu.com/lr/n1094442693" target="_blank" rel="noopener noreferrer" data-searchable>
+            <span class="badge badge-sage" style="align-self:flex-start;">回放可看 · liveStatus=3</span>
+            <span class="sohu-card-title">Build for the World 出海</span>
+            <span class="sohu-card-stats">86,864 观看 · 5,643 赞 · HLS ~2h32m</span>
+            <span class="sohu-card-cta">打开搜狐官方回放 ↗</span>
+          </a>
+        </div>
+
+        <!-- Afternoon Track Filter Pills -->
+        <div class="pill-tabs" role="tablist" aria-label="下午分会场筛选">
+          <button class="pill-tab is-active" type="button" role="tab" aria-selected="true" data-afternoon-tab data-filter="all">全部会场与现场解析</button>
+          <button class="pill-tab" type="button" role="tab" aria-selected="false" data-afternoon-tab data-filter="agent">Agent 实践专场</button>
+          <button class="pill-tab" type="button" role="tab" aria-selected="false" data-afternoon-tab data-filter="trae">TRAE OPC</button>
+          <button class="pill-tab" type="button" role="tab" aria-selected="false" data-afternoon-tab data-filter="growth">AI 新增长现场</button>
+          <button class="pill-tab" type="button" role="tab" aria-selected="false" data-afternoon-tab data-filter="global">出海 Build for the World</button>
+          <button class="pill-tab" type="button" role="tab" aria-selected="false" data-afternoon-tab data-filter="openmic">播客开放麦与展区</button>
+          <button class="pill-tab" type="button" role="tab" aria-selected="false" data-afternoon-tab data-filter="visuals">61 图与 3 份附件解析</button>
+        </div>
+
+        <div class="track-grid">
+          <!-- Track 1: Agent -->
+          <article class="track-card" data-afternoon-item="agent" data-searchable>
+            <div class="track-head">
+              <div>
+                <h3>Agent 实践专场</h3>
+                <div class="track-meta">13:30–17:00（详细环节；总时段另写至 17:30） · 策划：掘金 X-Lab · 主持：狼叔</div>
+              </div>
+              <span class="badge badge-ochre">待逐字回放补齐</span>
+            </div>
+            <ul class="speaker-list">
+              <li><strong>古思为</strong>（Nowledge Labs 联创兼 CEO）·《The Knowledge Layer》</li>
+              <li><strong>Archer</strong>（ego(lite) 联创）·《当 Agent 成为用户》</li>
+              <li><strong>尤毅</strong>（RouterOne 技术负责人）·《多 Agent 协同开发与工程化实践》</li>
+              <li><strong>柳宣泽</strong>（合合信息智能创新事业部资深架构师）·《合合信息 TextIn：让企业文档成为 Agentic AI 的 Context》</li>
+              <li><strong>李子骅</strong>（HeyDeer 创始人）·《离 Software Factory 还差几步？Code Review Agent 实践》</li>
+            </ul>
+            <div class="track-summary">
+              <strong>官方会后框架 + 二手工程笔记：</strong>企业工作流中的协作、权限、管理与责任须重构，合同/报告/图纸转为 Agent 可用 Context；HeyDeer 议程介绍称约 75% PR 仅经 AI 审查即合并、高风险保留人工批准（未经审计）。二手笔记提取的工程结构（上下文证据链、浏览器接管/重试/回滚、多 Agent 权限隔离）与特定演示数据（398 秒、1.64 美元、93.5%、568 题）仅作演示口径，不外推行业指标。
+            </div>
+            <div class="source-links">
+              <a class="ext-link" href="https://3g.k.sohu.com/lr/n1094392079" target="_blank" rel="noopener noreferrer">搜狐回放入口 ↗</a>
+              <a class="ext-link" href="https://juejin.cn/post/7721559128947507209" target="_blank" rel="noopener noreferrer">官方议程页 ↗</a>
+            </div>
+          </article>
+
+          <!-- Track 2: TRAE OPC -->
+          <article class="track-card" data-afternoon-item="trae" data-searchable>
+            <div class="track-head">
+              <div>
+                <h3>TRAE 分会场：OPC Code to Business</h3>
+                <div class="track-meta">13:30–17:05（14:00 正式开场 · 实拍确认落位于上午主会场） · 主持：郭璐娜</div>
+              </div>
+              <span class="badge badge-ochre">待逐字回放补齐</span>
+            </div>
+            <ul class="speaker-list">
+              <li><strong>张楷文</strong>（TRAE 产品经理）· 从 AI 编程到一人公司的首个用户（14:05–14:40）</li>
+              <li><strong>鹿诚龙</strong>（词元开物 IterxAI）·《用 TRAE 去 VibeHardware》（14:40–15:00）</li>
+              <li><strong>周泽安</strong>（必优科技）· 家庭验证场《拍拍画》（15:00–15:20）</li>
+              <li><strong>曹翔</strong>（TRAE Fellow）· 多模态古籍阅读《古籍万象智读》（15:20–15:40）</li>
+              <li><strong>郭昊闻</strong>（独立开发者）·《搬布 Bambuu AI 思维画布》（15:40–16:00）</li>
+              <li><strong>谭浩</strong>（开源太空社区）·《TRAE 助力开源太空商业航天》（16:00–16:20）</li>
+              <li><strong>黄付承</strong>（高中生独立开发者）· 真实使用中的功能取舍《动作帧 MotionFrame》（16:20–16:40）</li>
+              <li><strong>宋鑫</strong>（<strong>珠海云途觉晓科技有限公司 · 已核正</strong>）·《一个人 + TRAE，一年上架 52 款 App》（《一生人脉》，16:40–17:00）</li>
+            </ul>
+            <div class="track-summary">
+              <strong>可复用路径与证据边界：</strong>二手回放整理提炼 OPC 路径为「具体痛点与首个用户 → 最小版本与删功能 → 应用商店/作品广场分发 → 看付费、退款、留存与维护成本」。宋鑫「一年上架 52 款 App」系发布数量口径，不能直接换算收入或胜率。
+            </div>
+            <div class="source-links">
+              <a class="ext-link" href="https://3g.k.sohu.com/lr/n1094413077" target="_blank" rel="noopener noreferrer">搜狐回放入口 ↗</a>
+              <a class="ext-link" href="https://epaper.nfnews.com/nfdaily/html/202607/02/content_10174612.html" target="_blank" rel="noopener noreferrer">南方日报核正来源 ↗</a>
+              <a class="ext-link" href="https://www.woshipm.com/it/6517744.html" target="_blank" rel="noopener noreferrer">会后观察报道 ↗</a>
+              <a class="ext-link" href="https://apps.apple.com/cn/app/%E4%B8%80%E7%94%9F%E4%BA%BA%E8%84%89/id6756007860" target="_blank" rel="noopener noreferrer">一生人脉 App Store ↗</a>
+            </div>
+          </article>
+
+          <!-- Track 3: Growth -->
+          <article class="track-card" data-afternoon-item="growth" data-searchable>
+            <div class="track-head">
+              <div>
+                <h3>增长分会场：AI 新增长现场</h3>
+                <div class="track-meta">13:30–17:30（官方详细环节） · 主持：苏鹏（Datawhale 城市负责人、AGI Villa 联创）</div>
+              </div>
+              <span class="badge badge-ochre">待逐字回放补齐 · 暂无搜狐回放流</span>
+            </div>
+            <ul class="speaker-list">
+              <li><strong>刘震博士</strong>（Xsignal 奇异因子）·《海外市场 AI 应用的 1488 天》</li>
+              <li><strong>朱峰</strong>（津津乐道播客网络、声湃创始人）· 内容信任与真实选择</li>
+              <li><strong>AJ</strong>（WaytoAGI 发起人）· 社区组织化增长</li>
+              <li><strong>陆肯</strong>（LobeHub 品牌负责人）·《AI 负责 Scaling，品牌负责人味》</li>
+              <li><strong>赵旭东</strong>（阿里 ATH 事业群 Meoo）· AI 增长产品实践</li>
+              <li><strong>游臣隽</strong>（神策数据 AGW）· 增长归因与数据工程</li>
+              <li><strong>压轴圆桌《重构增长，万物新生》</strong>（16:30–17:30）· 主持：韩昂序（BAYVIS），嘉宾：许恒、苏鹏、杨伟华、杨远生</li>
+            </ul>
+            <div class="track-summary">
+              <strong>官方会后概述 + 现场线索：</strong>朱峰指出播放量本身不能回答用户是否因为主播信任而试用或购买，品牌必须追问「信任是否改变真实选择」。现场群出现「模型推荐现场」匹配度评价；搜狐接口 <code>playUrl=null</code>，暂无可验证回放地址。
+            </div>
+            <div class="source-links">
+              <a class="ext-link" href="https://3g.k.sohu.com/lr/n1094367665" target="_blank" rel="noopener noreferrer">搜狐直播页（暂无回放）↗</a>
+              <a class="ext-link" href="https://juejin.cn/post/7721559128947507209" target="_blank" rel="noopener noreferrer">官方议程页 ↗</a>
+            </div>
+          </article>
+
+          <!-- Track 4: Global -->
+          <article class="track-card" data-afternoon-item="global" data-searchable>
+            <div class="track-head">
+              <div>
+                <h3>出海分会场：Build for the World</h3>
+                <div class="track-meta">13:30–16:40（官方详细环节） · 合作：出海同学会 SEAMATE · 主持：梅晨斐</div>
+              </div>
+              <span class="badge badge-ochre">待逐字回放补齐</span>
+            </div>
+            <ul class="speaker-list">
+              <li><strong>梅晨斐</strong> · 开场《年度出海观察》（13:30–13:50）</li>
+              <li><strong>吴安琪</strong>（大观资本投资总监）·《基于硅谷的创业投资观察》</li>
+              <li><strong>陈姗姗 Sandra</strong>（灵蟹创作 SoloEnt 创始人兼 CEO）· AI 短剧全球化</li>
+              <li><strong>杜银翠</strong>（Xmind 联创）· 全球化产品打造经验</li>
+              <li><strong>吴安琪 × 张宇辰</strong>（Okou 创始人兼 CEO）· 对谈《做一个 AI 原生的全球产品》</li>
+              <li><strong>Alex 李驹</strong>（Attribuly 创始人）· 出海归因与营销增长</li>
+            </ul>
+            <div class="track-summary">
+              <strong>官方会后概述 + 现场线索：</strong>陈姗姗 Sandra 案例总结为「AI 短剧出海不能只做翻译，创作前必须先回答写给谁、在哪个平台发布、最终由谁付费」。现场线索反映「人多、很热」及持续索要录屏；搜狐 HLS 回放清单约 2 小时 32 分 27 秒。
+            </div>
+            <div class="source-links">
+              <a class="ext-link" href="https://3g.k.sohu.com/lr/n1094442693" target="_blank" rel="noopener noreferrer">搜狐回放入口 ↗</a>
+              <a class="ext-link" href="https://soloent.cn/zh/about" target="_blank" rel="noopener noreferrer">SoloEnt 官网 ↗</a>
+            </div>
+          </article>
+
+          <!-- Open Mic & Expo -->
+          <article class="track-card track-card--full" data-afternoon-item="openmic" data-searchable>
+            <div class="track-head">
+              <div>
+                <h3>全天播客开放麦「AI 时代，重新发明生意」 &amp; 互动展区（21 展位口径）</h3>
+                <div class="track-meta">总主持：朱峰 · 独家播客合作平台：声湃 · 位置：主会场对面尽头小房间（与主论坛及分会场并行）</div>
+              </div>
+              <span class="badge badge-neutral">无独立搜狐页 · 待逐字回放补齐</span>
+            </div>
+
+            <div class="session-grid">
+              <div>
+                <h4 style="margin:0 0 10px; font-size:15px; color:var(--ink-primary);">播客开放麦四段公开议程</h4>
+                <ul class="speaker-list">
+                  <li><strong>10:00–11:30 · 那些 AI 能取代和不能取代的业务</strong>（辛宝、德福、狼叔）</li>
+                  <li><strong>13:00–14:20 · 传统行业中正在如何使用 AI</strong>（德福、半只土豆）</li>
+                  <li><strong>14:50–16:10 · 2026 年我们见到的优秀 AI 产品</strong>（朱峰、老麦）</li>
+                  <li><strong>16:40–18:00 · 跨 Agent 协作解决认知问题</strong>（辛宝、Randy、古思为）</li>
+                </ul>
+                <p style="margin:10px 0 0; font-size:13px; color:var(--ink-muted);">
+                  合作播客：DAO Podcast、Web Worker、生活漫游指南、Beyond Code、不太保险（另 1 档名称未公开）。部分嘉宾未公开机构头衔，保持留白。
+                </p>
+              </div>
+
+              <div>
+                <h4 style="margin:0 0 10px; font-size:15px; color:var(--ink-primary);">互动展区 14 项可命名展位（第三方口径总计 21 个，余 7 个未公开）</h4>
+                <div class="expo-chips">
+                  <span class="expo-chip">词元开物 IterxAI</span>
+                  <span class="expo-chip">动作帧 MotionFrame</span>
+                  <span class="expo-chip">Mouth × Acid</span>
+                  <span class="expo-chip">百问兔兔星钥 AI 儿童放大镜</span>
+                  <span class="expo-chip">拍拍画 Paipaihua</span>
+                  <span class="expo-chip">搬布 Bambuu AI 思维画布</span>
+                  <span class="expo-chip">古籍万象智读</span>
+                  <span class="expo-chip">一生人脉</span>
+                  <span class="expo-chip">开源太空安全平台</span>
+                  <span class="expo-chip">EasyInput</span>
+                  <span class="expo-chip">Router Agents</span>
+                  <span class="expo-chip">AIAutoCut 自动剪辑平台</span>
+                  <span class="expo-chip">PICO XR 终端展位</span>
+                  <span class="expo-chip">合合信息企业文档展位</span>
+                </div>
+                <p style="margin:12px 0 10px; font-size:13px; color:var(--ink-secondary);">
+                  官方 20:49 会后更新给出大会总览：近 3,000 人报名、现场突破 1,000 人、60 余位嘉宾、300+ 项目申请、直播曝光突破 100 万。社媒另曝光明基 BenQ 编程显示器与「观猹」摊位。
+                </p>
+                <div class="source-links">
+                  <a class="ext-link" href="https://m.alltuu.com/album/62311f022e3ae39c3d8403735c31e707/8040407519" target="_blank" rel="noopener noreferrer">喔图官方图片直播相册 ↗</a>
+                  <a class="ext-link" href="https://juejin.cn/activity/xlab2026" target="_blank" rel="noopener noreferrer">官方活动页 ↗</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Field Visuals: 61 WeChat Images + 3 Readable Attachments -->
+          <article class="track-card track-card--full" data-afternoon-item="visuals" data-searchable>
+            <div class="track-head">
+              <div>
+                <h3>微信全天 1,483 条增量、61 张现场图片与 3 份可读附件解析结论</h3>
+                <div class="track-meta">覆盖窗口：上午 09:34–13:44 + 晚间 13:44–21:00:34（核心群 304 条 + 旁路 1,179 条） · 严格标注 C 级二手线索边界</div>
+              </div>
+              <span class="badge badge-cobalt">C 级现场线索与二手附件</span>
+            </div>
+
+            <div class="session-grid">
+              <div>
+                <h4 style="margin:0 0 10px; font-size:15px; color:var(--ink-primary);">61 张微信现场图片分类与 OCR 边界</h4>
+                <p style="margin:0 0 10px; font-size:13.5px; color:var(--ink-secondary);">
+                  晚间增量共检出 106 条候选图片消息，成功导出 61 张本地图（52 张完成解码/OCR，9 张仅文件匹配），另有 45 条无导出附件及上午 6 张加密图未解码。
+                </p>
+                <ul class="speaker-list">
+                  <li><strong>A 类 · 方法图 / 大屏（图 42–43）：</strong>可见 Agent 与企业上下文工程方法图、演示制作画面；模糊数字与作者不强行恢复。</li>
+                  <li><strong>B 类 · 议程 / 开放麦物料（图 1、24）：</strong>实证大会主视觉、五会场入口及开放麦物料存在（13:39 实拍确认 TRAE OPC 落位于上午主会场）。</li>
+                  <li><strong>C 类 · 展区 / 舞台 / 茶歇（15 张）：</strong>实证产品展示板、舞台、观众密度与下午茶歇环境，不做人脸识别或臆测完整展位名录。</li>
+                  <li><strong>D/E 类 · 无关排除与模糊匹配：</strong>非大会相关图片已彻底剔除；<code>matched</code> 状态不等价于 OCR 成功。</li>
+                </ul>
+              </div>
+
+              <div>
+                <h4 style="margin:0 0 10px; font-size:15px; color:var(--ink-primary);">3 份可读现场附件的结构化解析（不覆盖一手录音）</h4>
+                <ul class="speaker-list">
+                  <li><strong>① 群内整理 Markdown：</strong>补出 Agent 专场工程脉络——Auto / 长期运行 loop、浏览器 Agent、上下文工程、云端与本地分工、多 Agent 协同、企业文档解析（注明 ASR 专名可能有误）。</li>
+                  <li><strong>② <code>JueJinXLab-replay.html</code> 随身回放笔记：</strong>补出跨场落地要点——Agent 接管/重试/权限分层、TRAE 首个用户与删功能取舍、出海本地化/付款方/归因案例摘要（属二手整理，非官方逐字稿）。</li>
+                  <li><strong>③ 主论坛转写 PDF：</strong>与上午 5.3 万字一手录音实录交叉印证结构，存在 ASR 错字，不覆盖一手结论。</li>
+                  <li><strong>④ 不可读附件登记：</strong>仅检出文件名记录的增长转写 PDF 与 1 份 PPTX，未获可读实体，如实留白不补写。</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 5: Consensus vs Divergence + 8 Judgments + 2027 Q1 Roadmap
+         ================================================================ -->
+    <section id="roadmap" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">05 · SYNTHESIS, 8 JUDGMENTS &amp; 2027 Q1 ROADMAP</div>
+            <h2 class="section-title">跨场共识、路线分歧与 2027 Q1 四阶段行动清单</h2>
+            <p class="section-lead">明确区分嘉宾原话依据与综合商业推演，沉淀 5 条跨场共识、4 处路线分歧、8 条可迁移商业判断、2027 Q1 四阶段闭环与四类人群 7/30 天自查表。</p>
+          </div>
+          <span class="badge badge-cobalt">D 级综合推演 · 明确标示原话来源</span>
+        </div>
+
+        <div class="dual-columns">
+          <article class="panel-card" data-searchable>
+            <h3>
+              <span>5 条全天跨场共识</span>
+              <span class="badge badge-sage">五轨交汇推演</span>
+            </h3>
+            <ol class="numbered-list">
+              <li>
+                <span class="numbered-dot">1</span>
+                <span><strong>价值单位是可验收结果</strong>，不是生成了多少内容或代码。</span>
+              </li>
+              <li>
+                <span class="numbered-dot">2</span>
+                <span><strong>Agent 生产化上限由边界、权限、上下文、验证和人工责任决定</strong>，不能只看模型强弱。</span>
+              </li>
+              <li>
+                <span class="numbered-dot">3</span>
+                <span><strong>商业化从卖功能 / License 迁移到让特定付费方获得结果</strong>，但收入、毛利和续费仍须自行验证。</span>
+              </li>
+              <li>
+                <span class="numbered-dot">4</span>
+                <span><strong>上下文、数据、老客户关系和品牌信任更稀缺</strong>，内容规模本身不是护城河。</span>
+              </li>
+              <li>
+                <span class="numbered-dot">5</span>
+                <span><strong>先做小而可回放的实验</strong>，跑通单点闭环后再决定是否规模化。</span>
+              </li>
+            </ol>
+          </article>
+
+          <article class="panel-card" data-searchable>
+            <h3>
+              <span>4 处核心路线分歧</span>
+              <span class="badge badge-vermilion">按资源禀赋取舍</span>
+            </h3>
+            <ol class="numbered-list">
+              <li>
+                <span class="numbered-dot">1</span>
+                <span><strong>基础层 / 平台 vs 垂直结果产品：</strong>上午贴近语言、沙箱与平台化，下午更贴近企业文档、浏览器、硬件、联系人与全球化窄场景交付。</span>
+              </li>
+              <li>
+                <span class="numbered-dot">2</span>
+                <span><strong>自动化覆盖率 vs 人工责任边界：</strong>低风险、可回滚步骤自动化，权限、付款、发布、生产配置与本地化判断仍需人工闸门。</span>
+              </li>
+              <li>
+                <span class="numbered-dot">3</span>
+                <span><strong>内容分发规模 vs 信任 / 稀缺资产优先：</strong>AI 可扩展执行量，但品牌承诺、社区规则与真实付费行为必须单独埋点验证。</span>
+              </li>
+              <li>
+                <span class="numbered-dot">4</span>
+                <span><strong>全球多市场扩张 vs 单市场现金流验证：</strong>缺少当地付款方、留存、退款与归因数据就盲目扩张，无法证明 PMF。</span>
+              </li>
+            </ol>
+          </article>
+        </div>
+
+        <!-- 8 Transferable Commercial Judgments -->
+        <div class="subsection-bar">
+          <h3 class="subsection-title">8 条可迁移商业判断（原话依据 vs 商业推演）</h3>
+          <span class="badge badge-neutral">一句话：把实现成本交给 AI，把判断、信任和结果责任留给自己，按结果定价</span>
+        </div>
+
+        <div class="table-wrap" data-searchable>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>判断</th>
+                <th>原话依据（时间戳）</th>
+                <th>商业推演与红队风险提示</th>
+                <th>适用人群</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="mono-cell">J1</td>
+                <td><strong>定价从工时改为结果</strong></td>
+                <td>周琪 <code>01:43:14</code>、<code>02:18:13</code>；张治强 <code>00:25:04</code></td>
+                <td>能按结果收费就别按席位收费；红队陷阱：卖结果可能把毛利与交付人力重新绑回去。</td>
+                <td>AI 创业者、开发者</td>
+              </tr>
+              <tr>
+                <td class="mono-cell">J2</td>
+                <td><strong>先选验证成本低的场景</strong></td>
+                <td>周琪 <code>01:53:41</code>、<code>01:54:22</code></td>
+                <td>优先代码、数学、报表、对账等可机检领域，数据闭环最快。</td>
+                <td>AI 创业者、产品经理</td>
+              </tr>
+              <tr>
+                <td class="mono-cell">J3</td>
+                <td><strong>避开模型厂商主线</strong></td>
+                <td>周琪 <code>02:18:13</code>；宋蕴真 <code>00:01:11</code></td>
+                <td>建站、通用写代码、纯问答易被顺手吞噬；主线每季度都在移动，须按季重画边界。</td>
+                <td>所有人</td>
+              </tr>
+              <tr>
+                <td class="mono-cell">J4</td>
+                <td><strong>算力账前置</strong></td>
+                <td>王自如 <code>02:00:39</code></td>
+                <td>产品最低生存线是月收入覆盖其消耗的模型订阅与 API 账单。</td>
+                <td>OPC、独立开发者</td>
+              </tr>
+              <tr>
+                <td class="mono-cell">J5</td>
+                <td><strong>护城河在客户与稀缺资产</strong></td>
+                <td>石乐欧 <code>01:15:19</code>、<code>01:25:11</code>；张治强 <code>00:23:31</code></td>
+                <td>从老客户、独家 IP、行业数据切入，不与无限 AI 内容拼产量。</td>
+                <td>内容变现、B 端服务商</td>
+              </tr>
+              <tr>
+                <td class="mono-cell">J6</td>
+                <td><strong>做替用户省注意力的产品</strong></td>
+                <td>宋蕴真 <code>00:11:19</code>、<code>02:29:15</code></td>
+                <td>抢注意力与大厂正面竞争；代管注意力切入增量（外置注意力目前仍属假说）。</td>
+                <td>产品经理、Agent 开发者</td>
+              </tr>
+              <tr>
+                <td class="mono-cell">J7</td>
+                <td><strong>建立私有模型评测集</strong></td>
+                <td>周琪 <code>02:10:43</code>、<code>02:11:48</code></td>
+                <td>谁先在自家真实任务上测出新模型变强或退化，谁就先吃红利。</td>
+                <td>开发者、AI 创业者</td>
+              </tr>
+              <tr>
+                <td class="mono-cell">J8</td>
+                <td><strong>轻资产、零新增负债留牌桌</strong></td>
+                <td>王自如 <code>02:24:09</code>、<code>02:27:00</code>；老麦 <code>02:28:27</code></td>
+                <td>快速变化期保留转身能力比单次豪赌更重要（不负债针对个人杠杆，有回款设备另算）。</td>
+                <td>OPC、内容创业者</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 2027 Q1 4-Phase Roadmap -->
+        <div class="subsection-bar">
+          <h3 class="subsection-title">2027 Q1 四阶段商业闭环路线图（综合推演）</h3>
+          <span class="badge badge-ochre">非大会官方规划 · 每阶段附硬性停止条件</span>
+        </div>
+
+        <div class="roadmap-grid">
+          <article class="roadmap-step" data-searchable>
+            <span class="roadmap-week">STAGE 01 · 第 1–2 周</span>
+            <h4>窄场景定义</h4>
+            <div class="roadmap-block">
+              <strong>核心动作</strong>
+              选一个能接触真实业务数据、结果可验收的任务，写清用户、付款方、错误成本和人工边界。
+            </div>
+            <div class="roadmap-block">
+              <strong>交付证据</strong>
+              任务卡、20 条私有评测样本、权限与风险分级表。
+            </div>
+            <div class="roadmap-stop">
+              <strong>停止条件：</strong>无真实数据或无法定义输出「对 / 错」。
+            </div>
+          </article>
+
+          <article class="roadmap-step" data-searchable>
+            <span class="roadmap-week">STAGE 02 · 第 3–5 周</span>
+            <h4>Agent / OPC 最小交付</h4>
+            <div class="roadmap-block">
+              <strong>核心动作</strong>
+              用 Agent、TRAE 或现有工具做最小闭环，保留人工接管、回滚、证据链和单次成本记录。
+            </div>
+            <div class="roadmap-block">
+              <strong>交付证据</strong>
+              可回放运行日志、输入输出样本、成本与耗时表。
+            </div>
+            <div class="roadmap-stop">
+              <strong>停止条件：</strong>结果不能稳定验收，或人工复核成本高于交付价值。
+            </div>
+          </article>
+
+          <article class="roadmap-step" data-searchable>
+            <span class="roadmap-week">STAGE 03 · 第 6–9 周</span>
+            <h4>信任与付费验证</h4>
+            <div class="roadmap-block">
+              <strong>核心动作</strong>
+              用品牌 / 社区 / 应用商店 / 海外渠道获取小批真实用户，分别记录试用、付费、退款、复购。
+            </div>
+            <div class="roadmap-block">
+              <strong>交付证据</strong>
+              付费事件、留存、退款、来源归因、一线用户访谈。
+            </div>
+            <div class="roadmap-stop">
+              <strong>停止条件：</strong>只有播放 / 收藏 / 下载，没有重复使用或真金白银付费。
+            </div>
+          </article>
+
+          <article class="roadmap-step" data-searchable>
+            <span class="roadmap-week">STAGE 04 · 第 10–13 周</span>
+            <h4>复制或停止</h4>
+            <div class="roadmap-block">
+              <strong>核心动作</strong>
+              将已验证的市场经验复制到第二个渠道或国家，保留本地化和人工责任；否则停止扩张并回收成本。
+            </div>
+            <div class="roadmap-block">
+              <strong>交付证据</strong>
+              迁移对照表、第二市场实验报告、复盘与退出记录。
+            </div>
+            <div class="roadmap-stop">
+              <strong>停止条件：</strong>付款方不清、归因断裂、合规或边际成本失控。
+            </div>
+          </article>
+        </div>
+
+        <!-- Role-Based 7-Day / 30-Day Checklist -->
+        <div class="subsection-bar">
+          <h3 class="subsection-title">四类人群 7 天 / 30 天可验收行动清单</h3>
+          <span class="badge badge-neutral">每项区分「原话依据」与「推演动作」</span>
+        </div>
+
+        <div class="pill-tabs" role="tablist" aria-label="角色行动清单切换">
+          <button class="pill-tab is-active" type="button" role="tab" aria-selected="true" data-role-tab="founder" data-filter="founder">AI 创业者</button>
+          <button class="pill-tab" type="button" role="tab" aria-selected="false" data-role-tab="opc" data-filter="opc">OPC 一人公司</button>
+          <button class="pill-tab" type="button" role="tab" aria-selected="false" data-role-tab="dev" data-filter="dev">开发者 / 产品经理</button>
+          <button class="pill-tab" type="button" role="tab" aria-selected="false" data-role-tab="creator" data-filter="creator">内容变现从业者</button>
+        </div>
+
+        <div class="role-grid">
+          <!-- Founder -->
+          <article class="action-card" data-role-item="founder" data-searchable>
+            <div class="action-head">
+              <span class="badge badge-vermilion">7 天行动</span>
+              <span class="badge badge-neutral">周琪 01:43:14 + 推演</span>
+            </div>
+            <p><strong>列出 3 个现有功能改写成「按结果承诺报价」</strong>（如每份报表 X 元而非每席位月费），找 5 个客户询价。</p>
+            <div class="action-verify">验收标准：5 份客户反馈，至少 1 位愿意按结果付费。</div>
+          </article>
+
+          <article class="action-card" data-role-item="founder" data-searchable>
+            <div class="action-head">
+              <span class="badge badge-vermilion">7 天行动</span>
+              <span class="badge badge-neutral">周琪 02:18:13</span>
+            </div>
+            <p><strong>用周琪「三不要」自查赛道：</strong>若通用模型下个版本即可覆盖核心功能，立即标红并重画边界。</p>
+            <div class="action-verify">验收标准：输出一页「模型主线风险自查表」。</div>
+          </article>
+
+          <article class="action-card" data-role-item="founder" data-searchable>
+            <div class="action-head">
+              <span class="badge badge-cobalt">30 天行动</span>
+              <span class="badge badge-neutral">周琪 01:53:41 + 推演</span>
+            </div>
+            <p><strong>搭建可机检子任务数据闭环：</strong>串联「输入 → 模型 → 自动校验 → 回流数据」。</p>
+            <div class="action-verify">验收标准：跑满 100 条以上真实样本，统计自动校验通过率。</div>
+          </article>
+
+          <!-- OPC -->
+          <article class="action-card" data-role-item="opc" data-searchable>
+            <div class="action-head">
+              <span class="badge badge-vermilion">7 天行动</span>
+              <span class="badge badge-neutral">王自如 02:00:39</span>
+            </div>
+            <p><strong>写下当月 AI 订阅与算力总成本 C，对照产品当月收入 R：</strong>R &lt; C 时立即写出止损或提价方案。</p>
+            <div class="action-verify">验收标准：产出 R / C 月度对账表。</div>
+          </article>
+
+          <article class="action-card" data-role-item="opc" data-searchable>
+            <div class="action-head">
+              <span class="badge badge-vermilion">7 天行动</span>
+              <span class="badge badge-neutral">老麦 01:40:03（单例）+ 推演</span>
+            </div>
+            <p><strong>极简功能预售验证：</strong>先不写完整 App，把单一痛点放到小红书或公众号做真实预售测试。</p>
+            <div class="action-verify">验收标准：上线 1 篇实测笔记，记录曝光、私信与成交数。</div>
+          </article>
+
+          <article class="action-card" data-role-item="opc" data-searchable>
+            <div class="action-head">
+              <span class="badge badge-cobalt">30 天行动</span>
+              <span class="badge badge-neutral">王自如 02:05:14 / 02:24:09</span>
+            </div>
+            <p><strong>六项能力自评补短板 + 零新增经营性负债纪律：</strong>给六项能力打 1–5 分挑最低两项实战；长期支出全改月付。</p>
+            <div class="action-verify">验收标准：前后两次自评 + 2 份实战记录 + 月末负债零新增。</div>
+          </article>
+
+          <!-- Dev / PM -->
+          <article class="action-card" data-role-item="dev" data-searchable>
+            <div class="action-head">
+              <span class="badge badge-vermilion">7 天行动</span>
+              <span class="badge badge-neutral">周琪 02:10:43</span>
+            </div>
+            <p><strong>建立 20 条真实业务私有评测集：</strong>在 Claude、Codex、Gemini 上同条件实测通过率、耗时与成本。</p>
+            <div class="action-verify">验收标准：形成可复跑评测矩阵，每次模型发版即重跑。</div>
+          </article>
+
+          <article class="action-card" data-role-item="dev" data-searchable>
+            <div class="action-head">
+              <span class="badge badge-vermilion">7 天行动</span>
+              <span class="badge badge-neutral">张宏波 00:42:15 + 推演</span>
+            </div>
+            <p><strong>压短 Agent 工程验证回路：</strong>统计一轮「改代码 → 编译测试 → 反馈」耗时，消除最慢环节。</p>
+            <div class="action-verify">验收标准：耗时基线报告 + 至少 1 项提速或沙箱优化。</div>
+          </article>
+
+          <article class="action-card" data-role-item="dev" data-searchable>
+            <div class="action-head">
+              <span class="badge badge-cobalt">30 天行动</span>
+              <span class="badge badge-neutral">张宏波 00:57:38 / 宋蕴真 02:29:15</span>
+            </div>
+            <p><strong>用 AI 定制私人版开源工具，或按「节省注意力」重塑一项核心功能</strong>（自动执行、仅异常提醒）。</p>
+            <div class="action-verify">验收标准：可运行定制版复盘，或改版后操作步骤减少而留存不降。</div>
+          </article>
+
+          <!-- Creator -->
+          <article class="action-card" data-role-item="creator" data-searchable>
+            <div class="action-head">
+              <span class="badge badge-vermilion">7 天行动</span>
+              <span class="badge badge-neutral">老麦 02:21:46 / 石乐欧 01:15:19</span>
+            </div>
+            <p><strong>停掉一项 AI 批量产内容任务，改写 1 篇只有你能写的一手经验稿</strong>，对比两者互动率。</p>
+            <div class="action-verify">验收标准：1 篇一手深稿 + 互动/转化对比数据。</div>
+          </article>
+
+          <article class="action-card" data-role-item="creator" data-searchable>
+            <div class="action-head">
+              <span class="badge badge-vermilion">7 天行动</span>
+              <span class="badge badge-neutral">石乐欧 01:25:11 + 推演</span>
+            </div>
+            <p><strong>盘点手头稀缺资产：</strong>梳理独家渠道、老客户、行业数据与线下场地，逐项写出变现方案。</p>
+            <div class="action-verify">验收标准：完成资产清单，30 天内向 1 位老客户送达 AI 体验升级提案。</div>
+          </article>
+
+          <article class="action-card" data-role-item="creator" data-searchable>
+            <div class="action-head">
+              <span class="badge badge-cobalt">30 天行动</span>
+              <span class="badge badge-neutral">王自如 02:16:11 + 推演</span>
+            </div>
+            <p><strong>把追热点改成长期专栏：</strong>沉淀「慢几步，深几度」的系列方法论内容资产。</p>
+            <div class="action-verify">验收标准：专栏定位 + 4 期选题表，30 天内稳定更新至少 2 期。</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 6: Public Sources & Evidence Boundaries
+         ================================================================ -->
+    <section id="sources" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">06 · SOURCES &amp; EVIDENCE BOUNDARY</div>
+            <h2 class="section-title">公开来源核验与全天证据边界说明</h2>
+            <p class="section-lead">所有公开外链均来自官方活动页、会后更新页、搜狐公开直播入口、机构官网与权威媒体报道，清晰划分四级证据与未闭环缺口。</p>
+          </div>
+          <span class="badge badge-sage">公开来源可复查 · 缺口如实留白</span>
+        </div>
+
+        <div class="evidence-legend">
+          <div class="legend-item">
+            <h4>A 级 · 一手公开与现场实录</h4>
+            <p>上午 09:39–12:34 约 5.3 万字现场录音时间戳、掘金官方活动页、12-21 议程公告及 20:49 会后更新页。</p>
+          </div>
+          <div class="legend-item">
+            <h4>B 级 · 机构官网与平台接口</h4>
+            <p>锦秋、少数派、SoloEnt、Sandra 官网、南方日报、财联社、搜狐五路直播页与喔图 official=1 元数据。</p>
+          </div>
+          <div class="legend-item">
+            <h4>C 级 · 现场口碑与二手附件</h4>
+            <p>微信现场 1,483 条增量聚合、61 图 OCR 分类、3 份可读附件与全网社媒舆情，不覆盖一手录音。</p>
+          </div>
+          <div class="legend-item">
+            <h4>D 级 · 红队审校与商业推演</h4>
+            <p>红队 3 条过滤器、A/B/C/D 分级、跨场共识与分歧、8 条商业判断及 2027 Q1 路线图，非嘉宾原话。</p>
+          </div>
+        </div>
+
+        <div class="table-wrap" data-searchable>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>类别</th>
+                <th>来源名称</th>
+                <th>核验用途与边界</th>
+                <th>公开链接</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="badge badge-cobalt">官方核心</span></td>
+                <td>2026 JueJinXLab 官方活动页</td>
+                <td>活动基础信息、12 件展区精选作品、合作伙伴名录</td>
+                <td><a href="https://juejin.cn/activity/xlab2026" target="_blank" rel="noopener noreferrer">juejin.cn/activity/xlab2026 ↗</a></td>
+              </tr>
+              <tr>
+                <td><span class="badge badge-cobalt">官方核心</span></td>
+                <td>12-21 四大分会场议程公告（含 20:49 会后更新）</td>
+                <td>人工校审的各分会场主持与嘉宾名单、会后总览数据与概述</td>
+                <td><a href="https://juejin.cn/post/7721559128947507209" target="_blank" rel="noopener noreferrer">juejin.cn/post/7721559128947507209 ↗</a></td>
+              </tr>
+              <tr>
+                <td><span class="badge badge-cobalt">官方前端</span></td>
+                <td>官方活动页静态数据包 <code>ab12768.js</code></td>
+                <td>逐环节时段明细及增长分会场元数据复制错配的源码实证</td>
+                <td><a href="https://lf-web-assets.juejin.cn/obj/juejin-web/xitu_juejin_web/ab12768.js" target="_blank" rel="noopener noreferrer">ab12768.js ↗</a></td>
+              </tr>
+              <tr>
+                <td><span class="badge badge-cobalt">官方预告</span></td>
+                <td>12-04 开放观众报名公告 / 11-19 招募公告</td>
+                <td>核验王自如头衔从预热到正式议程的口径演进、展区招募机制</td>
+                <td><a href="https://juejin.cn/post/7715277685957738505" target="_blank" rel="noopener noreferrer">12-04 ↗</a> · <a href="https://juejin.cn/post/7709680714968580159" target="_blank" rel="noopener noreferrer">11-19 ↗</a></td>
+              </tr>
+              <tr>
+                <td><span class="badge badge-sage">官方影像</span></td>
+                <td>喔图 Alltuu 官方图片直播相册</td>
+                <td><code>official=1</code> 公开相册入口（照片分组接口返回 403，不推测总数）</td>
+                <td><a href="https://m.alltuu.com/album/62311f022e3ae39c3d8403735c31e707/8040407519" target="_blank" rel="noopener noreferrer">m.alltuu.com 相册入口 ↗</a></td>
+              </tr>
+              <tr>
+                <td><span class="badge badge-sage">机构官网</span></td>
+                <td>锦秋基金 / 少数派 / SoloEnt / Sandra 官网</td>
+                <td>C1 周琪、C3 老麦、C4 陈姗姗 Sandra 身份与机构一手闭环</td>
+                <td>
+                  <a href="https://jinqiucapital.com/" target="_blank" rel="noopener noreferrer">锦秋 ↗</a> ·
+                  <a href="https://sspai.com/post/72041" target="_blank" rel="noopener noreferrer">少数派 ↗</a> ·
+                  <a href="https://soloent.cn/zh/about" target="_blank" rel="noopener noreferrer">SoloEnt ↗</a> ·
+                  <a href="https://sandrass.com/" target="_blank" rel="noopener noreferrer">Sandra ↗</a>
+                </td>
+              </tr>
+              <tr>
+                <td><span class="badge badge-neutral">权威媒体</span></td>
+                <td>南方日报 / 财联社 / 快科技 / TOM / 搜狐 / 品玩 / 读特</td>
+                <td>宋鑫云途觉晓、王自如 AI 创业履历、圆桌破题与 Bun 移植背景核验</td>
+                <td>
+                  <a href="https://epaper.nfnews.com/nfdaily/html/202607/02/content_10174612.html" target="_blank" rel="noopener noreferrer">南方日报 ↗</a> ·
+                  <a href="https://www.cls.cn/detail/2050943" target="_blank" rel="noopener noreferrer">财联社 ↗</a> ·
+                  <a href="https://www.pingwest.com/a/320255" target="_blank" rel="noopener noreferrer">品玩 ↗</a> ·
+                  <a href="https://m.dutenews.com/n/article/60138016" target="_blank" rel="noopener noreferrer">读特 ↗</a>
+                </td>
+              </tr>
+              <tr>
+                <td><span class="badge badge-neutral">公开动态</span></td>
+                <td>MoonBit 官方 X / 王自如微博 / 雷科技微博 / WayToBot Luma</td>
+                <td>MoonBit 天使轮公告、嘉宾现场发文、「外置注意力」转述与前日关联活动</td>
+                <td>
+                  <a href="https://x.com/moonbitlang/status/2134960732567728472" target="_blank" rel="noopener noreferrer">MoonBit ↗</a> ·
+                  <a href="https://weibo.com/1734741902/RxHXq6Tsu" target="_blank" rel="noopener noreferrer">王自如 ↗</a> ·
+                  <a href="https://weibo.com/5061312402/RxHHbEZcY" target="_blank" rel="noopener noreferrer">雷科技 ↗</a> ·
+                  <a href="https://luma.com/vtpi7lcj" target="_blank" rel="noopener noreferrer">WayToBot ↗</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout-banner callout-banner--ochre">
+          <div>
+            <strong>当前仍待补证的全天最终缺口（如实留白）：</strong>
+            <p>① 09:39 前开场句首、现场 PPT/Demo 画面与下午四大分会场/开放麦逐人带时间码现场转写；② 「AI 新增长现场」在快照窗口期 <code>playUrl=null</code>，开放麦无独立搜狐页；③ 21 个展位中余 7 个名录与喔图照片分组数未公开，公众号参会指南原文受验证码拦截；④ 若干 ASR 专名（「Grabbot / 龙虾」「土豆姐」等）与自测数字待对照回放逐页核验。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <h2 class="footer-title">2026 JueJinXLab 年度大会 · 全天深度复盘手册</h2>
+        <p class="footer-note">
+          本公开版基于 2026-12-26 现场一手记录与公开议程多模型交叉核验整理，完整沉淀全天核心纪要、原话时间戳、红队评审、冲突裁决、现场影像与行动清单。
+        </p>
+      </div>
+      <div class="footer-meta">
+        <div>EDITION · FULL-DAY REVIEW</div>
+        <div>LOCATION · SHENZHEN · 2026-12-26</div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" type="button" aria-label="返回顶部">↑</button>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
