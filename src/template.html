@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>掘金 XLab 2026：AI 带来的新生意 · 全天深度复盘学习手册</title>
+<meta name="description" content="2026 JueJinXLab 年度大会（12 月 26 日 · 深圳）全天深度复盘：宋蕴真开场、张治强产业重构、张宏波 MoonBit、石乐欧空间计算、老麦×周琪×王自如 60 分钟圆桌、Agent 实践五位讲者架构拆解、TRAE OPC、AI 新增长、出海 Build for the World，附 30 问、20 盲点、{{PB_COUNT}} 条可落地 SOP 与交互学习工作台。">
+<meta name="theme-color" content="#0f1729">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e80ff'/%3E%3Cpath d='M32 12 52 26 32 40 12 26Z' fill='%23fff'/%3E%3Cpath d='M18 36 32 46 46 36' stroke='%23fff' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="topbar" id="top">
+  <div class="topbar-in">
+    <a class="brand" href="#hero" aria-label="回到首页">
+      <span class="brand-mark">XLab<i>26</i></span>
+      <span class="brand-name">掘金大会深度复盘</span>
+    </a>
+    <div class="nav-group">
+      <nav class="nav" aria-label="主导航">
+        <a href="#ch00">导读</a>
+        <a href="#ch01">主论坛</a>
+        <a href="#ch06">Agent 专场</a>
+        <a href="#ch11">分会场</a>
+        <a href="#ch14">共识</a>
+        <a href="#ch15">30 问</a>
+        <a href="#lab">工作台</a>
+        <a href="#appendix">附录</a>
+      </nav>
+      <div class="search" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="searchInput" type="search" placeholder="全站检索 · 按 / " autocomplete="off" aria-label="全站关键词检索">
+      </div>
+      <button class="search-toggle" id="searchToggle" type="button" aria-label="打开检索">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-search" id="mobileSearch">
+    <input id="searchInputMobile" type="search" placeholder="检索嘉宾、原话、案例…" autocomplete="off" aria-label="移动端检索">
+  </div>
+  <nav class="mobile-strip" aria-label="章节快速导航">{{MOBILE_NAV}}</nav>
+</header>
+
+<div class="search-hud" id="searchHud" hidden>
+  <span id="searchCount">0 处</span>
+  <button type="button" id="searchPrev" aria-label="上一处">↑</button>
+  <button type="button" id="searchNext" aria-label="下一处">↓</button>
+  <button type="button" id="searchClear" aria-label="清除检索">×</button>
+</div>
+
+<main>
+  <section class="hero" id="hero">
+    <div class="hero-in">
+      <p class="pill"><span class="dot"></span>2026.12.26 · 深圳<span class="pill-long">大中华希尔顿</span> · 26.6 万字一手素材<span class="pill-long">逐段</span>精读</p>
+      <h1>掘金 XLab 2026：AI 带来的新生意</h1>
+      <p class="hero-sub">上午 5.3 万字主论坛逐字稿 + 下午四会场 21.3 万字回放与 55 张直播截图，拆成 {{CH_COUNT}} 章能直接抄作业的深度手册：原话、案例、架构、推理链与 SOP，外加一张可筛选、可勾选的学习工作台。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#ch00">从全局地图开始读</a>
+        <a class="btn btn-ghost" href="#lab">打开学习工作台</a>
+      </div>
+    </div>
+    <div class="trust">
+      <div><b>26.6 万字</b><span>主论坛逐字稿 + 四会场回放包</span></div>
+      <div><b>5 会场 · 39 位</b><span>署名讲者逐人拆解</span></div>
+      <div><b>{{CH_COUNT}} 章 · 30 问</b><span>20 个盲点 · 现场彩蛋</span></div>
+      <div><b>{{PB_COUNT}} 条 SOP</b><span>按会场与角色筛选</span></div>
+    </div>
+  </section>
+
+  <div class="reader">
+    <aside class="toc" aria-label="章节目录">
+      <div class="toc-head">
+        <span>目录</span>
+        <span class="toc-read" id="tocRead">已读 0 章</span>
+      </div>
+      <ol class="toc-list">
+{{TOC}}
+      </ol>
+    </aside>
+    <article class="content">
+{{CHAPTERS}}
+    </article>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-in">
+    <div>
+      <b>掘金 XLab 2026 · 全天深度复盘学习手册</b>
+      <p>社区独立公益整理，基于大会当天授权转写、参会者整理稿、直播截图与公开议程。嘉宾口述数字未经审计，口径与勘误统一见附录。与文中任何厂商无合作或分佣关系。</p>
+    </div>
+    <div class="footer-links">
+      <a href="#ch00">全局地图</a>
+      <a href="#lab">学习工作台</a>
+      <a href="#appendix">勘误与来源</a>
+      <a href="https://juejin.cn/activity/xlab2026" target="_blank" rel="noopener">官方活动页</a>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data_workbench.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
