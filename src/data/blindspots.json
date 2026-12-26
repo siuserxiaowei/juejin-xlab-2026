@@ -3,150 +3,150 @@
     "id": "B01",
     "track": "all",
     "text": "主论坛的“新生意”可能先卖责任与审计，而不是先卖模型调用。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B02",
     "track": "all",
     "text": "代码成本下降会抬高判断成本，需求定义不清会让返工更快发生。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B03",
     "track": "all",
     "text": "企业试点失败常常不是模型不够强，而是付款方没有共同签验收标准。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B04",
     "track": "all",
     "text": "结果收费看似贴近价值，却把交付、退款和责任风险一并压给小团队。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B05",
     "track": "all",
     "text": "现场人数和直播曝光无法推出可用用户，更无法推出利润。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B06",
     "track": "all",
     "text": "“一人公司”并不等于永远单人，客服、合规、场景合作和信任仍需要协作。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B07",
     "track": "all",
     "text": "Agent 的上下文越多，隐私边界和过时记忆造成的误导风险越大。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B08",
     "track": "all",
     "text": "有状态执行省上下文，却会增加恢复、并发和权限测试负担。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B09",
     "track": "all",
     "text": "无状态执行易重启，却可能把最关键的决策背景丢在外置系统里。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B10",
     "track": "all",
     "text": "代码审查通过不代表需求正确，语义偏差可生成完全可运行的错误产品。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B11",
     "track": "all",
     "text": "文档 RAG 的价值在来源、权限和版本，回答流畅度只是表层指标。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B12",
     "track": "all",
     "text": "多 Agent 并行只有在依赖真正独立时才省时，顺序规划拆开可能更慢。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B13",
     "track": "all",
     "text": "TRAE 发布速度越快，商店素材、隐私页、版本兼容和退款债务越容易堆积。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B14",
     "track": "all",
     "text": "删除低可靠功能会让 Demo 变短，却可能让复购变高。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B15",
     "track": "all",
     "text": "训练视频、联系人和古籍版权都是产品门禁，不是发布后再补的页面。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B16",
     "track": "all",
     "text": "增长内容规模化以后，品牌记忆点会比内容产量更稀缺。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B17",
     "track": "all",
     "text": "GitHub 收藏是关注信号，不能当复购或付费的代理指标。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B18",
     "track": "all",
     "text": "广告 Agent 最危险的不是不会分析，而是错误规则能自动花钱。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B19",
     "track": "all",
     "text": "播放量高可能代表议题吸引人，也可能代表用户只把内容当资讯消费。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B20",
     "track": "all",
     "text": "出海翻译完成不代表本地化完成，付款方和平台格式决定产品形状。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B21",
     "track": "all",
     "text": "“先海外再研发”与“国内首单先验”并不矛盾，关键是先验证谁愿意付款。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B22",
     "track": "all",
     "text": "归因模型把一个订单分给多个渠道时，历史收入可能被重复认领。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B23",
     "track": "all",
     "text": "预测机会不是收入，哪怕预测区间看起来很精确。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B24",
     "track": "all",
     "text": "展位数量的第三方复述不能补齐缺失展位名录，空白应保留为空白。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   },
   {
     "id": "B25",
     "track": "all",
     "text": "微信群里的两极口碑比单一好评更有价值，它暴露了内容预期和现场体验的错位。",
-    "source": "BOOST-03 B"
+    "source": "红队盲点复盘"
   }
 ]

@@ -39,7 +39,7 @@ juejin-xlab-2026/
 │   ├── chapters/           # ch00–ch17 Markdown 源（:::tldr / :::quote / :::chain、<!-- SVG:... --> 占位、![图注](assets/slides/...)）
 │   ├── svg_diagrams/       # 20 张原生 SVG + svg_manifest.json（图题与图注）
 │   └── data/               # playbook / templates / resources / questions / blindspots / easter_eggs / actions / errata / replays / meta
-├── scripts/check.py        # 全量自检：卫生扫描、57/57 图、20/20 SVG、锚点与 id、外链 rel、JS 语法、标签配平
+├── scripts/check.py        # 全量自检：卫生扫描、内部代号回归、57/57 图、20/20 SVG 与节点重叠、锚点与 id、外链 rel、JS 语法、标签配平
 ├── build.py                # 零依赖构建：src/ → index.html / styles.css / app.js / data_workbench.js
 └── index.html styles.css app.js data_workbench.js   # 构建产物（GitHub Pages 直出）
 ```

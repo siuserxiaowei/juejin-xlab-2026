@@ -18,7 +18,7 @@
     <tspan x="42" dy="0">内容、产品与传播三方围绕价值感、可感知结果和放大路径协商，体验是起点，营销是</tspan>
     <tspan x="42" dy="18.900000000000002">乘数。</tspan>
   </text>
-  <line x1="42" y1="121" x2="878" y2="121" stroke="#e7e3da" stroke-width="1" fill="none" stroke-linecap="round" />
+  <line x1="42" y1="130" x2="878" y2="130" stroke="#e7e3da" stroke-width="1" fill="none" stroke-linecap="round" />
   <circle cx="230" cy="330" r="132" fill="#eef5ff" stroke="#1e80ff" stroke-width="2" />
   <text x="230" y="316" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="20" font-weight="800" text-anchor="middle" fill="#0b5bd3">
     <tspan x="230" dy="0">内容 / 观点</tspan>

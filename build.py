@@ -88,6 +88,14 @@ if (SVG_DIR / "svg_manifest.json").exists():
 class Stats:
     svgs = []      # filenames in order
     slides = []    # src in order
+    qa = []        # ch15 自测题 (id, 题干)
+
+
+TEMPLATE_CODE = {}  # 规范化代码 -> (模板 id, 模板名, 语言)
+
+
+def norm_code(s):
+    return re.sub(r"\s+", " ", s).strip()
 
 
 def inline_svg(name):
@@ -121,9 +129,10 @@ def inline_svg(name):
     label = re.search(r'aria-label="([^"]+)"', raw)
     title = meta.get("title") or (html.unescape(label.group(1)) if label else name)
     cap = meta.get("caption", "")
-    return ('<figure class="svg-diagram" id="fig-%s"><div class="svg-frame">%s</div>'
+    return ('<figure class="svg-diagram" id="fig-%s"><div class="svg-frame" title="点击放大查看">%s'
+            '<span class="svg-hint" aria-hidden="true">点图全屏放大 · 可左右滑动看清文字</span></div>'
             '<figcaption><span class="fig-no">图 %02d</span><span class="fig-text"><b>%s</b>%s</span>'
-            '<button class="svg-zoom" type="button" aria-label="放大查看：%s">放大</button></figcaption></figure>') % (
+            '<button class="svg-zoom" type="button" aria-label="放大查看：%s">放大看清</button></figcaption></figure>') % (
         key, raw, n, esc(title), ("<span>%s</span>" % esc(cap)) if cap else "", attr(title))
 
 
@@ -134,8 +143,12 @@ def slide_figure(alt, src):
     Stats.slides.append(src)
     size = webp_size(p)
     wh = ' width="%d" height="%d"' % size if size else ""
-    return ('<figure class="slide-figure"><img src="%s" alt="%s" loading="lazy" decoding="async" data-lightbox="true"%s />'
-            '<figcaption>%s</figcaption></figure>') % (attr(src), attr(alt), wh, inline(alt))
+    portrait = bool(size and size[1] > size[0] * 1.05)
+    small = bool(size and max(size) < 600)
+    cls = "slide-figure" + (" is-portrait" if portrait else "") + (" is-thumb" if small else "")
+    note = '<span class="thumb-note">现场缩略图</span>' if small else ""
+    return ('<figure class="%s"><img src="%s" alt="%s" loading="lazy" decoding="async" data-lightbox="true"%s />'
+            '<figcaption>%s%s</figcaption></figure>') % (cls, attr(src), attr(alt), wh, note, inline(alt))
 
 
 # ---------------------------------------------------------------- inline
@@ -188,8 +201,15 @@ def strip_tags(h):
     return re.sub(r"<[^>]+>", "", h)
 
 
-def code_block(lang, code, title=""):
+def code_block(lang, code, title="", allow_ref=True):
     lang = (lang or "").strip().lower()
+    ref = TEMPLATE_CODE.get(norm_code(code)) if allow_ref else None
+    if ref:
+        tid, tname, tlang = ref
+        return ('<a class="code-ref" href="#tpl-%s"><span class="code-ref-tag">%s · %s</span>'
+                '<span class="code-ref-t">这段代码已收进学习工作台「生产模板」：%s</span>'
+                '<span class="code-ref-go">打开模板并一键复制 →</span></a>') % (
+            tid, tid, esc(LANG_LABEL.get(tlang, tlang or "Code")), esc(tname))
     label = LANG_LABEL.get(lang, lang.upper() or "Code")
     head = '<span class="code-lang">%s</span>' % esc(label)
     if title:
@@ -206,7 +226,8 @@ class Ctx:
         self.qa = 0
         self.check = 0
         self.major = False  # 本章是否已出现 "## " 级小节
-        self.toc = []  # (id, text)
+        self.hn = 0
+        self.toc = []  # (id, text, level)
 
 
 def _split_row(line):
@@ -276,6 +297,8 @@ def render_container(kind, title, inner, ctx):
             if q is None:
                 return
             ctx.qa += 1
+            if ctx.cid == "ch15":
+                Stats.qa.append(("%s-q%d" % (ctx.cid, ctx.qa), q))
             out.append('<details class="qa" id="%s-q%d"><summary><span class="qa-no">Q%d</span><span class="qa-q">%s</span></summary><div class="qa-a">%s</div></details>' % (
                 ctx.cid, ctx.qa, ctx.qa, inline(q), render_md("\n".join(a), ctx)))
 
@@ -297,22 +320,49 @@ _IMG_LINE = re.compile(r"^!\[([^\]]*)\]\((assets/[^)\s]+)\)$")
 
 
 def heading(level_md, text, ctx, out):
-    text = HEADING_RENAME.get(text.strip(), text.strip())
+    text = text.strip()
+    custom = None
+    m = re.search(r"\s*\{#([\w-]+)\}$", text)
+    if m:
+        custom = m.group(1)
+        text = text[:m.start()].strip()
+    text = HEADING_RENAME.get(text, text)
     if level_md == 2:
         ctx.major = True
-        tag, toc = "h3", True
+        tag, toc = "h3", 1
     elif level_md == 3:
-        tag, toc = ("h4", False) if ctx.major else ("h3", True)
+        tag, toc = ("h4", 2) if ctx.major else ("h3", 1)
     else:
-        tag, toc = ("h5", False) if ctx.major else ("h4", False)
+        tag, toc = ("h5", 0) if ctx.major else ("h4", 0)
     if toc:
         ctx.h3 += 1
-        hid = "%s-s%d" % (ctx.cid, ctx.h3)
-        ctx.toc.append((hid, strip_tags(inline(text))))
-        cls = ' class="h-major"' if level_md == 2 else ""
-        out.append('<h3 id="%s"%s>%s</h3>' % (hid, cls, inline(text)))
+        hid = custom or "%s-s%d" % (ctx.cid, ctx.h3)
+        ctx.toc.append((hid, strip_tags(inline(text)), toc))
     else:
-        out.append("<%s>%s</%s>" % (tag, inline(text), tag))
+        ctx.hn += 1
+        hid = custom or "%s-h%d" % (ctx.cid, ctx.hn)
+    cls = ' class="h-major"' if level_md == 2 else ""
+    out.append('<%s id="%s"%s>%s</%s>' % (tag, hid, cls, inline(text), tag))
+
+
+_LINK_ONLY = re.compile(r"^(?:\[([^\]]+)\]\((https?://[^)\s]+)\)|(https?://\S+))$")
+
+
+def link_fold(items):
+    lis = []
+    for it in items:
+        m = _LINK_ONLY.match(it.strip())
+        url = m.group(2) or m.group(3)
+        label = m.group(1)
+        if not label:
+            u = urlparse(url)
+            path = u.path.rstrip("/")
+            if len(path) > 42:
+                path = path[:40] + "…"
+            label = u.netloc.replace("www.", "") + path
+        lis.append('<li><a href="%s"%s>%s</a></li>' % (attr(url), EXT, esc(label)))
+    return ('<details class="fold link-fold"><summary><span class="lf-t">展开 %d 条外部来源链接</span></summary>'
+            '<div class="fold-body"><ol class="link-list">%s</ol></div></details>') % (len(items), "".join(lis))
 
 
 def render_md(src, ctx):
@@ -363,27 +413,48 @@ def render_md(src, ctx):
         if m:
             flush()
             figs = []
+            blank = 0
             while i < len(lines):
                 cs = lines[i].strip()
                 mm = _IMG_LINE.match(cs)
                 if mm:
-                    figs.append(slide_figure(mm.group(1), mm.group(2))); i += 1
-                elif not cs:
-                    i += 1
+                    figs.append(slide_figure(mm.group(1), mm.group(2))); i += 1; blank = 0
+                elif not cs and blank < 1:
+                    i += 1; blank += 1
                 else:
                     break
-            if len(figs) > 1:
-                out.append('<div class="slide-gallery" data-count="%d">%s</div>' % (len(figs), "".join(figs)))
-            else:
-                out.append(figs[0])
+            # 按横竖方向分组，竖图三列、横图两列，避免统一 4:3 框把竖图压成细条
+            groups = []
+            for f in figs:
+                kind = "portrait" if "is-portrait" in f else "landscape"
+                if groups and groups[-1][0] == kind:
+                    groups[-1][1].append(f)
+                else:
+                    groups.append((kind, [f]))
+            for kind, fs in groups:
+                if len(fs) > 1:
+                    out.append('<div class="slide-gallery g-%s" data-count="%d">%s</div>' % (kind, len(fs), "".join(fs)))
+                else:
+                    out.append(fs[0].replace('class="slide-figure', 'class="slide-figure solo', 1))
             continue
         if s.startswith("<") or s.startswith("@@"):
-            flush(); out.append(s); i += 1; continue
+            flush()
+            for hm2 in re.finditer(r'<h3 id="([\w-]+)">(.*?)</h3>', s):
+                ctx.toc.append((hm2.group(1), strip_tags(hm2.group(2)), 1))
+            out.append(s); i += 1; continue
         if s == "---":
             flush(); out.append('<hr class="soft">'); i += 1; continue
         hm = re.match(r"^(#{1,4})\s+(.*)$", s)
         if hm:
             flush()
+            # 空包装标题：紧跟同级标题、中间没有正文时跳过
+            j = i + 1
+            while j < len(lines) and not lines[j].strip():
+                j += 1
+            nm = re.match(r"^(#{1,4})\s+", lines[j].strip()) if j < len(lines) else None
+            if nm and len(nm.group(1)) == len(hm.group(1)):
+                i += 1
+                continue
             heading(max(2, len(hm.group(1))), hm.group(2), ctx, out)
             i += 1
             continue
@@ -423,6 +494,9 @@ def render_md(src, ctx):
                     break
                 i += 1
             tag = "ol" if ordered else "ul"
+            if len(items) >= 10 and all(_LINK_ONLY.match(it.strip()) for it in items):
+                out.append(link_fold(items))
+                continue
             out.append("<%s>%s</%s>" % (tag, "".join("<li>%s</li>" % inline(it) for it in items), tag))
             continue
         para.append(s)
@@ -497,7 +571,7 @@ def render_templates(tpls):
     out = []
     for t in tpls:
         name = re.sub(r"^模板\s*\d+\s*[｜|]\s*", "", t["name"])
-        blocks = "".join(code_block(s.get("language", ""), s["code"]) for s in t["snippets"])
+        blocks = "".join(code_block(s.get("language", ""), s["code"], allow_ref=False) for s in t["snippets"])
         langs = " · ".join(LANG_LABEL.get(s.get("language", ""), s.get("language", "")) for s in t["snippets"])
         out.append(
             '<article class="tpl-card" id="tpl-%s"><header class="tpl-head"><span class="pb-id">%s</span>'
@@ -536,6 +610,27 @@ def render_notes(items, cls, prefix_track=True):
     return '<ol class="note-list %s">%s</ol>' % (cls, "".join(lis))
 
 
+def render_insight_cards(items, prefix, cols=""):
+    """第 15 章的盲点 / 彩蛋卡：唯一数据源，带稳定锚点，供工作台索引跳转。"""
+    cards = []
+    for it in items:
+        cards.append('<article class="card insight" id="%s-%s"><span class="card-tag">%s</span><div class="card-t">%s</div>'
+                     '<p>出处：%s</p></article>' % (prefix, it["id"].lower(), it["id"], inline(it["text"]), esc(it.get("source", ""))))
+    return '<div class="cards%s">%s</div>' % (cols, "".join(cards))
+
+
+def render_index(items, prefix):
+    lis = "".join('<li><a href="#%s-%s"><span class="note-id">%s</span><span class="note-text">%s</span></a></li>' % (
+        prefix, it["id"].lower(), it["id"], esc(strip_tags(inline(it["text"])))) for it in items)
+    return '<ol class="note-index">%s</ol>' % lis
+
+
+def render_qa_index(qa):
+    lis = "".join('<li><a href="#%s"><span class="note-id">Q%d</span><span class="note-text">%s</span></a></li>' % (
+        qid, n, esc(strip_tags(inline(q)))) for n, (qid, q) in enumerate(qa, 1))
+    return '<ol class="note-index">%s</ol>' % lis
+
+
 def render_actions(actions, scope):
     blocks = []
     for key, a in actions.items():
@@ -567,7 +662,7 @@ def render_lab(d):
         ("sop", "实战 SOP", "%d 条" % len(pb)),
         ("tpl", "生产模板", "%d 套" % len(tpls)),
         ("res", "直达资源", "%d 条" % len(res)),
-        ("learn", "复习打卡", "%d 问 · %d 盲点 · %d 彩蛋" % (len(q), len(b), len(e))),
+        ("learn", "复习打卡", "自测 · 追问 · 盲点 · 彩蛋"),
     ]
     tablist = "".join(
         '<button class="wb-tab%s" type="button" role="tab" id="wbt-%s" aria-controls="wbp-%s" aria-selected="%s" tabindex="%s" data-tab="%s">'
@@ -607,16 +702,19 @@ def render_lab(d):
         render_resources(res) +
         '<div class="wb-empty" id="resEmpty">没有匹配的资源，换个关键词试试。</div>')
 
+    nqa = len(Stats.qa)
     learn = (
-        '<h3 id="lab-learn">%d 追问 · %d 盲点 · %d 彩蛋 · 打卡与回放</h3>' % (len(q), len(b), len(e)) +
-        '<p class="wb-lead">先用追问自测，再用盲点检查自己有没有被数字带偏；彩蛋是现场与公开资料里的细节。勾选状态只保存在你自己的浏览器里。</p>'
+        '<h3 id="lab-learn">%d 自测 · %d 追问 · %d 盲点 · %d 彩蛋 · 打卡与回放</h3>' % (nqa, len(q), len(b), len(e)) +
+        '<p class="wb-lead">「自测」是第 15 章带答案的 %d 道复习题，点击直达并展开答案；「追问」是 %d 个没有标准答案的延伸思辨题；盲点与彩蛋是第 15 章原卡的索引。勾选状态只保存在你自己的浏览器里。</p>' % (nqa, len(q)) +
         '<div class="seg" role="group" aria-label="复习卡片类型">'
-        '<button class="seg-btn on" type="button" data-seg="q" aria-pressed="true">%d 追问</button>'
+        '<button class="seg-btn on" type="button" data-seg="s" aria-pressed="true">%d 自测</button>'
+        '<button class="seg-btn" type="button" data-seg="q" aria-pressed="false">%d 追问</button>'
         '<button class="seg-btn" type="button" data-seg="b" aria-pressed="false">%d 盲点</button>'
-        '<button class="seg-btn" type="button" data-seg="e" aria-pressed="false">%d 彩蛋</button></div>' % (len(q), len(b), len(e)) +
-        '<div class="seg-pane on" data-seg-pane="q">%s</div>' % render_notes(q, "nl-q") +
-        '<div class="seg-pane" data-seg-pane="b">%s</div>' % render_notes(b, "nl-b") +
-        '<div class="seg-pane" data-seg-pane="e">%s</div>' % render_notes(e, "nl-e") +
+        '<button class="seg-btn" type="button" data-seg="e" aria-pressed="false">%d 彩蛋</button></div>' % (nqa, len(q), len(b), len(e)) +
+        '<div class="seg-pane on" data-seg-pane="s">%s</div>' % render_qa_index(Stats.qa) +
+        '<div class="seg-pane" data-seg-pane="q">%s</div>' % render_notes(q, "nl-q") +
+        '<div class="seg-pane" data-seg-pane="b">%s</div>' % render_index(b, "bs") +
+        '<div class="seg-pane" data-seg-pane="e">%s</div>' % render_index(e, "egg") +
         '<h4>4 类人群行动打卡（本机保存，与第 15 章同步）</h4>' + render_actions(d["actions"], "lab") +
         '<h4>5 路搜狐官方回放直达</h4><p class="wb-lead">回放状态为 2026-12-26 当晚快照；AI 新增长现场当晚未开放回放地址，正文只使用截图层。</p>' +
         render_replays(d["replays"]))
@@ -626,9 +724,10 @@ def render_lab(d):
         '<div class="wb-pane%s" role="tabpanel" id="wbp-%s" aria-labelledby="wbt-%s" data-pane="%s" tabindex="0">%s</div>' % (
             " on" if n == 0 else "", k, k, k, body) for n, (k, body) in enumerate(panes))
 
-    reading = ('<div class="wb-reading"><div class="rp-meta"><span id="rpText">已读 0 章</span>'
+    reading = ('<div class="wb-reading"><div class="rp-meta"><span id="rpText">正文已读 0 / 15 章</span>'
                '<button class="rp-reset" id="rpReset" type="button">清空阅读记录</button></div>'
-               '<div class="rp-bar"><span id="rpBar"></span></div><div class="reading-panel" id="readingPanel"></div></div>')
+               '<div class="rp-bar"><span id="rpBar"></span></div><details class="rp-fold"><summary>查看 15 章正文阅读状态</summary>'
+               '<div class="reading-panel" id="readingPanel"></div></details></div>')
     head = ('<header class="ch-head"><div class="ch-kicker">工作台 · 学习工作台 · 本机保存</div>'
             '<h2 class="ch-title">交互学习工作台：%d 条 SOP、%d 套生产模板、%d 条直达资源与复习打卡</h2>'
             '<p class="ch-hook">把全天能直接执行的做法、能直接复制的工程模板和能直接点开的公开资源收进四个工作台；阅读进度和勾选都只留在你的浏览器里。</p>'
@@ -665,11 +764,16 @@ def load_json(name):
 
 
 def build():
-    Stats.svgs, Stats.slides = [], []
+    Stats.svgs, Stats.slides, Stats.qa = [], [], []
     chs = load_chapters()
     d = {k: load_json(k + ".json") for k in ("playbook", "actions", "errata", "replays", "resources",
                                              "templates", "questions", "blindspots", "easter_eggs", "meta")}
     pb = d["playbook"]
+    TEMPLATE_CODE.clear()
+    for t in d["templates"]:
+        tname = re.sub(r"^模板\s*\d+\s*[｜|]\s*", "", t["name"])
+        for s in t["snippets"]:
+            TEMPLATE_CODE[norm_code(s["code"])] = (t["id"], tname, s.get("language", ""))
 
     sections, toc, mobile_nav, meta_js = [], [], [], []
     for c in chs:
@@ -677,6 +781,8 @@ def build():
         body = render_md(c["_body"], ctx)
         body = (body.replace("@@CHAPTER_CARDS@@", chapter_cards(chs))
                     .replace("@@PLAYBOOK@@", render_playbook(pb))
+                    .replace("@@BLINDSPOTS@@", render_insight_cards(d["blindspots"], "bs"))
+                    .replace("@@EGGS@@", render_insight_cards(d["easter_eggs"], "egg", " cards-3"))
                     .replace("@@ACTIONS@@", render_actions(d["actions"], c["id"]))
                     .replace("@@REPLAYS@@", render_replays(d["replays"])))
         track = c.get("track", "all")
@@ -698,12 +804,12 @@ def build():
                 c["id"], track, " · ".join(esc(k) for k in kicker if k), inline(c["title"]),
                 '<p class="ch-hook">%s</p>' % inline(c["hook"]) if c.get("hook") else "",
                 '<div class="ch-meta">%s</div>' % meta_bits if meta_bits else "", body))
-        subs = "".join('<li><a href="#%s">%s</a></li>' % (hid, esc(t)) for hid, t in ctx.toc)
+        subs = "".join('<li class="lv%d"><a href="#%s">%s</a></li>' % (lv, hid, esc(t)) for hid, t, lv in ctx.toc)
         toc.append('<li class="toc-ch" data-ch="%s"><a class="toc-link" href="#%s"><span class="toc-no">%s</span>%s'
                    '<span class="toc-done" aria-hidden="true">✓</span></a><ol class="toc-sub">%s</ol></li>' % (
                        c["id"], c["id"], esc(c.get("tocno", c.get("no", ""))), esc(c.get("short", "")), subs))
         mobile_nav.append('<a href="#%s">%s</a>' % (c["id"], esc(c.get("tocno", "") + " " + c.get("short", "")).strip()))
-        meta_js.append({"id": c["id"], "short": c.get("short", ""), "track": track})
+        meta_js.append({"id": c["id"], "short": c.get("short", ""), "track": track, "main": c.get("map") == "yes"})
 
         if c["id"] == "ch15":  # 工作台紧跟复习章，排在附录之前
             lab, lab_toc = render_lab(d)
@@ -711,8 +817,8 @@ def build():
             subs = "".join('<li><a href="#%s">%s</a></li>' % (hid, esc(t)) for hid, t in lab_toc)
             toc.append('<li class="toc-ch" data-ch="lab"><a class="toc-link" href="#lab"><span class="toc-no">工</span>学习工作台'
                        '<span class="toc-done" aria-hidden="true">✓</span></a><ol class="toc-sub">%s</ol></li>' % subs)
-            mobile_nav.append('<a href="#lab">工 学习工作台</a>')
-            meta_js.append({"id": "lab", "short": "学习工作台", "track": "lab"})
+            mobile_nav.append('<a href="#lab">学习工作台</a>')
+            meta_js.append({"id": "lab", "short": "学习工作台", "track": "lab", "main": False})
 
     n_ch = len([c for c in chs if c.get("map") == "yes"])
     tpl = (SRC / "template.html").read_text(encoding="utf-8")

@@ -89,7 +89,7 @@
   <text x="706" y="512" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#667085">
     <tspan x="706" dy="0">来源与置信度</tspan>
   </text>
-  <path d="M 800 280 C 880 280 880 610 460 610 C 180 610 72 570 72 350" stroke="#d8d2c5" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#arrow)" />
+  <path d="M 774 357 C 774 390 884 384 884 420 L 884 580 Q 884 596 868 596 L 52 596 Q 36 596 36 580 L 36 420 C 36 384 138 390 138 361" stroke="#d8d2c5" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#arrow)" />
   <text x="460" y="651" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#39404f">
     <tspan x="460" dy="0">Agent 化是把流程增强，不是用大窗口删除权限、人工核验和审计。</tspan>
   </text>

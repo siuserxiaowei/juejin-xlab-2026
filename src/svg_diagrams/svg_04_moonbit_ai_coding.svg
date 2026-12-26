@@ -19,7 +19,7 @@
     <tspan x="42" dy="0">同一需求经历约束、生成、构建测试与多后端发布，评价维度同时看 Token、失</tspan>
     <tspan x="42" dy="18.900000000000002">败构建、隐藏测试和运行时。</tspan>
   </text>
-  <line x1="42" y1="152" x2="878" y2="152" stroke="#e7e3da" stroke-width="1" fill="none" stroke-linecap="round" />
+  <line x1="42" y1="161" x2="878" y2="161" stroke="#e7e3da" stroke-width="1" fill="none" stroke-linecap="round" />
   <rect x="52" y="200" width="150" height="80" rx="16" fill="#eef5ff" stroke="#1e80ff" stroke-width="1.6" />
   <text x="127.0" y="228" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#0f1729">
     <tspan x="127.0" dy="0">自然语言任务</tspan>
@@ -95,8 +95,8 @@
     <tspan x="684" dy="0">负载、峰值内存</tspan>
     <tspan x="684" dy="17.55">条件必须写清</tspan>
   </text>
-  <rect x="95" y="635" width="730" height="52" rx="14" fill="#f4f2ec" stroke="#e7e3da" stroke-width="1" />
-  <text x="460" y="668" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#39404f">
+  <rect x="95" y="632" width="730" height="62" rx="14" fill="#f4f2ec" stroke="#e7e3da" stroke-width="1" />
+  <text x="460" y="658" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#39404f">
     <tspan x="460" dy="0">MoonBit：wasm · wasm-gc · js · native 共享</tspan>
     <tspan x="460" dy="17.55">工程资产；benchmark 仅在特定条件下成立。</tspan>
   </text>

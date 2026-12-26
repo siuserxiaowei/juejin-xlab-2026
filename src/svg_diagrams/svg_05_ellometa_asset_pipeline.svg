@@ -92,7 +92,7 @@
   <text x="588" y="530" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#667085">
     <tspan x="588" dy="0">回收行为反馈</tspan>
   </text>
-  <path d="M 790 300 C 855 300 855 585 460 585 C 120 585 65 530 65 370" stroke="#d8d2c5" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#arrow)" />
+  <path d="M 818 372 C 818 404 882 400 882 440 L 882 560 Q 882 576 866 576 L 54 576 Q 38 576 38 560 L 38 440 C 38 400 122 404 122 376" stroke="#d8d2c5" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#arrow)" />
   <text x="460" y="622" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#39404f">
     <tspan x="460" dy="0">沉浸体验只有接上业务动作，才会从项目变成资产。</tspan>
   </text>

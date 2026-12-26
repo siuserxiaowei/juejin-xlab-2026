@@ -6,97 +6,116 @@ window.JUEJIN_WB = {
   {
    "id": "ch00",
    "short": "导读与全局地图",
-   "track": "all"
+   "track": "all",
+   "main": false
   },
   {
    "id": "ch01",
    "short": "宋蕴真 · 开场定调",
-   "track": "main"
+   "track": "main",
+   "main": true
   },
   {
    "id": "ch02",
    "short": "张治强 · 产业重构",
-   "track": "main"
+   "track": "main",
+   "main": true
   },
   {
    "id": "ch03",
    "short": "张宏波 · MoonBit",
-   "track": "main"
+   "track": "main",
+   "main": true
   },
   {
    "id": "ch04",
    "short": "石乐欧 · 空间计算",
-   "track": "main"
+   "track": "main",
+   "main": true
   },
   {
    "id": "ch05",
    "short": "圆桌 · 老麦×周琪×王自如",
-   "track": "main"
+   "track": "main",
+   "main": true
   },
   {
    "id": "ch06",
    "short": "Agent 专场 · 古思为",
-   "track": "agent"
+   "track": "agent",
+   "main": true
   },
   {
    "id": "ch07",
    "short": "Agent 专场 · Archer",
-   "track": "agent"
+   "track": "agent",
+   "main": true
   },
   {
    "id": "ch08",
    "short": "Agent 专场 · 尤毅",
-   "track": "agent"
+   "track": "agent",
+   "main": true
   },
   {
    "id": "ch09",
    "short": "Agent 专场 · 柳宣泽",
-   "track": "agent"
+   "track": "agent",
+   "main": true
   },
   {
    "id": "ch10",
    "short": "Agent 专场 · 李子骅 + 10 模式",
-   "track": "agent"
+   "track": "agent",
+   "main": true
   },
   {
    "id": "ch11",
    "short": "TRAE OPC · 一人公司",
-   "track": "trae"
+   "track": "trae",
+   "main": true
   },
   {
    "id": "ch12",
    "short": "AI 新增长现场",
-   "track": "growth"
+   "track": "growth",
+   "main": true
   },
   {
    "id": "ch13",
    "short": "出海 · 开放麦 · 展区",
-   "track": "global"
+   "track": "global",
+   "main": true
   },
   {
    "id": "ch14",
    "short": "跨场共识 · 路线分歧 · 红队",
-   "track": "all"
+   "track": "all",
+   "main": true
   },
   {
    "id": "ch15",
    "short": "35 问 · 25 盲点 · 18 彩蛋",
-   "track": "all"
+   "track": "all",
+   "main": true
   },
   {
    "id": "lab",
    "short": "学习工作台",
-   "track": "lab"
+   "track": "lab",
+   "main": false
   },
   {
    "id": "ch16",
    "short": "附录 · 勘误与冲突裁决",
-   "track": "appendix"
+   "track": "appendix",
+   "main": false
   },
   {
    "id": "ch17",
    "short": "附录 · 公开资源与协作说明",
-   "track": "appendix"
+   "track": "appendix",
+   "main": false
   }
  ],
  "tracks": {
@@ -1126,7 +1145,7 @@ window.JUEJIN_WB = {
     "dev"
    ],
    "ch": "ch06",
-   "source": "R2-A5 §3；古思为 00:02:30–00:03:10 讨论 trajectory 与双时序",
+   "source": "Agent 专场回放逐字实录；古思为 00:02:30–00:03:10 讨论 trajectory 与双时序",
    "title": "双时序上下文记录",
    "why": "现场依据与边界：古思为 00:02:30–00:03:10 讨论 trajectory 与双时序；不能把单一 createdat 当生效时间。",
    "steps": [
@@ -1135,7 +1154,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "所有记录都有事件时间、记录/修订时间、来源、所有者、版本、权限和置信度，Review 可回溯到快照",
    "timestamp": "00:02:30–00:03:10",
-   "evidence": "R2-A5",
+   "evidence": "Agent 专场回放逐字实录",
    "trackLabel": "Agent 实践专场",
    "roleLabels": [
     "AI 创业者",
@@ -1151,7 +1170,7 @@ window.JUEJIN_WB = {
     "dev"
    ],
    "ch": "ch06",
-   "source": "R2-A5 §3；00:03:53–00:05:34 讨论旧记忆干扰、freshness、衰减和不硬删除",
+   "source": "Agent 专场回放逐字实录；00:03:53–00:05:34 讨论旧记忆干扰、freshness、衰减和不硬删除",
    "title": "记忆整合、衰减与回溯",
    "why": "现场依据与边界：00:03:53–00:05:34 讨论旧记忆干扰、freshness、衰减和不硬删除；“遗忘是功能”不等于任意删除，低频高价值知识要可恢复。",
    "steps": [
@@ -1160,7 +1179,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "当前版本、变更链、freshness、冲突状态和软失效均可查，过时规则测试不静默当最新事实",
    "timestamp": "00:03:53–00:05:34",
-   "evidence": "R2-A5",
+   "evidence": "Agent 专场回放逐字实录",
    "trackLabel": "Agent 实践专场",
    "roleLabels": [
     "AI 创业者",
@@ -1175,7 +1194,7 @@ window.JUEJIN_WB = {
     "dev"
    ],
    "ch": "ch08",
-   "source": "R2-A5 §3；尤毅 01:39:57–01:40:24：简单任务无需高级模型",
+   "source": "Agent 专场回放逐字实录；尤毅 01:39:57–01:40:24：简单任务无需高级模型",
    "title": "任务路由与预算先行",
    "why": "现场依据与边界：尤毅 01:39:57–01:40:24：简单任务无需高级模型；不能仅凭模型名称宣称能力或节省，需按数据集和版本实测。",
    "steps": [
@@ -1184,7 +1203,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "每类任务有风险、token、时延、升级和费用预算，并记录实际模型与版本",
    "timestamp": "01:39:57–01:40:24",
-   "evidence": "R2-A5",
+   "evidence": "Agent 专场回放逐字实录",
    "trackLabel": "Agent 实践专场",
    "roleLabels": [
     "工程师 / 产品经理"
@@ -1198,7 +1217,7 @@ window.JUEJIN_WB = {
     "dev"
    ],
    "ch": "ch08",
-   "source": "R2-A5 §3；01:43:53–01:45:02：CPU/内存监控，十个以上 Agent 后冻结",
+   "source": "Agent 专场回放逐字实录；01:43:53–01:45:02：CPU/内存监控，十个以上 Agent 后冻结",
    "title": "多 Agent 资源上限与背压",
    "why": "现场依据与边界：01:43:53–01:45:02：CPU/内存监控，十个以上 Agent 后冻结；“十个以上”是现场示例，不是通用并发阈值。",
    "steps": [
@@ -1207,7 +1226,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "压测覆盖 CPU、内存、并发、队列、递归深度和冻结恢复，系统不假死",
    "timestamp": "01:43:53–01:45:02",
-   "evidence": "R2-A5",
+   "evidence": "Agent 专场回放逐字实录",
    "trackLabel": "Agent 实践专场",
    "roleLabels": [
     "工程师 / 产品经理"
@@ -1221,7 +1240,7 @@ window.JUEJIN_WB = {
     "dev"
    ],
    "ch": "ch08",
-   "source": "R2-A5 §3；01:40:50–01:41:05、01:48:42–01:49:25、01:55:13–01:56:28",
+   "source": "Agent 专场回放逐字实录；01:40:50–01:41:05、01:48:42–01:49:25、01:55:13–01:56:28",
    "title": "沙箱、账号隔离、密钥分层验证",
    "why": "现场依据与边界：01:40:50–01:41:05、01:48:42–01:49:25、01:55:13–01:56:28；等长替换/掩码不构成完整密码学或密钥管理证明。",
    "steps": [
@@ -1231,7 +1250,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "文件、网络、进程、凭证和数据完成隔离，短期凭证可撤销且有出站审计",
    "timestamp": "01:40:50–01:41:05；01:48:42–01:49:25；01:55:13–01:56:28",
-   "evidence": "R2-A5",
+   "evidence": "Agent 专场回放逐字实录",
    "trackLabel": "Agent 实践专场",
    "roleLabels": [
     "工程师 / 产品经理"
@@ -1245,7 +1264,7 @@ window.JUEJIN_WB = {
     "dev"
    ],
    "ch": "ch08",
-   "source": "R2-A5 §3；尤毅 01:50:50–01:51:59；古思为讨论跨工具连续性",
+   "source": "Agent 专场回放逐字实录；尤毅 01:50:50–01:51:59；古思为讨论跨工具连续性",
    "title": "跨模型交接先清洗再执行",
    "why": "现场依据与边界：尤毅 01:50:50–01:51:59；古思为讨论跨工具连续性；不应只传最终 Markdown，也不应把源 Agent 私有系统字段硬塞给目标。",
    "steps": [
@@ -1254,7 +1273,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "交接包含目标、已验证事实、约束、变更、测试、未决问题和来源，目标端回显缺口",
    "timestamp": "01:50:50–01:51:59",
-   "evidence": "R2-A5",
+   "evidence": "Agent 专场回放逐字实录",
    "trackLabel": "Agent 实践专场",
    "roleLabels": [
     "工程师 / 产品经理"
@@ -1268,7 +1287,7 @@ window.JUEJIN_WB = {
     "dev"
    ],
    "ch": "ch10",
-   "source": "R2-A5 §3；李子骅 03:02:42–03:04:48：review.md/check、P1 反例",
+   "source": "Agent 专场回放逐字实录；李子骅 03:02:42–03:04:48：review.md/check、P1 反例",
    "title": "规则文件与反例验证",
    "why": "现场依据与边界：李子骅 03:02:42–03:04:48：review.md/check、P1 反例；规则文件不能替代业务负责人确认，模型称 P1 也不是事实成立。",
    "steps": [
@@ -1277,7 +1296,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "每条规则有版本、触发文件、严重级别、证据、反例和禁止自动修复项",
    "timestamp": "03:02:42–03:04:48",
-   "evidence": "R2-A5",
+   "evidence": "Agent 专场回放逐字实录",
    "trackLabel": "Agent 实践专场",
    "roleLabels": [
     "工程师 / 产品经理"
@@ -1291,7 +1310,7 @@ window.JUEJIN_WB = {
     "dev"
    ],
    "ch": "ch10",
-   "source": "R2-A5 §3；03:05:52–03:10:23：召回、疑似 precision、噪音和循环",
+   "source": "Agent 专场回放逐字实录；03:05:52–03:10:23：召回、疑似 precision、噪音和循环",
    "title": "precision、recall 与修改轮数并看",
    "why": "现场依据与边界：03:05:52–03:10:23：召回、疑似 precision、噪音和循环；position 只作 precision 候选；“约 20%”必须补基线、样本、版本和成本。",
    "steps": [
@@ -1300,7 +1319,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "同时记录真缺陷、误报、采纳、回归、修复轮数和停止原因，未收敛问题转人工",
    "timestamp": "03:05:52–03:10:23",
-   "evidence": "R2-A5",
+   "evidence": "Agent 专场回放逐字实录",
    "trackLabel": "Agent 实践专场",
    "roleLabels": [
     "工程师 / 产品经理"
@@ -1315,7 +1334,7 @@ window.JUEJIN_WB = {
     "dev"
    ],
    "ch": "ch10",
-   "source": "R2-A5 §3；03:12:42–03:13:27：低/普通/高风险和 SOC 2 人工确认",
+   "source": "Agent 专场回放逐字实录；03:12:42–03:13:27：低/普通/高风险和 SOC 2 人工确认",
    "title": "PR 风险分层与合规门槛",
    "why": "现场依据与边界：03:12:42–03:13:27：低/普通/高风险和 SOC 2 人工确认；SOC 2 是现场举例，不能替代组织自身审计映射。低风险也不能跳过权限和审计。",
    "steps": [
@@ -1324,7 +1343,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "每次合并记录风险分类理由、人工身份、时间、测试和回滚点，策略引擎执行硬门槛",
    "timestamp": "03:12:42–03:13:27",
-   "evidence": "R2-A5",
+   "evidence": "Agent 专场回放逐字实录",
    "trackLabel": "Agent 实践专场",
    "roleLabels": [
     "AI 创业者",
@@ -1340,7 +1359,7 @@ window.JUEJIN_WB = {
     "dev"
    ],
    "ch": "ch10",
-   "source": "R2-A5 §3；03:10:27–03:15:01、03:17:09–03:18:07",
+   "source": "Agent 专场回放逐字实录；03:10:27–03:15:01、03:17:09–03:18:07",
    "title": "隐性决策与意图独立审查",
    "why": "现场依据与边界：03:10:27–03:15:01、03:17:09–03:18:07；“测试通过”不能证明需求没有偏差。",
    "steps": [
@@ -1349,7 +1368,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "对照原始需求、代码约定和 PR 讨论列出隐性决策，并完成责任人确认",
    "timestamp": "03:10:27–03:15:01；03:17:09–03:18:07",
-   "evidence": "R2-A5",
+   "evidence": "Agent 专场回放逐字实录",
    "trackLabel": "Agent 实践专场",
    "roleLabels": [
     "AI 创业者",
@@ -1364,7 +1383,7 @@ window.JUEJIN_WB = {
     "dev"
    ],
    "ch": "ch10",
-   "source": "R2-A5 §3；03:18:13–03:19:46、03:23:29–03:24:58",
+   "source": "Agent 专场回放逐字实录；03:18:13–03:19:46、03:23:29–03:24:58",
    "title": "隔离会话的多模型互审",
    "why": "现场依据与边界：03:18:13–03:19:46、03:23:29–03:24:58；多模型一致只是候选信号，禁止多数票直接合并。",
    "steps": [
@@ -1373,7 +1392,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "隔离会话保留各模型原始发现、去重映射、重合度、反例、严重性和最终裁决",
    "timestamp": "03:18:13–03:19:46；03:23:29–03:24:58",
-   "evidence": "R2-A5",
+   "evidence": "Agent 专场回放逐字实录",
    "trackLabel": "Agent 实践专场",
    "roleLabels": [
     "工程师 / 产品经理"
@@ -1387,7 +1406,7 @@ window.JUEJIN_WB = {
     "dev"
    ],
    "ch": "ch10",
-   "source": "R2-A5 §3；03:21:02–03:25:52、03:27:57–03:28:23",
+   "source": "Agent 专场回放逐字实录；03:21:02–03:25:52、03:27:57–03:28:23",
    "title": "Review 与运行时验证闭环",
    "why": "现场依据与边界：03:21:02–03:25:52、03:27:57–03:28:23；未运行受影响场景只能标“未验证”。GPU、手机等环境缺失要显式升级风险。",
    "steps": [
@@ -1396,7 +1415,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "Diff 影响映射到受影响场景，沙盒跑关键路径并回链环境、日志和失败，未运行标未验证",
    "timestamp": "03:21:02–03:25:52；03:27:57–03:28:23",
-   "evidence": "R2-A5",
+   "evidence": "Agent 专场回放逐字实录",
    "trackLabel": "Agent 实践专场",
    "roleLabels": [
     "工程师 / 产品经理"
@@ -1411,7 +1430,7 @@ window.JUEJIN_WB = {
     "founder"
    ],
    "ch": "ch11",
-   "source": "R3-A5 §3；张楷文家庭视频、周泽安孩子涂鸦、宋鑫身边小麻烦。验收是能指向真实用户，不把“所有人”当目标",
+   "source": "TRAE OPC 回放逐字实录；张楷文家庭视频、周泽安孩子涂鸦、宋鑫身边小麻烦。验收是能指向真实用户，不把“所有人”当目标",
    "title": "从高频小麻烦锁定触发场景",
    "why": "现场依据与验收边界：张楷文家庭视频、周泽安孩子涂鸦、宋鑫身边小麻烦。验收是能指向真实用户，不把“所有人”当目标",
    "steps": [
@@ -1419,8 +1438,8 @@ window.JUEJIN_WB = {
     "只留一个最小任务"
    ],
    "metric": "至少完成 1 个真实用户最小任务，问题记录包含替代方案和成本",
-   "timestamp": "R3-A5 §3（现场依据）",
-   "evidence": "R3-A5",
+   "timestamp": "TRAE OPC 回放逐字实录（现场依据）",
+   "evidence": "TRAE OPC 回放逐字实录",
    "trackLabel": "TRAE OPC 专场",
    "roleLabels": [
     "OPC / 独立开发者",
@@ -1436,7 +1455,7 @@ window.JUEJIN_WB = {
     "founder"
    ],
    "ch": "ch11",
-   "source": "R3-A5 §3；张楷文建议 Demo 内置付费；周泽安强调先找真实用户；黄付承先问谁会用、如何解决。问卷意向不算收入",
+   "source": "TRAE OPC 回放逐字实录；张楷文建议 Demo 内置付费；周泽安强调先找真实用户；黄付承先问谁会用、如何解决。问卷意向不算收入",
    "title": "先找真实用户，再做付费动作",
    "why": "现场依据与验收边界：张楷文建议 Demo 内置付费；周泽安强调先找真实用户；黄付承先问谁会用、如何解决。问卷意向不算收入",
    "steps": [
@@ -1445,8 +1464,8 @@ window.JUEJIN_WB = {
     "分开记录问题验证与商业验证"
    ],
    "metric": "至少 1 次真实付款、预订或明确拒付理由，且问题验证与商业验证分栏",
-   "timestamp": "R3-A5 §3（现场依据）",
-   "evidence": "R3-A5",
+   "timestamp": "TRAE OPC 回放逐字实录（现场依据）",
+   "evidence": "TRAE OPC 回放逐字实录",
    "trackLabel": "TRAE OPC 专场",
    "roleLabels": [
     "OPC / 独立开发者",
@@ -1462,7 +1481,7 @@ window.JUEJIN_WB = {
     "founder"
    ],
    "ch": "ch11",
-   "source": "R3-A5 §3；张楷文“一晚 MVP、第二天试用”；黄付承只做动作分析；宋鑫一个核心功能先上架。验收是用户能独立完成一次任务",
+   "source": "TRAE OPC 回放逐字实录；张楷文“一晚 MVP、第二天试用”；黄付承只做动作分析；宋鑫一个核心功能先上架。验收是用户能独立完成一次任务",
    "title": "一晚做单任务 MVP，次日交给用户",
    "why": "现场依据与验收边界：张楷文“一晚 MVP、第二天试用”；黄付承只做动作分析；宋鑫一个核心功能先上架。验收是用户能独立完成一次任务",
    "steps": [
@@ -1470,8 +1489,8 @@ window.JUEJIN_WB = {
     "把外围社交、排行榜和复杂设置放入候选池"
    ],
    "metric": "用户能独立完成 1 次核心任务，版本有回滚点",
-   "timestamp": "R3-A5 §3（现场依据）",
-   "evidence": "R3-A5",
+   "timestamp": "TRAE OPC 回放逐字实录（现场依据）",
+   "evidence": "TRAE OPC 回放逐字实录",
    "trackLabel": "TRAE OPC 专场",
    "roleLabels": [
     "OPC / 独立开发者",
@@ -1487,7 +1506,7 @@ window.JUEJIN_WB = {
     "founder"
    ],
    "ch": "ch11",
-   "source": "R3-A5 §3；周泽安展区 100 多个新增、宋鑫小红书种子、黄付承长私信。新增、进群、扫码不能直接叫活跃或付费",
+   "source": "TRAE OPC 回放逐字实录；周泽安展区 100 多个新增、宋鑫小红书种子、黄付承长私信。新增、进群、扫码不能直接叫活跃或付费",
    "title": "把冷启动用户拆成可追踪 cohort",
    "why": "现场依据与验收边界：周泽安展区 100 多个新增、宋鑫小红书种子、黄付承长私信。新增、进群、扫码不能直接叫活跃或付费",
    "steps": [
@@ -1495,8 +1514,8 @@ window.JUEJIN_WB = {
     "分开标记展会、榜单、自媒体和社区 cohort"
    ],
    "metric": "每个来源 cohort 均有激活、首次成功、付费、退款和再次使用字段",
-   "timestamp": "R3-A5 §3（现场依据）",
-   "evidence": "R3-A5",
+   "timestamp": "TRAE OPC 回放逐字实录（现场依据）",
+   "evidence": "TRAE OPC 回放逐字实录",
    "trackLabel": "TRAE OPC 专场",
    "roleLabels": [
     "OPC / 独立开发者",
@@ -1512,7 +1531,7 @@ window.JUEJIN_WB = {
     "founder"
    ],
    "ch": "ch11",
-   "source": "R3-A5 §3；周泽安要求近距离短周期；谭浩一天 20 多版本；黄付承次日按私信改版。高速发布必须做回归测试",
+   "source": "TRAE OPC 回放逐字实录；周泽安要求近距离短周期；谭浩一天 20 多版本；黄付承次日按私信改版。高速发布必须做回归测试",
    "title": "将反馈压缩成次日版本",
    "why": "现场依据与验收边界：周泽安要求近距离短周期；谭浩一天 20 多版本；黄付承次日按私信改版。高速发布必须做回归测试",
    "steps": [
@@ -1521,8 +1540,8 @@ window.JUEJIN_WB = {
     "保留版本日志与回滚点"
    ],
    "metric": "下一版本有分类、版本日志、回归结果和回滚点",
-   "timestamp": "R3-A5 §3（现场依据）",
-   "evidence": "R3-A5",
+   "timestamp": "TRAE OPC 回放逐字实录（现场依据）",
+   "evidence": "TRAE OPC 回放逐字实录",
    "trackLabel": "TRAE OPC 专场",
    "roleLabels": [
     "OPC / 独立开发者",
@@ -1538,7 +1557,7 @@ window.JUEJIN_WB = {
     "dev"
    ],
    "ch": "ch11",
-   "source": "R3-A5 §3；张楷文 Agent Team/Flow；谭浩强调架构裁决。验证码、Token、支付、发布等敏感动作保留人工确认",
+   "source": "TRAE OPC 回放逐字实录；张楷文 Agent Team/Flow；谭浩强调架构裁决。验证码、Token、支付、发布等敏感动作保留人工确认",
    "title": "先写验收标准，再让 AI 团队执行",
    "why": "现场依据与验收边界：张楷文 Agent Team/Flow；谭浩强调架构裁决。验证码、Token、支付、发布等敏感动作保留人工确认",
    "steps": [
@@ -1547,8 +1566,8 @@ window.JUEJIN_WB = {
     "验证码、Token、支付和发布保留人工确认"
    ],
    "metric": "每个任务均有输入、输出、失败条件、权限边界和人工检查点",
-   "timestamp": "R3-A5 §3（现场依据）",
-   "evidence": "R3-A5",
+   "timestamp": "TRAE OPC 回放逐字实录（现场依据）",
+   "evidence": "TRAE OPC 回放逐字实录",
    "trackLabel": "TRAE OPC 专场",
    "roleLabels": [
     "OPC / 独立开发者",
@@ -1564,7 +1583,7 @@ window.JUEJIN_WB = {
     "dev"
    ],
    "ch": "ch11",
-   "source": "R3-A5 §3；郭昊闻＋林泽民 HTML 原型、8 套交互方案、任务引导；验收还要过真机、权限和隐私门禁",
+   "source": "TRAE OPC 回放逐字实录；郭昊闻＋林泽民 HTML 原型、8 套交互方案、任务引导；验收还要过真机、权限和隐私门禁",
    "title": "低保真原型先验交互，再并入正式工程",
    "why": "现场依据与验收边界：郭昊闻＋林泽民 HTML 原型、8 套交互方案、任务引导；验收还要过真机、权限和隐私门禁",
    "steps": [
@@ -1573,8 +1592,8 @@ window.JUEJIN_WB = {
     "集中记录问题并做真机、权限、隐私和回归检查"
    ],
    "metric": "原型经真实任务、真机、权限、隐私和回归门禁后再并入正式工程",
-   "timestamp": "R3-A5 §3（现场依据）",
-   "evidence": "R3-A5",
+   "timestamp": "TRAE OPC 回放逐字实录（现场依据）",
+   "evidence": "TRAE OPC 回放逐字实录",
    "trackLabel": "TRAE OPC 专场",
    "roleLabels": [
     "OPC / 独立开发者",
@@ -1590,7 +1609,7 @@ window.JUEJIN_WB = {
     "founder"
    ],
    "ch": "ch11",
-   "source": "R3-A5 §3；黄付承砍低准确率球路识别、拒绝分佣链接和假数据；宋鑫两台真机验证同步。模型能跑不等于可卖",
+   "source": "TRAE OPC 回放逐字实录；黄付承砍低准确率球路识别、拒绝分佣链接和假数据；宋鑫两台真机验证同步。模型能跑不等于可卖",
    "title": "可靠性是收费门槛，低可靠功能直接砍",
    "why": "现场依据与验收边界：黄付承砍低准确率球路识别、拒绝分佣链接和假数据；宋鑫两台真机验证同步。模型能跑不等于可卖",
    "steps": [
@@ -1599,8 +1618,8 @@ window.JUEJIN_WB = {
     "误导性能力直接下线"
    ],
    "metric": "核心功能有真实用户/专家可靠性记录，低可靠能力已下线",
-   "timestamp": "R3-A5 §3（现场依据）",
-   "evidence": "R3-A5",
+   "timestamp": "TRAE OPC 回放逐字实录（现场依据）",
+   "evidence": "TRAE OPC 回放逐字实录",
    "trackLabel": "TRAE OPC 专场",
    "roleLabels": [
     "OPC / 独立开发者",
@@ -1616,7 +1635,7 @@ window.JUEJIN_WB = {
     "founder"
    ],
    "ch": "ch11",
-   "source": "R3-A5 §3；宋鑫 1–3 元下载＋会员/买断；周泽安 Token 仍由家庭承担；曹翔强调基础版与收费能力边界。任何价格都要注明产品语境",
+   "source": "TRAE OPC 回放逐字实录；宋鑫 1–3 元下载＋会员/买断；周泽安 Token 仍由家庭承担；曹翔强调基础版与收费能力边界。任何价格都要注明产品语境",
    "title": "把价格设计成成本门禁",
    "why": "现场依据与验收边界：宋鑫 1–3 元下载＋会员/买断；周泽安 Token 仍由家庭承担；曹翔强调基础版与收费能力边界。任何价格都要注明产品语境",
    "steps": [
@@ -1624,8 +1643,8 @@ window.JUEJIN_WB = {
     "用小额付费、买断或订阅做真实支付测试"
    ],
    "metric": "有成本表和至少一次真实小额支付测试，价格语境被标注",
-   "timestamp": "R3-A5 §3（现场依据）",
-   "evidence": "R3-A5",
+   "timestamp": "TRAE OPC 回放逐字实录（现场依据）",
+   "evidence": "TRAE OPC 回放逐字实录",
    "trackLabel": "TRAE OPC 专场",
    "roleLabels": [
     "OPC / 独立开发者",
@@ -1641,7 +1660,7 @@ window.JUEJIN_WB = {
     "founder"
    ],
    "ch": "ch11",
-   "source": "R3-A5 §3；黄付承“做有用作品”；Bambuu 从功能导览改任务引导；曹翔从三四十页压缩。无法说清用户离开后得到什么就继续砍",
+   "source": "TRAE OPC 回放逐字实录；黄付承“做有用作品”；Bambuu 从功能导览改任务引导；曹翔从三四十页压缩。无法说清用户离开后得到什么就继续砍",
    "title": "从工具站收敛到结果闭环",
    "why": "现场依据与验收边界：黄付承“做有用作品”；Bambuu 从功能导览改任务引导；曹翔从三四十页压缩。无法说清用户离开后得到什么就继续砍",
    "steps": [
@@ -1650,8 +1669,8 @@ window.JUEJIN_WB = {
     "无法说明离开后的结果就继续砍"
    ],
    "metric": "每页可回放输入、处理、人确认、交付和再次使用结果",
-   "timestamp": "R3-A5 §3（现场依据）",
-   "evidence": "R3-A5",
+   "timestamp": "TRAE OPC 回放逐字实录（现场依据）",
+   "evidence": "TRAE OPC 回放逐字实录",
    "trackLabel": "TRAE OPC 专场",
    "roleLabels": [
     "OPC / 独立开发者",
@@ -1667,7 +1686,7 @@ window.JUEJIN_WB = {
     "founder"
    ],
    "ch": "ch11",
-   "source": "R3-A5 §3；宋鑫有人付费就做、没人用就放下；黄付承区分下载与完成分析；曹翔奖金不是营收。每个渠道单独算 cohort",
+   "source": "TRAE OPC 回放逐字实录；宋鑫有人付费就做、没人用就放下；黄付承区分下载与完成分析；曹翔奖金不是营收。每个渠道单独算 cohort",
    "title": "用数据决定扩张、观察或停止",
    "why": "现场依据与验收边界：宋鑫有人付费就做、没人用就放下；黄付承区分下载与完成分析；曹翔奖金不是营收。每个渠道单独算 cohort",
    "steps": [
@@ -1676,8 +1695,8 @@ window.JUEJIN_WB = {
     "不按榜单、奖金或下载单指标续投"
    ],
    "metric": "每个渠道有任务、付费、复用、退款、支持成本和错误率 cohort",
-   "timestamp": "R3-A5 §3（现场依据）",
-   "evidence": "R3-A5",
+   "timestamp": "TRAE OPC 回放逐字实录（现场依据）",
+   "evidence": "TRAE OPC 回放逐字实录",
    "trackLabel": "TRAE OPC 专场",
    "roleLabels": [
     "OPC / 独立开发者",
@@ -1693,7 +1712,7 @@ window.JUEJIN_WB = {
     "dev"
    ],
    "ch": "ch11",
-   "source": "R3-A5 §3；宋鑫复用截图/隐私页/上架流程；谭浩先写长规格；古籍、联系人、运动视频、硬件均需记录授权、处理位置和第三方声明",
+   "source": "TRAE OPC 回放逐字实录；宋鑫复用截图/隐私页/上架流程；谭浩先写长规格；古籍、联系人、运动视频、硬件均需记录授权、处理位置和第三方声明",
    "title": "复用上架流水线，守住合规与知识产权",
    "why": "现场依据与验收边界：宋鑫复用截图/隐私页/上架流程；谭浩先写长规格；古籍、联系人、运动视频、硬件均需记录授权、处理位置和第三方声明",
    "steps": [
@@ -1701,8 +1720,8 @@ window.JUEJIN_WB = {
     "记录资料授权、处理位置和第三方声明"
    ],
    "metric": "上架流水线全步骤可追溯，授权、处理位置和第三方声明齐全",
-   "timestamp": "R3-A5 §3（现场依据）",
-   "evidence": "R3-A5",
+   "timestamp": "TRAE OPC 回放逐字实录（现场依据）",
+   "evidence": "TRAE OPC 回放逐字实录",
    "trackLabel": "TRAE OPC 专场",
    "roleLabels": [
     "OPC / 独立开发者",
@@ -1718,7 +1737,7 @@ window.JUEJIN_WB = {
     "opc"
    ],
    "ch": "ch13",
-   "source": "R5-A4 §一 SOP 01；时间 00:24:10–00:24:34；00:29:57–00:30:13",
+   "source": "出海回放逐字实录 · SOP 01；时间 00:24:10–00:24:34；00:29:57–00:30:13",
    "title": "从 Day 1 按全球产品设计，停止“国内完成后再翻译”",
    "why": "原话与工程推演分层；吴安琪：[00:24:10]–[00:24:34]；陈姗姗 Sandra：[00:29:57]–[00:30:13]",
    "steps": [
@@ -1728,7 +1747,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "至少 3 个目标市场用户完成试用，记录核心设计变化与翻译变化并可比较",
    "timestamp": "00:24:10–00:24:34；00:29:57–00:30:13",
-   "evidence": "R5-A4",
+   "evidence": "出海回放逐字实录",
    "trackLabel": "出海 Build for the World",
    "roleLabels": [
     "AI 创业者",
@@ -1744,7 +1763,7 @@ window.JUEJIN_WB = {
     "growth"
    ],
    "ch": "ch13",
-   "source": "R5-A4 §一 SOP 02；时间 01:29:08–01:30:14；00:23:45–00:23:59",
+   "source": "出海回放逐字实录 · SOP 02；时间 01:29:08–01:30:14；00:23:45–00:23:59",
    "title": "欧美、日韩、东南亚以真实付费排优先级，不预设美国第一",
    "why": "原话与工程推演分层；杜盈翠 Mango：[01:29:08]–[01:30:14]；吴安琪：[00:23:45]–[00:23:59]",
    "steps": [
@@ -1755,7 +1774,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "每个候选市场至少 1 次真实小额扣款，形成 CAC、转化、退款、首次价值和续费对照表",
    "timestamp": "01:29:08–01:30:14；00:23:45–00:23:59",
-   "evidence": "R5-A4",
+   "evidence": "出海回放逐字实录",
    "trackLabel": "出海 Build for the World",
    "roleLabels": [
     "AI 创业者",
@@ -1771,7 +1790,7 @@ window.JUEJIN_WB = {
     "growth"
    ],
    "ch": "ch13",
-   "source": "R5-A4 §一 SOP 03；时间 00:44:45–00:45:22；01:12:06–01:12:18；01:29:47–01:29:58",
+   "source": "出海回放逐字实录 · SOP 03；时间 00:44:45–00:45:22；01:12:06–01:12:18；01:29:47–01:29:58",
    "title": "本地化做用户与场景设计，不只替换语言",
    "why": "原话与工程推演分层；陈姗姗 Sandra：[00:44:45]–[00:45:22]；杜盈翠 Mango：[01:12:06]–[01:12:18]；杜盈翠 Mango：[01:29:47]–[01:29:58]Mapify 调整定价后在日本发展，音轨没有报具体价格",
    "steps": [
@@ -1782,7 +1801,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "每个市场完成首屏、示例、客服、计价、退款和关键流程复核，并用付费/退款/续费判断结果",
    "timestamp": "00:44:45–00:45:22；01:12:06–01:12:18；01:29:47–01:29:58",
-   "evidence": "R5-A4",
+   "evidence": "出海回放逐字实录",
    "trackLabel": "出海 Build for the World",
    "roleLabels": [
     "AI 创业者",
@@ -1798,7 +1817,7 @@ window.JUEJIN_WB = {
     "growth"
    ],
    "ch": "ch13",
-   "source": "R5-A4 §一 SOP 04；时间 02:02:46–02:03:08；02:27:55–02:28:19；02:20:37–02:22:55",
+   "source": "出海回放逐字实录 · SOP 04；时间 02:02:46–02:03:08；02:27:55–02:28:19；02:20:37–02:22:55",
    "title": "先借成熟生态获客，再决定是否买广告",
    "why": "原话与工程推演分层；张宇辰（Okou/Oco，产品名为音轨近音转写）：[02:02:46]–[02:03:08]；Alex 李驹：[02:27:55]–[02:28:19]；Alex 李驹：[02:20:37]–[02:22:55]介绍 Product Hunt、Shopify Feature、agency、邮件平台深度集成带来自然流量和合作分发",
    "steps": [
@@ -1809,7 +1828,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "自然渠道可回链到激活、付费和退款，观察窗稳定后才启用广告",
    "timestamp": "02:02:46–02:03:08；02:27:55–02:28:19；02:20:37–02:22:55",
-   "evidence": "R5-A4",
+   "evidence": "出海回放逐字实录",
    "trackLabel": "出海 Build for the World",
    "roleLabels": [
     "AI 创业者",
@@ -1825,7 +1844,7 @@ window.JUEJIN_WB = {
     "founder"
    ],
    "ch": "ch13",
-   "source": "R5-A4 §一 SOP 05；时间 01:39:44–01:40:07；01:37:35–01:37:59；00:34:05–00:34:23",
+   "source": "出海回放逐字实录 · SOP 05；时间 01:39:44–01:40:07；01:37:35–01:37:59；00:34:05–00:34:23",
    "title": "用信任链组织 SEO、GEO、Creator、社媒和客服",
    "why": "原话与工程推演分层；张宇辰：[01:39:44]–[01:40:07]；张宇辰：[01:37:35]–[01:37:59]；陈姗姗 Sandra：[00:34:05]–[00:34:23]提到把内容发行到 YouTube、TikTok",
    "steps": [
@@ -1836,7 +1855,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "每条渠道可回链到有效线索、成交、退款和复购，停掉只有播放量的渠道",
    "timestamp": "01:39:44–01:40:07；01:37:35–01:37:59；00:34:05–00:34:23",
-   "evidence": "R5-A4",
+   "evidence": "出海回放逐字实录",
    "trackLabel": "出海 Build for the World",
    "roleLabels": [
     "增长 / 内容 / 出海",
@@ -1852,7 +1871,7 @@ window.JUEJIN_WB = {
     "growth"
    ],
    "ch": "ch13",
-   "source": "R5-A4 §一 SOP 06；时间 00:50:35–00:51:20；00:52:13–00:52:50；00:50:23–00:50:31",
+   "source": "出海回放逐字实录 · SOP 06；时间 00:50:35–00:51:20；00:52:13–00:52:50；00:50:23–00:50:31",
    "title": "灵蟹创作 SoloEnt：个人创作者先选题、再创作、最后发行",
    "why": "原话与工程推演分层；陈姗姗 Sandra：[00:50:35]–[00:51:20]；陈姗姗 Sandra：[00:52:13]–[00:52:50]；陈姗姗 Sandra：[00:50:23]–[00:50:31]商业化产品",
    "steps": [
@@ -1864,7 +1883,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "每个作品有样章反馈、人工审读、文化审读和版权记录后再批量生产",
    "timestamp": "00:50:35–00:51:20；00:52:13–00:52:50；00:50:23–00:50:31",
-   "evidence": "R5-A4",
+   "evidence": "出海回放逐字实录",
    "trackLabel": "出海 Build for the World",
    "roleLabels": [
     "OPC / 独立开发者",
@@ -1880,7 +1899,7 @@ window.JUEJIN_WB = {
     "founder"
    ],
    "ch": "ch13",
-   "source": "R5-A4 §一 SOP 07；时间 00:32:19–00:33:24；00:35:03–00:35:39；00:39:10–00:39:32",
+   "source": "出海回放逐字实录 · SOP 07；时间 00:32:19–00:33:24；00:35:03–00:35:39；00:39:10–00:39:32",
    "title": "内容出海先选角色，再用回收周期约束投放",
    "why": "原话与工程推演分层；陈姗姗 Sandra：[00:32:19]–[00:33:24]列出平台、投放、发行、自制等角色，低门槛代制利润可能只有 5%–10%；陈姗姗 Sandra：[00:35:03]–[00:35:39]；陈姗姗 Sandra：[00:39:10]–[00:39:32]许多短剧团队不能接受超过约三个月的回收周期",
    "steps": [
@@ -1892,7 +1911,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "投放或短剧达到预设回收周期才扩张，超过止损线自动暂停",
    "timestamp": "00:32:19–00:33:24；00:35:03–00:35:39；00:39:10–00:39:32",
-   "evidence": "R5-A4",
+   "evidence": "出海回放逐字实录",
    "trackLabel": "出海 Build for the World",
    "roleLabels": [
     "增长 / 内容 / 出海",
@@ -1908,7 +1927,7 @@ window.JUEJIN_WB = {
     "dev"
    ],
    "ch": "ch13",
-   "source": "R5-A4 §一 SOP 08；时间 01:47:35–01:48:57；01:24:41–01:24:59；02:24:46–02:25:59",
+   "source": "出海回放逐字实录 · SOP 08；时间 01:47:35–01:48:57；01:24:41–01:24:59；02:24:46–02:25:59",
    "title": "把模型做成可切换工作流，把人和 Agent 放进责任表",
    "why": "原话与工程推演分层；张宇辰：[01:47:35]–[01:48:57]强调模型中立、模型切换，并让客户资源、工作流和经验留在自己公司侧；杜盈翠 Mango：[01:24:41]–[01:24:59]；Alex 李驹：[02:24:46]–[02:25:59]描述 Agent 读取代码库和版本文档、生成更新日志与内容机会，人工审核后发布",
    "steps": [
@@ -1920,7 +1939,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "每个 Agent 有权限、可写位置、金额、审批人和停用方式，高风险动作均有人审",
    "timestamp": "01:47:35–01:48:57；01:24:41–01:24:59；02:24:46–02:25:59",
-   "evidence": "R5-A4",
+   "evidence": "出海回放逐字实录",
    "trackLabel": "出海 Build for the World",
    "roleLabels": [
     "AI 创业者",
@@ -1936,7 +1955,7 @@ window.JUEJIN_WB = {
     "growth"
    ],
    "ch": "ch13",
-   "source": "R5-A4 §一 SOP 09；时间 02:17:09–02:18:26；01:42:26–01:43:33；02:18:28–02:19:49",
+   "source": "出海回放逐字实录 · SOP 09；时间 02:17:09–02:18:26；01:42:26–01:43:33；02:18:28–02:19:49",
    "title": "在成熟分工市场交付结果，先写清软件与服务边界",
    "why": "原话与工程推演分层；Alex 李驹：[02:17:09]–[02:18:26]判断欧美分工较成熟、服务边界较清晰，交付软件还是结果取决于市场；张宇辰：[01:42:26]–[01:43:33]说客户想要直接交付 SEO 结果，AI 降低了按客户线性增长的运营成本；Alex 李驹：[02:18:28]–[02:19:49]描述软件加服务、按结果或金额比例收费，以及内部/伙伴共同交付",
    "steps": [
@@ -1948,7 +1967,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "每个客户可核算软件、token、人工、第三方 API、伙伴分成、退款和客服成本，结果事件可归因",
    "timestamp": "02:17:09–02:18:26；01:42:26–01:43:33；02:18:28–02:19:49",
-   "evidence": "R5-A4",
+   "evidence": "出海回放逐字实录",
    "trackLabel": "出海 Build for the World",
    "roleLabels": [
     "AI 创业者",
@@ -1964,7 +1983,7 @@ window.JUEJIN_WB = {
     "growth"
    ],
    "ch": "ch13",
-   "source": "R5-A4 §一 SOP 10；时间 01:16:01–01:16:09；01:29:08–01:30:14；00:34:25–00:34:30",
+   "source": "出海回放逐字实录 · SOP 10；时间 01:16:01–01:16:09；01:29:08–01:30:14；00:34:25–00:34:30",
    "title": "支付、定价、退款与税务合规先做上线闸门",
    "why": "原话与工程推演分层；杜盈翠 Mango：[01:16:01]–[01:16:09]；杜盈翠 Mango：[01:29:08]–[01:30:14]；陈姗姗 Sandra：[00:34:25]–[00:34:30]提到发行要处理海外账号和等实际问题",
    "steps": [
@@ -1976,7 +1995,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "每个市场通过支付、续费、退款、拒付、对账和结算测试，并有专业合规复核记录",
    "timestamp": "01:16:01–01:16:09；01:29:08–01:30:14；00:34:25–00:34:30",
-   "evidence": "R5-A4",
+   "evidence": "出海回放逐字实录",
    "trackLabel": "出海 Build for the World",
    "roleLabels": [
     "AI 创业者",
@@ -1992,7 +2011,7 @@ window.JUEJIN_WB = {
     "dev"
    ],
    "ch": "ch13",
-   "source": "R5-A4 §一 SOP 11；时间 02:00:54–02:01:03；02:06:54–02:07:20；01:24:41–01:24:59",
+   "source": "出海回放逐字实录 · SOP 11；时间 02:00:54–02:01:03；02:06:54–02:07:20；01:24:41–01:24:59",
    "title": "先拿最小必要数据，再让 Agent 做增长闭环",
    "why": "原话与工程推演分层；Alex 李驹：[02:00:54]–[02:01:03]强调整合电商人、货、场数据才能让 AI 理解业务；Alex 李驹：[02:06:54]–[02:07:20]指出单点 AI 工具无法解释素材对转化的影响，需要完整上下文；杜盈翠 Mango：[01:24:41]–[01:24:59]指出 Agent 权限和责任边界在安全问题频繁出现时更重要",
    "steps": [
@@ -2004,7 +2023,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "最小权限、审计链和人工审批可回放，增量结果与预测值分开",
    "timestamp": "02:00:54–02:01:03；02:06:54–02:07:20；01:24:41–01:24:59",
-   "evidence": "R5-A4",
+   "evidence": "出海回放逐字实录",
    "trackLabel": "出海 Build for the World",
    "roleLabels": [
     "AI 创业者",
@@ -2020,7 +2039,7 @@ window.JUEJIN_WB = {
     "growth"
    ],
    "ch": "ch13",
-   "source": "R5-A4 §一 SOP 12；时间 00:24:53–00:25:27；00:37:51–00:38:15；02:26:46–02:29:23",
+   "source": "出海回放逐字实录 · SOP 12；时间 00:24:53–00:25:27；00:37:51–00:38:15；02:26:46–02:29:23",
    "title": "用统一指标决定扩张，禁止用口号替代账本",
    "why": "原话与工程推演分层；吴安琪：[00:24:53]–[00:25:27]区分快速融资增长与先找需求、赚到钱、慢慢打磨团队两条路径；陈姗姗 Sandra：[00:37:51]–[00:38:15]指出内容容易做后，长期留存靠理解真实用户和内容需求；Alex 李驹：[02:26:46]–[02:29:23]建议找数据割裂、离钱近、成熟生态的场景，把 0 到 1 获客成本降到最低",
    "steps": [
@@ -2032,7 +2051,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "每个市场、渠道和套餐都有 CAC、LTV、回收周期、退款、净收入和毛利，达阈值才扩张",
    "timestamp": "00:24:53–00:25:27；00:37:51–00:38:15；02:26:46–02:29:23",
-   "evidence": "R5-A4",
+   "evidence": "出海回放逐字实录",
    "trackLabel": "出海 Build for the World",
    "roleLabels": [
     "AI 创业者",
@@ -2048,7 +2067,7 @@ window.JUEJIN_WB = {
     "founder"
    ],
    "ch": "ch12",
-   "source": "R4-A5 §0–§1；AI 新增长接口字段复查（liveStatus=1）",
+   "source": "AI 新增长直播截图实录 · –§1；AI 新增长接口字段复查（liveStatus=1）",
    "title": "增长场回放可用性门禁：状态字段与媒体地址分开记录",
    "why": "直播状态、可播放回放和页面整理是不同证据层，不能把入口或状态字段当作逐字稿。",
    "steps": [
@@ -2059,7 +2078,7 @@ window.JUEJIN_WB = {
    ],
    "metric": "回放卡四字段齐全；媒体地址为空时状态为缺口，未把截图或页面整理冒充逐字稿",
    "timestamp": "2026-12-26 接口复查",
-   "evidence": "R4-A5",
+   "evidence": "AI 新增长直播截图实录",
    "trackLabel": "AI 新增长现场",
    "roleLabels": [
     "增长 / 内容 / 出海",
@@ -2075,9 +2094,9 @@ window.JUEJIN_WB = {
     "dev"
    ],
    "ch": "ch12",
-   "source": "R4-A5 §2.2；55 张 AI 新增长截图与本地回放包（21.3 万字）",
+   "source": "AI 新增长直播截图实录；55 张 AI 新增长截图与本地回放包（21.3 万字）",
    "title": "增长截图证据链：把曝光、试用、付费和留存拆成可回放事件",
-   "why": "R4 只有截图与页面整理层时，指标必须带类型、时间窗、分母和证据等级，不能拼成完整演讲结论。",
+   "why": "AI 新增长直播只有截图与页面整理层时，指标必须带类型、时间窗、分母和证据等级，不能拼成完整演讲结论。",
    "steps": [
     "为每张截图记录 screen、场景、指标类型、时间窗、分母和来源层级",
     "将曝光、收藏、下载、注册、激活、付费、退款和复购分列，禁止合并成一个增长数",
@@ -2085,8 +2104,8 @@ window.JUEJIN_WB = {
     "为缺失回放段落建立补证项，不用二手页面替代逐字稿"
    ],
    "metric": "55 张截图均有来源层级和指标口径；每个增长结论可回链 screen/时间锚点，缺口条目可追踪",
-   "timestamp": "R4-A5 §2.2（55 张截图）；本地回放包 21.3 万字",
-   "evidence": "R4-A5",
+   "timestamp": "AI 新增长直播截图实录（55 张截图）；本地回放包 21.3 万字",
+   "evidence": "AI 新增长直播截图实录",
    "trackLabel": "AI 新增长现场",
    "roleLabels": [
     "增长 / 内容 / 出海",
@@ -2112,9 +2131,9 @@ window.JUEJIN_WB = {
     "用回本周期筛出一个「从 3 年降到 1 年」的企业需求并报价（P09）"
    ],
    "q1": [
-    "W1–W2 选景建账：场景卡 + 评测集 + 成本账",
-    "W3–W9 做出可回放的最小交付并拿到 3–5 个付费方",
-    "W10–W13 复盘一个市场，再决定是否复制到第二个市场或行业"
+    "第 1–2 周 选景建账：场景卡 + 评测集 + 成本账",
+    "第 3–9 周 做出可回放的最小交付并拿到 3–5 个付费方",
+    "第 10–13 周 复盘一个市场，再决定是否复制到第二个市场或行业"
    ]
   },
   "opc": {
@@ -2189,7 +2208,7 @@ window.JUEJIN_WB = {
    "status": "可看回放",
    "note": "搜狐回放标称 01:58:52，墙钟约 09:38:42–11:37:34：从宋蕴真主旨中段切入，连续覆盖张治强、张宏波、石乐欧与圆桌议题一、二，止于议题三老麦发言（01:58:50 句中截断）；圆桌后半与收尾以飞书完整轴补齐。晚间快照约 21.3 万人次参与、1.2 万点赞",
    "testedAt": "2026-12-26",
-   "evidence": "R1：已完整逐字转录并完成五席精读；主论坛官方搜狐入口复测可打开"
+   "evidence": "主论坛回放：已完整逐字转录并完成五席精读；主论坛官方搜狐入口复测可打开"
   },
   {
    "name": "Agent 实践专场",
@@ -2198,7 +2217,7 @@ window.JUEJIN_WB = {
    "status": "可看回放",
    "note": "回放清单约 3 小时 30 分，含五位讲者与问答；快照约 9.4 万人次参与",
    "testedAt": "2026-12-26",
-   "evidence": "R2：03:32:26 音轨已完整转录并完成五席精读"
+   "evidence": "Agent 专场回放：03:32:26 音轨已完整转录并完成五席精读"
   },
   {
    "name": "TRAE：OPC Code to Business",
@@ -2207,7 +2226,7 @@ window.JUEJIN_WB = {
    "status": "可看回放",
    "note": "14:02 开播，8 位一人公司 / 小团队开发者实录；快照约 6.4 万人次参与",
    "testedAt": "2026-12-26",
-   "evidence": "R3：02:41:42 音轨已完整转录并完成八组实录精读"
+   "evidence": "TRAE OPC 回放：02:41:42 音轨已完整转录并完成八组实录精读"
   },
   {
    "name": "AI 新增长现场",
@@ -2216,7 +2235,7 @@ window.JUEJIN_WB = {
    "status": "直播已结束",
    "note": "参与度全天最高（快照约 15.4 万人次、1.4 万点赞），当晚尚未开放回放地址",
    "testedAt": "2026-12-26",
-   "evidence": "R4：接口复查 liveStatus=1；playUrl、previewVideoUrl、link 均为空；仅有 55 张截图与本地回放包"
+   "evidence": "AI 新增长直播：接口复查 liveStatus=1；playUrl、previewVideoUrl、link 均为空；仅有 55 张截图与本地回放包"
   },
   {
    "name": "出海 · Build for the World",
@@ -2225,7 +2244,7 @@ window.JUEJIN_WB = {
    "status": "可看回放",
    "note": "回放清单约 2 小时 32 分；快照约 8.7 万人次参与",
    "testedAt": "2026-12-26",
-   "evidence": "R5：02:31:21 官方音轨已完整转录并完成五席精读"
+   "evidence": "出海回放：02:31:21 官方音轨已完整转录并完成五席精读"
   }
  ],
  "errata": [
@@ -2628,373 +2647,373 @@ window.JUEJIN_WB = {
   {
    "asr": "李子华、子华、子化",
    "fix": "李子骅",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "姓名按议程核字形，引用原话时可保留 ASR 形态并注明规范化。"
   },
   {
    "asr": "柳轩泽、和和信息",
    "fix": "柳宣泽、合合信息",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "姓名与公司按议程核对。"
   },
   {
    "asr": "尤易、游总、友谊、越野",
    "fix": "尤毅",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "只作议程规范名，不能声称现场清晰自报。"
   },
   {
    "asr": "Ego Light、EgoLite、Eagle Lite",
    "fix": "Ego(lite)",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "品牌规范候选，待原音/公开资料复核。"
   },
   {
    "asr": "Citro Labs",
    "fix": "Citro Labs（待核）",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "只保留音轨写法，不擅自换成其他公司名。"
   },
   {
    "asr": "黑deer、黑地儿、黑Deer",
    "fix": "HeyDeer",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "产品语境和议程支持，正文统一英文品牌。"
   },
   {
    "asr": "Core Review、Core Reveal",
    "fix": "Code Review / AI Code Review",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "由持续代码审查语境支持。"
   },
   {
    "asr": "Cloud Code、Codecode",
    "fix": "编程 Agent（候选）",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "与 编程 Agent 并列时可作候选，保留回听提示。"
   },
   {
    "asr": "NewCorp Auto",
    "fix": "NewCorp Auto",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "讲者在长期 loop 语境中直接使用，大小写按此写。"
   },
   {
    "asr": "Dactor、doctor",
    "fix": "Doctor（项目名候选）",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "项目正式拼写待复核。"
   },
   {
    "asr": "howdb、how DB",
    "fix": "HowDB/howdb（待核）",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "只记录上下文数据库方向，不补正式仓库名。"
   },
   {
    "asr": "Hardness/Hannes/harmony",
    "fix": "harness",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "仅在通用 Agent 技术语境规范化，疑似项目名时不替换。"
   },
   {
    "asr": "Harness Adapter",
    "fix": "Harness Adapter",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "与 Model Adapter 对照，置信度高。"
   },
   {
    "asr": "Skillsopt",
    "fix": "SkillsOpt（大小写待核）",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "论文/项目名不作硬改。"
   },
   {
    "asr": "Longchain",
    "fix": "LangChain",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "常见技术语境支持，若原音指内部项目需回听。"
   },
   {
    "asr": "LORA/Lora",
    "fix": "LoRA",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "技术术语规范化。"
   },
   {
    "asr": "graph-rag",
    "fix": "GraphRAG/graph RAG",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "保留产品/论文官方大小写待核。"
   },
   {
    "asr": "PR baby sitter",
    "fix": "PR babysitter",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "讲者明确为长期 loop 看护。"
   },
   {
    "asr": "root-adjint/root-one",
    "fix": "Router Agents/RouterOne（候选）",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "议题和网关语境支持，正式产品名待核。"
   },
   {
    "asr": "Tax In/Taxin/Taxing",
    "fix": "TextIn",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "议程与产品语境支持。"
   },
   {
    "asr": "Dockflow/Dock Flow",
    "fix": "DocFlow",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "议题与产品语境支持。"
   },
   {
    "asr": "文档 XPass",
    "fix": "xParse（候选）或“统一文档处理层”",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "不把现场近音升级为确定产品名。"
   },
   {
    "asr": "playwrite/Play right",
    "fix": "Playwright",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "浏览器自动化语境支持。"
   },
   {
    "asr": "Sidecut",
    "fix": "sidecar/sidekick（待核）",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "不固化为正式进程名。"
   },
   {
    "asr": "准流逝/准流适",
    "fix": "准流式",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "讲者定义为稳定关键帧驱动。"
   },
   {
    "asr": "Work Through/Woflow",
    "fix": "Workthrough/Walkthrough（候选）",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "产品拼写待核，正文写“隐性决策查看功能”。"
   },
   {
    "asr": "Salk2/Salk 2",
    "fix": "SOC 2",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "企业审计语境支持，仍不替代合规意见。"
   },
   {
    "asr": "position（与 recall 并列）",
    "fix": "precision（候选）",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "语境推断，不能写成已核指标名称。"
   },
   {
    "asr": "HMM/HMHHAC/HMMAC",
    "fix": "HMAC（候选）",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "机制和算法未核验，只写等长替换/还原思路。"
   },
   {
    "asr": "Astral/Astra/6.3Astral",
    "fix": "Astra（上下文候选）",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "不将模型示例扩写成运行环境事实。"
   },
   {
    "asr": "Antoine 测试",
    "fix": "automated test/运行时自动测试（候选）",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "不替换成具体测试框架或品牌。"
   },
   {
    "asr": "绝金X Lab",
    "fix": "掘金X Lab / JueJinX Lab",
-   "scene": "TRAE · R3",
+   "scene": "TRAE OPC 专场",
    "note": "大会名规范，正文可直接用规范名"
   },
   {
    "asr": "Trade、TWIT、TWI、Tray、True、TREY、吹/锤/崔",
    "fix": "TRAE",
-   "scene": "TRAE · R3",
+   "scene": "TRAE OPC 专场",
    "note": "统一品牌词；引语中可保留原样并标“ASR”"
   },
   {
    "asr": "艺人公司",
    "fix": "一人公司",
-   "scene": "TRAE · R3",
+   "scene": "TRAE OPC 专场",
    "note": "上下文与议程一致"
   },
   {
    "asr": "张凯文、凯文",
    "fix": "张楷文；“凯文”保留为音轨自称",
-   "scene": "TRAE · R3",
+   "scene": "TRAE OPC 专场",
    "note": "公开名单规范名与现场自称分层"
   },
   {
    "asr": "陆成龙、成龙、程龙",
    "fix": "鹿诚龙",
-   "scene": "TRAE · R3",
+   "scene": "TRAE OPC 专场",
    "note": "公开名单规范名，音轨异写需保留"
   },
   {
    "asr": "用 TWIT 去 Wipe Hardware",
    "fix": "用 TRAE 去 VibeHardware",
-   "scene": "TRAE · R3",
+   "scene": "TRAE OPC 专场",
    "note": "议程规范标题"
   },
   {
    "asr": "黑可松",
    "fix": "黑客松",
-   "scene": "TRAE · R3",
+   "scene": "TRAE OPC 专场",
    "note": "语境明确的同音误识"
   },
   {
    "asr": "拍拍话、排排话",
    "fix": "拍拍画",
-   "scene": "TRAE · R3",
+   "scene": "TRAE OPC 专场",
    "note": "公开作品名与正文多次支持"
   },
   {
    "asr": "古籍万象制度、古吉",
    "fix": "古籍万象智读",
-   "scene": "TRAE · R3",
+   "scene": "TRAE OPC 专场",
    "note": "公开作品名"
   },
   {
    "asr": "Trayfellow、崔让古吉动起来",
    "fix": "TRAE Fellow、用 TRAE 让古籍动起来",
-   "scene": "TRAE · R3",
+   "scene": "TRAE OPC 专场",
    "note": "品牌与身份被拆成同音字"
   },
   {
    "asr": "颁布、班部",
    "fix": "搬布 Bambuu",
-   "scene": "TRAE · R3",
+   "scene": "TRAE OPC 专场",
    "note": "公开议程产品名"
   },
   {
    "asr": "动作针、动作真、动作声、动作证",
    "fix": "动作帧 MotionFrame",
-   "scene": "TRAE · R3",
+   "scene": "TRAE OPC 专场",
    "note": "音轨同时出现 Motion Frame，公开作品名支持"
   },
   {
    "asr": "云涂绝小",
    "fix": "云途觉晓；机构全称为珠海云途觉晓科技有限公司",
-   "scene": "TRAE · R3",
+   "scene": "TRAE OPC 专场",
    "note": "公开规范口径；不写成宋鑫现场自报全称"
   },
   {
    "asr": "一声人脉",
    "fix": "一生人脉",
-   "scene": "TRAE · R3",
+   "scene": "TRAE OPC 专场",
    "note": "前后多处一致"
   },
   {
    "asr": "到这里今天的 TWIT 专场",
    "fix": "到这里今天的 TRAE 专场",
-   "scene": "TRAE · R3",
+   "scene": "TRAE OPC 专场",
    "note": "场名规范化"
   },
   {
    "asr": "郭皓文 vs 公开名单 郭昊闻",
    "fix": "正文写“郭昊闻（现场自报郭皓文）”，待人工核名",
-   "scene": "TRAE · R3（待核）",
+   "scene": "TRAE OPC 专场（待核）",
    "note": "未决；禁止静默改写"
   },
   {
    "asr": "黄富城、傅诚 vs 公开名单 黄付承；本人 Kairo/凯尔",
    "fix": "正文写“黄付承（音轨黄富城/Kairo）”并保留原样",
-   "scene": "TRAE · R3（待核）",
+   "scene": "TRAE OPC 专场（待核）",
    "note": "未决；禁止静默改写"
   },
   {
    "asr": "Attic CLI、Atex CLI、ITX CLI",
    "fix": "写“硬件 CLI（转录异写）”；IterxAI CLI 只作候选，不当确定名称",
-   "scene": "TRAE · R3（待核）",
+   "scene": "TRAE OPC 专场（待核）",
    "note": "中；禁止静默改写"
   },
   {
    "asr": "WipeCoding",
    "fix": "写“疑似 Vibe Coding”，引用保留 ASR",
-   "scene": "TRAE · R3（待核）",
+   "scene": "TRAE OPC 专场（待核）",
    "note": "中低；禁止静默改写"
   },
   {
    "asr": "Computer UZI",
    "fix": "写“疑似 Computer Use”，不当正式产品名",
-   "scene": "TRAE · R3（待核）",
+   "scene": "TRAE OPC 专场（待核）",
    "note": "中；禁止静默改写"
   },
   {
    "asr": "P2D",
    "fix": "写“疑似 PRD”，保留音轨原样",
-   "scene": "TRAE · R3（待核）",
+   "scene": "TRAE OPC 专场（待核）",
    "note": "中；禁止静默改写"
   },
   {
    "asr": "该版本",
    "fix": "维持原样，不擅自改成其他模型",
-   "scene": "TRAE · R3（待核）",
+   "scene": "TRAE OPC 专场（待核）",
    "note": "低；禁止静默改写"
   },
   {
    "asr": "AOE 的太空数据地座",
    "fix": "维持原样，标太空数据底座/缩写待核",
-   "scene": "TRAE · R3（待核）",
+   "scene": "TRAE OPC 专场（待核）",
    "note": "低；禁止静默改写"
   },
   {
    "asr": "流程率（MotionFrame 问答）",
    "fix": "只写“完成一次动作分析的用户该指标更高”，不改写成留存率",
-   "scene": "TRAE · R3（待核）",
+   "scene": "TRAE OPC 专场（待核）",
    "note": "中低；禁止静默改写"
   },
   {
    "asr": "[01:05:13]“工艺”",
    "fix": "上下文疑似“公益”，正文不替换原话",
-   "scene": "TRAE · R3（待核）",
+   "scene": "TRAE OPC 专场（待核）",
    "note": "中低；禁止静默改写"
   },
   {
    "asr": "古司为 / 古思维",
    "fix": "古思为",
-   "scene": "Agent · R2",
-   "note": "公开议程与终稿规范名；现场 ASR 近音，正文保留证据层"
+   "scene": "Agent 专场",
+   "note": "公开议程规范名；现场 ASR 近音，正文保留证据层"
   },
   {
    "asr": "Archer / 阿彻",
    "fix": "Archer",
-   "scene": "Agent · R2",
+   "scene": "Agent 专场",
    "note": "讲者现场清晰自报英文名，保留英文写法"
   },
   {
    "asr": "云涂绝小 / 云途觉晓",
    "fix": "珠海云途觉晓科技有限公司（云途觉晓）",
-   "scene": "TRAE · R3",
+   "scene": "TRAE OPC 专场",
    "note": "公开规范口径；宋鑫现场清晰自报姓名，机构全称按公开资料核对"
   },
   {
    "asr": "杜盈翠 / 杜银翠 / Mango",
    "fix": "杜银翠（Xmind）",
-   "scene": "出海 · R5",
+   "scene": "出海专场",
    "note": "姓名按公开议程与 Xmind 公开资料核对，音轨异写不当作新人物"
   },
   {
    "asr": "吴安琪 / 吴安琪资本",
    "fix": "吴安琪",
-   "scene": "出海 · R5",
+   "scene": "出海专场",
    "note": "姓名按出海议程；机构身份单独标注为大观资本，未扩写未核职务"
   },
   {
    "asr": "灵蟹创作 / Solo Ent / SoloEnt",
    "fix": "灵蟹创作 SoloEnt（专名待核）",
-   "scene": "出海 · R5",
+   "scene": "出海专场",
    "note": "音轨核实为 AI 写小说创作工具与个人文本创作者方案，专名保持待核"
   }
  ],
@@ -3017,8 +3036,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://juejin.cn/post/7721559128947507209",
-   "source": "BOOST-01、BOOST-03",
-   "section": "补卡 03｜稀土掘金的增量角色：从内容社区变成「供需撮合层」；1.1 TRAE OPC 嘉宾、项目和产品"
+   "source": "主论坛外部深挖、OPC · 增长 · 出海外部深挖",
+   "section": "稀土掘金的增量角色：从内容社区变成「供需撮合层」；TRAE OPC 嘉宾、项目和产品"
   },
   {
    "id": "R002",
@@ -3034,8 +3053,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://juejin.cn/activity/xlab2026",
-   "source": "BOOST-01、BOOST-03",
-   "section": "补卡 03｜稀土掘金的增量角色：从内容社区变成「供需撮合层」；1.1 TRAE OPC 嘉宾、项目和产品"
+   "source": "主论坛外部深挖、OPC · 增长 · 出海外部深挖",
+   "section": "稀土掘金的增量角色：从内容社区变成「供需撮合层」；TRAE OPC 嘉宾、项目和产品"
   },
   {
    "id": "R003",
@@ -3047,8 +3066,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "公开账号/频道",
    "url": "https://weibo.com/5061312402/RxHHbEZcY",
-   "source": "BOOST-01",
-   "section": "SVG-01｜杰文斯悖论 × 外置注意力器官"
+   "source": "主论坛外部深挖",
+   "section": ""
   },
   {
    "id": "R004",
@@ -3060,8 +3079,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://szlhdata.com/",
-   "source": "BOOST-01",
-   "section": "补卡 04｜龙华数据不是单一算力供应商，而是「国企平台+子公司运营」的城市数据公司；SVG-02｜政企 AI 采购：从算力到可验收结果"
+   "source": "主论坛外部深挖",
+   "section": "龙华数据不是单一算力供应商，而是「国企平台+子公司运营」的城市数据公司"
   },
   {
    "id": "R005",
@@ -3075,8 +3094,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://www.szlhq.gov.cn/bmdt/content/post_13118286.html",
-   "source": "BOOST-01",
-   "section": "补卡 05｜政企 AI 验收看四个硬指标：数据边界、时延、成本、可追责；补卡 06｜龙华的「训练在韶关、推理在龙华」是一个可复制的算力产品模板"
+   "source": "主论坛外部深挖",
+   "section": "政企 AI 验收看四个硬指标：数据边界、时延、成本、可追责；龙华的「训练在韶关、推理在龙华」是一个可复制的算力产品模板"
   },
   {
    "id": "R006",
@@ -3088,7 +3107,7 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.moonbitlang.com/",
-   "source": "BOOST-01",
+   "source": "主论坛外部深挖",
    "section": ""
   },
   {
@@ -3103,8 +3122,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://www.moonbitlang.com/about-us/",
-   "source": "BOOST-01",
-   "section": "补卡 07｜MoonBit 的核心不是语法，而是四后端共用一套工程资产"
+   "source": "主论坛外部深挖",
+   "section": "MoonBit 的核心不是语法，而是四后端共用一套工程资产"
   },
   {
    "id": "R008",
@@ -3116,8 +3135,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官方文档",
    "url": "https://docs.moonbitlang.com/en/latest/",
-   "source": "BOOST-01",
-   "section": "补卡 07｜MoonBit 的核心不是语法，而是四后端共用一套工程资产；SVG-03｜MoonBit Agent 编程闭环"
+   "source": "主论坛外部深挖",
+   "section": "MoonBit 的核心不是语法，而是四后端共用一套工程资产"
   },
   {
    "id": "R009",
@@ -3129,7 +3148,7 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "开源仓库/组织",
    "url": "https://github.com/bobzhang",
-   "source": "BOOST-01",
+   "source": "主论坛外部深挖",
    "section": ""
   },
   {
@@ -3142,7 +3161,7 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "公开账号/频道",
    "url": "https://x.com/bobzhang1988",
-   "source": "BOOST-01",
+   "source": "主论坛外部深挖",
    "section": ""
   },
   {
@@ -3157,8 +3176,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "开源仓库/组织",
    "url": "https://github.com/moonbitlang/moonbit-docs",
-   "source": "BOOST-01",
-   "section": "补卡 07｜MoonBit 的核心不是语法，而是四后端共用一套工程资产"
+   "source": "主论坛外部深挖",
+   "section": "MoonBit 的核心不是语法，而是四后端共用一套工程资产"
   },
   {
    "id": "R012",
@@ -3172,8 +3191,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://www.ellometa.com/",
-   "source": "BOOST-01",
-   "section": "补卡 12｜ElloMeta 已把 XR 从「一单一做」抽象成数字资产管线；SVG-04｜ElloMeta XR：一次项目如何沉淀为复用资产"
+   "source": "主论坛外部深挖",
+   "section": "ElloMeta 已把 XR 从「一单一做」抽象成数字资产管线"
   },
   {
    "id": "R013",
@@ -3185,7 +3204,7 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.ecupl.edu.cn/2026/1120/c13506a229641/page.htm",
-   "source": "BOOST-01",
+   "source": "主论坛外部深挖",
    "section": ""
   },
   {
@@ -3198,7 +3217,7 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.jfdaily.com/sgh/detail?id=1742397",
-   "source": "BOOST-01",
+   "source": "主论坛外部深挖",
    "section": ""
   },
   {
@@ -3213,8 +3232,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://sspai.com/page/about-us/",
-   "source": "BOOST-01",
-   "section": "补卡 15｜少数派的护城河是「编辑筛选 + 作者分成 + 会员社区 + 交易反馈」"
+   "source": "主论坛外部深挖",
+   "section": "少数派的护城河是「编辑筛选 + 作者分成 + 会员社区 + 交易反馈」"
   },
   {
    "id": "R016",
@@ -3228,8 +3247,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://sspai.com/page/support",
-   "source": "BOOST-01",
-   "section": "补卡 15｜少数派的护城河是「编辑筛选 + 作者分成 + 会员社区 + 交易反馈」；SVG-05｜AI 时代内容/Agent 生意的结果飞轮"
+   "source": "主论坛外部深挖",
+   "section": "少数派的护城河是「编辑筛选 + 作者分成 + 会员社区 + 交易反馈」"
   },
   {
    "id": "R017",
@@ -3241,8 +3260,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://sspai.com/community",
-   "source": "BOOST-01",
-   "section": "补卡 15｜少数派的护城河是「编辑筛选 + 作者分成 + 会员社区 + 交易反馈」"
+   "source": "主论坛外部深挖",
+   "section": "少数派的护城河是「编辑筛选 + 作者分成 + 会员社区 + 交易反馈」"
   },
   {
    "id": "R018",
@@ -3254,7 +3273,7 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://sspai.com/post/72042",
-   "source": "BOOST-01",
+   "source": "主论坛外部深挖",
    "section": ""
   },
   {
@@ -3267,7 +3286,7 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://m.jellow.club/users/BF0BDA0E-86DA-4996-8F92-7277FD0F0BB2",
-   "source": "BOOST-01",
+   "source": "主论坛外部深挖",
    "section": ""
   },
   {
@@ -3282,8 +3301,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://www.jinqiucapital.com/",
-   "source": "BOOST-01",
-   "section": "补卡 16｜锦秋基金的公开版图说明：早期投资已经把「投后执行」产品化；SVG-05｜AI 时代内容/Agent 生意的结果飞轮"
+   "source": "主论坛外部深挖",
+   "section": "锦秋基金的公开版图说明：早期投资已经把「投后执行」产品化"
   },
   {
    "id": "R021",
@@ -3295,7 +3314,7 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "公开账号/频道",
    "url": "https://www.linkedin.com/in/benjaminzhou2008",
-   "source": "BOOST-01",
+   "source": "主论坛外部深挖",
    "section": ""
   },
   {
@@ -3308,8 +3327,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://grow.jinqiucapital.com/",
-   "source": "BOOST-01",
-   "section": "补卡 16｜锦秋基金的公开版图说明：早期投资已经把「投后执行」产品化"
+   "source": "主论坛外部深挖",
+   "section": "锦秋基金的公开版图说明：早期投资已经把「投后执行」产品化"
   },
   {
    "id": "R023",
@@ -3323,8 +3342,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "公开账号/频道",
    "url": "https://www.youtube.com/@wangziruai",
-   "source": "BOOST-01",
-   "section": "补卡 18｜王自如的二次创业线索：消费电子审美要转成 AI 的「可感知结果」"
+   "source": "主论坛外部深挖",
+   "section": "王自如的二次创业线索：消费电子审美要转成 AI 的「可感知结果」"
   },
   {
    "id": "R024",
@@ -3338,8 +3357,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://finance.sina.com.cn/tech/discovery/2025-06-06/doc-inezaynh2714332.shtml",
-   "source": "BOOST-01",
-   "section": "补卡 18｜王自如的二次创业线索：消费电子审美要转成 AI 的「可感知结果」"
+   "source": "主论坛外部深挖",
+   "section": "王自如的二次创业线索：消费电子审美要转成 AI 的「可感知结果」"
   },
   {
    "id": "R025",
@@ -3351,7 +3370,7 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "公开账号/频道",
    "url": "https://weibo.com/1734741902/RxHXq6Tsu",
-   "source": "BOOST-01",
+   "source": "主论坛外部深挖",
    "section": ""
   },
   {
@@ -3364,7 +3383,7 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.bilibili.com/video/BV1LPoEBQE7t/",
-   "source": "BOOST-01",
+   "source": "主论坛外部深挖",
    "section": ""
   },
   {
@@ -3379,8 +3398,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://epoch.ai/gradient-updates/is-a-compute-crunch-coming?trk=article-ssr-frontend-pulse_little-text-block",
-   "source": "BOOST-01",
-   "section": "补卡 01｜杰文斯悖论的实证变量是「Token 需求」，不是一句效率口号；SVG-01｜杰文斯悖论 × 外置注意力器官"
+   "source": "主论坛外部深挖",
+   "section": "杰文斯悖论的实证变量是「Token 需求」，不是一句效率口号"
   },
   {
    "id": "R028",
@@ -3392,8 +3411,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://apnews.com/article/44c3bf347f455001c8d15725333e6984",
-   "source": "BOOST-01",
-   "section": "补卡 02｜Nadella 的「混用模型」观点，把外置注意力落到采购架构"
+   "source": "主论坛外部深挖",
+   "section": "Nadella 的「混用模型」观点，把外置注意力落到采购架构"
   },
   {
    "id": "R029",
@@ -3407,8 +3426,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "开源仓库/组织",
    "url": "https://github.com/moonbitlang/moonbit-docs/blob/main/next/tutorial/tour.md?plain=1",
-   "source": "BOOST-01",
-   "section": "补卡 07｜MoonBit 的核心不是语法，而是四后端共用一套工程资产；补卡 10｜MoonBit × Rust × TypeScript × Go：给 AI Agent 的真实差异表"
+   "source": "主论坛外部深挖",
+   "section": "MoonBit 的核心不是语法，而是四后端共用一套工程资产；MoonBit × Rust × TypeScript × Go：给 AI Agent 的真实差异表"
   },
   {
    "id": "R030",
@@ -3422,8 +3441,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://www.moonbitlang.com/blog/beta-preview",
-   "source": "BOOST-01",
-   "section": "补卡 08｜MoonBit benchmark 要看条件，不能把团队自测写成语言定论；补卡 10｜MoonBit × Rust × TypeScript × Go：给 AI Agent 的真实差异表"
+   "source": "主论坛外部深挖",
+   "section": "MoonBit benchmark 要看条件，不能把团队自测写成语言定论；MoonBit × Rust × TypeScript × Go：给 AI Agent 的真实差异表"
   },
   {
    "id": "R031",
@@ -3435,8 +3454,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "开源仓库/组织",
    "url": "https://gist.github.com/bobzhang/cbbfc96423a23212d24847a485f1a86d",
-   "source": "BOOST-01",
-   "section": "补卡 09｜AI Agent 对比的真实公开实验：MoonBit 少写代码，但失败构建更多"
+   "source": "主论坛外部深挖",
+   "section": "AI Agent 对比的真实公开实验：MoonBit 少写代码，但失败构建更多"
   },
   {
    "id": "R032",
@@ -3451,8 +3470,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "开源仓库/组织",
    "url": "https://github.com/bobzhang/minisql-moonbit-vs-rust",
-   "source": "BOOST-01",
-   "section": "补卡 09｜AI Agent 对比的真实公开实验：MoonBit 少写代码，但失败构建更多；补卡 10｜MoonBit × Rust × TypeScript × Go：给 AI Agent 的真实差异表"
+   "source": "主论坛外部深挖",
+   "section": "AI Agent 对比的真实公开实验：MoonBit 少写代码，但失败构建更多；MoonBit × Rust × TypeScript × Go：给 AI Agent 的真实差异表"
   },
   {
    "id": "R033",
@@ -3464,8 +3483,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.moonbitlang.com/blog/moonbit-1-0-rc/",
-   "source": "BOOST-01",
-   "section": "补卡 10｜MoonBit × Rust × TypeScript × Go：给 AI Agent 的真实差异表"
+   "source": "主论坛外部深挖",
+   "section": "MoonBit × Rust × TypeScript × Go：给 AI Agent 的真实差异表"
   },
   {
    "id": "R034",
@@ -3477,8 +3496,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.moonbitlang.com/blog/build-system-opensource",
-   "source": "BOOST-01",
-   "section": "补卡 10｜MoonBit × Rust × TypeScript × Go：给 AI Agent 的真实差异表"
+   "source": "主论坛外部深挖",
+   "section": "MoonBit × Rust × TypeScript × Go：给 AI Agent 的真实差异表"
   },
   {
    "id": "R035",
@@ -3490,8 +3509,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "公开账号/频道",
    "url": "https://x.com/moonbitlang/status/2134960732567728472",
-   "source": "BOOST-01",
-   "section": "补卡 11｜MoonBit 的融资和包生态是商业信号，不等于生产成熟度"
+   "source": "主论坛外部深挖",
+   "section": "MoonBit 的融资和包生态是商业信号，不等于生产成熟度"
   },
   {
    "id": "R036",
@@ -3503,8 +3522,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "开源仓库/组织",
    "url": "https://github.com/moonbitlang",
-   "source": "BOOST-01",
-   "section": "补卡 11｜MoonBit 的融资和包生态是商业信号，不等于生产成熟度"
+   "source": "主论坛外部深挖",
+   "section": "MoonBit 的融资和包生态是商业信号，不等于生产成熟度"
   },
   {
    "id": "R037",
@@ -3516,8 +3535,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.apple.com/newsroom/2024/04/apple-vision-pro-brings-a-new-era-of-spatial-computing-to-business/",
-   "source": "BOOST-01",
-   "section": "补卡 13｜空间计算的商业化关键是把「沉浸」接到业务动作"
+   "source": "主论坛外部深挖",
+   "section": "空间计算的商业化关键是把「沉浸」接到业务动作"
   },
   {
    "id": "R038",
@@ -3531,8 +3550,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://www.apple.com/business/enterprise/apple-vision-pro/",
-   "source": "BOOST-01",
-   "section": "补卡 13｜空间计算的商业化关键是把「沉浸」接到业务动作；SVG-04｜ElloMeta XR：一次项目如何沉淀为复用资产"
+   "source": "主论坛外部深挖",
+   "section": "空间计算的商业化关键是把「沉浸」接到业务动作"
   },
   {
    "id": "R039",
@@ -3544,8 +3563,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "公开账号/频道",
    "url": "https://www.youtube.com/watch?v=k07Lj_Al68U",
-   "source": "BOOST-01",
-   "section": "补卡 14｜PICO 和公共文化案例证明：设备管理是规模化的「最后一公里」"
+   "source": "主论坛外部深挖",
+   "section": "PICO 和公共文化案例证明：设备管理是规模化的「最后一公里」"
   },
   {
    "id": "R040",
@@ -3559,8 +3578,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "公开报告/PDF",
    "url": "https://www.pico.com/images/download_centre/2021/Pico_Virtuosity_Nov_2021_edited.pdf#page=32",
-   "source": "BOOST-01",
-   "section": "补卡 14｜PICO 和公共文化案例证明：设备管理是规模化的「最后一公里」；SVG-04｜ElloMeta XR：一次项目如何沉淀为复用资产"
+   "source": "主论坛外部深挖",
+   "section": "PICO 和公共文化案例证明：设备管理是规模化的「最后一公里」"
   },
   {
    "id": "R041",
@@ -3574,8 +3593,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-outcomes",
-   "source": "BOOST-01",
-   "section": "补卡 17｜Outcome-based pricing 的关键是把「结果」定义成可审计事件；SVG-05｜AI 时代内容/Agent 生意的结果飞轮"
+   "source": "主论坛外部深挖",
+   "section": "Outcome-based pricing 的关键是把「结果」定义成可审计事件"
   },
   {
    "id": "R042",
@@ -3589,8 +3608,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://sierra.ai/blog/outcome-based-pricing-for-ai-agents",
-   "source": "BOOST-01",
-   "section": "补卡 17｜Outcome-based pricing 的关键是把「结果」定义成可审计事件；SVG-05｜AI 时代内容/Agent 生意的结果飞轮"
+   "source": "主论坛外部深挖",
+   "section": "Outcome-based pricing 的关键是把「结果」定义成可审计事件"
   },
   {
    "id": "R043",
@@ -3602,8 +3621,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://sierra.ai/product",
-   "source": "BOOST-01",
-   "section": "补卡 17｜Outcome-based pricing 的关键是把「结果」定义成可审计事件"
+   "source": "主论坛外部深挖",
+   "section": "Outcome-based pricing 的关键是把「结果」定义成可审计事件"
   },
   {
    "id": "R044",
@@ -3617,8 +3636,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://cn.pycon.org/2026/talks/org-memory-ai-native-organization/",
-   "source": "BOOST-02",
-   "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "古思为｜双时序 Agent 记忆图谱与运行时注入；外部来源索引"
   },
   {
    "id": "R045",
@@ -3632,8 +3651,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://nowledge.co/",
-   "source": "BOOST-02",
-   "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "古思为｜双时序 Agent 记忆图谱与运行时注入；外部来源索引"
   },
   {
    "id": "R046",
@@ -3647,8 +3666,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官方文档",
    "url": "https://mem.nowledge.co/zh/docs/memories",
-   "source": "BOOST-02",
-   "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "古思为｜双时序 Agent 记忆图谱与运行时注入；外部来源索引"
   },
   {
    "id": "R047",
@@ -3662,8 +3681,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://www.nowledge.co/blog/building-memory-systems-for-ai-agents",
-   "source": "BOOST-02",
-   "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "古思为｜双时序 Agent 记忆图谱与运行时注入；外部来源索引"
   },
   {
    "id": "R048",
@@ -3677,8 +3696,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "开源仓库/组织",
    "url": "https://github.com/nowledge-co/community/blob/main/examples/AGENTS.md",
-   "source": "BOOST-02",
-   "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "古思为｜双时序 Agent 记忆图谱与运行时注入；外部来源索引"
   },
   {
    "id": "R049",
@@ -3690,8 +3709,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "开源仓库/组织",
    "url": "https://github.com/getzep/graphiti",
-   "source": "BOOST-02",
-   "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "古思为｜双时序 Agent 记忆图谱与运行时注入；外部来源索引"
   },
   {
    "id": "R050",
@@ -3703,8 +3722,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "开源仓库/组织",
    "url": "https://github.com/mem0ai/mem0",
-   "source": "BOOST-02",
-   "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "古思为｜双时序 Agent 记忆图谱与运行时注入；外部来源索引"
   },
   {
    "id": "R051",
@@ -3718,8 +3737,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "开源仓库/组织",
    "url": "https://github.com/mem0ai/mem0/blob/main/docs/platform/features/graph-memory.mdx",
-   "source": "BOOST-02",
-   "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "古思为｜双时序 Agent 记忆图谱与运行时注入；外部来源索引"
   },
   {
    "id": "R052",
@@ -3731,8 +3750,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官方文档",
    "url": "https://docs.letta.com/concepts/stateful-agents",
-   "source": "BOOST-02",
-   "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "古思为｜双时序 Agent 记忆图谱与运行时注入；外部来源索引"
   },
   {
    "id": "R053",
@@ -3744,8 +3763,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "开源仓库/组织",
    "url": "https://github.com/letta-ai/letta",
-   "source": "BOOST-02",
-   "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "古思为｜双时序 Agent 记忆图谱与运行时注入；外部来源索引"
   },
   {
    "id": "R054",
@@ -3757,8 +3776,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官方文档",
    "url": "https://docs.letta.com/reference/terminology",
-   "source": "BOOST-02",
-   "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "古思为｜双时序 Agent 记忆图谱与运行时注入；外部来源索引"
   },
   {
    "id": "R055",
@@ -3770,8 +3789,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "开源仓库/组织",
    "url": "https://github.com/mem0ai/mem0/blob/main/skills/mem0/references/architecture.md",
-   "source": "BOOST-02",
-   "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "古思为｜双时序 Agent 记忆图谱与运行时注入；外部来源索引"
   },
   {
    "id": "R056",
@@ -3783,8 +3802,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "开源仓库/组织",
    "url": "https://github.com/letta-ai/letta-docs-md/blob/main/configuration/memory/index.md",
-   "source": "BOOST-02",
-   "section": "1.1 古思为｜双时序 Agent 记忆图谱与运行时注入；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "古思为｜双时序 Agent 记忆图谱与运行时注入；外部来源索引"
   },
   {
    "id": "R057",
@@ -3796,8 +3815,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "开源仓库/组织",
    "url": "https://github.com/citrolabs/",
-   "source": "BOOST-02",
-   "section": "1.2 Archer｜Agent 浏览器的 Space、Skill、SDK、防漂移与接管契约；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "Archer｜Agent 浏览器的 Space、Skill、SDK、防漂移与接管契约；外部来源索引"
   },
   {
    "id": "R058",
@@ -3809,8 +3828,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "开源仓库/组织",
    "url": "https://github.com/citrolabs/ego-lite",
-   "source": "BOOST-02",
-   "section": "1.2 Archer｜Agent 浏览器的 Space、Skill、SDK、防漂移与接管契约；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "Archer｜Agent 浏览器的 Space、Skill、SDK、防漂移与接管契约；外部来源索引"
   },
   {
    "id": "R059",
@@ -3824,8 +3843,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "开源仓库/组织",
    "url": "https://github.com/browser-use/browser-use",
-   "source": "BOOST-02",
-   "section": "1.2 Archer｜Agent 浏览器的 Space、Skill、SDK、防漂移与接管契约；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "Archer｜Agent 浏览器的 Space、Skill、SDK、防漂移与接管契约；外部来源索引"
   },
   {
    "id": "R060",
@@ -3839,8 +3858,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官方文档",
    "url": "https://docs.browserbase.com/welcome/quickstarts/stagehand",
-   "source": "BOOST-02",
-   "section": "1.2 Archer｜Agent 浏览器的 Space、Skill、SDK、防漂移与接管契约；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "Archer｜Agent 浏览器的 Space、Skill、SDK、防漂移与接管契约；外部来源索引"
   },
   {
    "id": "R061",
@@ -3852,8 +3871,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.browserbase.com/stagehand",
-   "source": "BOOST-02",
-   "section": "1.2 Archer｜Agent 浏览器的 Space、Skill、SDK、防漂移与接管契约；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "Archer｜Agent 浏览器的 Space、Skill、SDK、防漂移与接管契约；外部来源索引"
   },
   {
    "id": "R062",
@@ -3865,8 +3884,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "开源仓库/组织",
    "url": "https://github.com/microsoft/playwright-mcp",
-   "source": "BOOST-02",
-   "section": "1.2 Archer｜Agent 浏览器的 Space、Skill、SDK、防漂移与接管契约；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "Archer｜Agent 浏览器的 Space、Skill、SDK、防漂移与接管契约；外部来源索引"
   },
   {
    "id": "R063",
@@ -3878,8 +3897,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官方文档",
    "url": "https://playwright.dev/docs/getting-started-mcp",
-   "source": "BOOST-02",
-   "section": "1.2 Archer｜Agent 浏览器的 Space、Skill、SDK、防漂移与接管契约；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "Archer｜Agent 浏览器的 Space、Skill、SDK、防漂移与接管契约；外部来源索引"
   },
   {
    "id": "R064",
@@ -3894,8 +3913,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "开源仓库/组织",
    "url": "https://github.com/Router-One",
-   "source": "BOOST-02、BOOST-03",
-   "section": "1.3 尤毅｜多 Agent 生产化的六道防线；4.2 外部来源索引"
+   "source": "Agent 工程深挖、OPC · 增长 · 出海外部深挖",
+   "section": "尤毅｜多 Agent 生产化的六道防线；外部来源索引"
   },
   {
    "id": "R065",
@@ -3907,8 +3926,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://routerone.ai/zh",
-   "source": "BOOST-02",
-   "section": "1.3 尤毅｜多 Agent 生产化的六道防线；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "尤毅｜多 Agent 生产化的六道防线；外部来源索引"
   },
   {
    "id": "R066",
@@ -3920,8 +3939,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://routerone.ai/zh/about",
-   "source": "BOOST-02",
-   "section": "1.3 尤毅｜多 Agent 生产化的六道防线；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "尤毅｜多 Agent 生产化的六道防线；外部来源索引"
   },
   {
    "id": "R067",
@@ -3935,8 +3954,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://routerone.ai/zh/agents/",
-   "source": "BOOST-02",
-   "section": "1.3 尤毅｜多 Agent 生产化的六道防线；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "尤毅｜多 Agent 生产化的六道防线；外部来源索引"
   },
   {
    "id": "R068",
@@ -3948,8 +3967,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官方文档",
    "url": "https://routerone.ai/zh/docs",
-   "source": "BOOST-02",
-   "section": "1.3 尤毅｜多 Agent 生产化的六道防线；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "尤毅｜多 Agent 生产化的六道防线；外部来源索引"
   },
   {
    "id": "R069",
@@ -3961,8 +3980,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "开源仓库/组织",
    "url": "https://github.com/intsig-textin/docflow-mcp",
-   "source": "BOOST-02",
-   "section": "1.4 柳宣泽｜企业非结构化文档 Context 治理与生产级检索；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "柳宣泽｜企业非结构化文档 Context 治理与生产级检索；外部来源索引"
   },
   {
    "id": "R070",
@@ -3976,8 +3995,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "公开报告/PDF",
    "url": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225482685.PDF#page=15",
-   "source": "BOOST-02",
-   "section": "1.4 柳宣泽｜企业非结构化文档 Context 治理与生产级检索；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "柳宣泽｜企业非结构化文档 Context 治理与生产级检索；外部来源索引"
   },
   {
    "id": "R071",
@@ -3991,8 +4010,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-chunk-documents",
-   "source": "BOOST-02",
-   "section": "1.4 柳宣泽｜企业非结构化文档 Context 治理与生产级检索；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "柳宣泽｜企业非结构化文档 Context 治理与生产级检索；外部来源索引"
   },
   {
    "id": "R072",
@@ -4006,8 +4025,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://learn.microsoft.com/en-us/azure/search/search-filters",
-   "source": "BOOST-02",
-   "section": "1.4 柳宣泽｜企业非结构化文档 Context 治理与生产级检索；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "柳宣泽｜企业非结构化文档 Context 治理与生产级检索；外部来源索引"
   },
   {
    "id": "R073",
@@ -4021,8 +4040,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-information-retrieval",
-   "source": "BOOST-02",
-   "section": "1.4 柳宣泽｜企业非结构化文档 Context 治理与生产级检索；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "柳宣泽｜企业非结构化文档 Context 治理与生产级检索；外部来源索引"
   },
   {
    "id": "R074",
@@ -4036,8 +4055,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官方文档",
    "url": "https://docs.unstructured.io/concepts/document-elements",
-   "source": "BOOST-02",
-   "section": "1.4 柳宣泽｜企业非结构化文档 Context 治理与生产级检索；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "柳宣泽｜企业非结构化文档 Context 治理与生产级检索；外部来源索引"
   },
   {
    "id": "R075",
@@ -4051,8 +4070,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官方文档",
    "url": "https://heydeer.ai/docs",
-   "source": "BOOST-02",
-   "section": "1.5 李子骅｜尾段 Code Review「补」字全解；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "李子骅｜尾段 Code Review延伸全解与外部来源索引"
   },
   {
    "id": "R076",
@@ -4064,8 +4083,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官方文档",
    "url": "https://heydeer.ai/docs/cli",
-   "source": "BOOST-02",
-   "section": "1.5 李子骅｜尾段 Code Review「补」字全解；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "李子骅｜尾段 Code Review延伸全解与外部来源索引"
   },
   {
    "id": "R077",
@@ -4079,8 +4098,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官方文档",
    "url": "https://heydeer.ai/docs/reviews",
-   "source": "BOOST-02",
-   "section": "1.5 李子骅｜尾段 Code Review「补」字全解；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "李子骅｜尾段 Code Review延伸全解与外部来源索引"
   },
   {
    "id": "R078",
@@ -4092,8 +4111,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "公开报告/PDF",
    "url": "https://assets.ctfassets.net/rb9cdnjh59cm/2OWr20FBWBGf2572eJ6brI/37f88d1b7540ac77c58743cc880948b4/soc-overview-document.pdf#page=3",
-   "source": "BOOST-02",
-   "section": "1.5 李子骅｜尾段 Code Review「补」字全解；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "李子骅｜尾段 Code Review延伸全解与外部来源索引"
   },
   {
    "id": "R079",
@@ -4105,8 +4124,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
-   "source": "BOOST-02",
-   "section": "1.5 李子骅｜尾段 Code Review「补」字全解；4.2 外部来源索引"
+   "source": "Agent 工程深挖",
+   "section": "李子骅｜尾段 Code Review延伸全解与外部来源索引"
   },
   {
    "id": "R080",
@@ -4118,8 +4137,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.trae.ai/",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品"
   },
   {
    "id": "R081",
@@ -4133,8 +4152,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://www.trae.cn/",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品"
   },
   {
    "id": "R082",
@@ -4146,8 +4165,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "开源仓库/组织",
    "url": "https://github.com/Trae-AI/TRAE",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品"
   },
   {
    "id": "R083",
@@ -4159,8 +4178,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "开源仓库/组织",
    "url": "https://github.com/bytedance/TRAE-agent",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品"
   },
   {
    "id": "R084",
@@ -4174,8 +4193,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://forum.trae.cn/",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品"
   },
   {
    "id": "R085",
@@ -4190,8 +4209,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://www.iterx.ai/",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品；1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品；展区作品与作者直达"
   },
   {
    "id": "R086",
@@ -4203,8 +4222,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.iterx.ai/about",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品"
   },
   {
    "id": "R087",
@@ -4216,8 +4235,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "开源仓库/组织",
    "url": "https://github.com/iterxlab",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品"
   },
   {
    "id": "R088",
@@ -4232,8 +4251,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "开源仓库/组织",
    "url": "https://github.com/iterxlab/iterx-cli",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品；1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品；展区作品与作者直达"
   },
   {
    "id": "R089",
@@ -4245,8 +4264,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.npmjs.com/package/%40iterx/cli",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品"
   },
   {
    "id": "R090",
@@ -4258,8 +4277,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://forum.trae.cn/t/topic/167286",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品"
   },
   {
    "id": "R091",
@@ -4274,8 +4293,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://www.opcnew.com/zh/trae-ai-ancient-books-reading-product",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品；1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品；展区作品与作者直达"
   },
   {
    "id": "R092",
@@ -4287,8 +4306,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://jishuzhan.net/article/2127299634755010561",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品"
   },
   {
    "id": "R093",
@@ -4303,8 +4322,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://forum.trae.cn/t/topic/172820",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品；1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品；展区作品与作者直达"
   },
   {
    "id": "R094",
@@ -4316,8 +4335,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.bilibili.com/video/BV1wJu865EWu/",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品"
   },
   {
    "id": "R095",
@@ -4329,8 +4348,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.bilibili.com/video/BV1ycuG6YEqK/",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品"
   },
   {
    "id": "R096",
@@ -4345,8 +4364,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "应用商店",
    "url": "https://apps.apple.com/cn/app/%E5%8A%A8%E4%BD%9C%E5%B8%A7/id6790238688",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品；1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品；展区作品与作者直达"
   },
   {
    "id": "R097",
@@ -4358,8 +4377,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.zsnews.cn/news/index/view/cateid/35/id/782750.html",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品"
   },
   {
    "id": "R098",
@@ -4371,8 +4390,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.cloudenlight.cn/",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品"
   },
   {
    "id": "R099",
@@ -4384,8 +4403,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.cloudenlight.cn/about",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品"
   },
   {
    "id": "R100",
@@ -4400,8 +4419,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "官网/产品页",
    "url": "https://www.cloudenlight.cn/apps",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品；1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品；展区作品与作者直达"
   },
   {
    "id": "R101",
@@ -4416,8 +4435,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "应用商店",
    "url": "https://apps.apple.com/cn/app/%E4%B8%80%E7%94%9F%E4%BA%BA%E8%84%89/id6756007860",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品；1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品；展区作品与作者直达"
   },
   {
    "id": "R102",
@@ -4429,8 +4448,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://m.21jingji.com/article/20260702/herald/d5573225bcd4d7ef9a93ed4eb8c46e06.html",
-   "source": "BOOST-03",
-   "section": "1.1 TRAE OPC 嘉宾、项目和产品"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "TRAE OPC 嘉宾、项目和产品"
   },
   {
    "id": "R103",
@@ -4442,8 +4461,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.xsignal.com.cn/about/intro/",
-   "source": "BOOST-03",
-   "section": "1.2 AI 新增长嘉宾与机构"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "AI 新增长嘉宾与机构"
   },
   {
    "id": "R104",
@@ -4455,8 +4474,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "公开报告/PDF",
    "url": "https://aigc.idigital.com.cn/djyanbao/%E3%80%90%E5%A5%87%E5%BC%82%E5%9B%A0%E5%AD%90%E3%80%91AI%E5%BA%94%E7%94%A8%E8%A1%8C%E4%B8%9A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A2024-2025-01-19.pdf",
-   "source": "BOOST-03",
-   "section": "1.2 AI 新增长嘉宾与机构"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "AI 新增长嘉宾与机构"
   },
   {
    "id": "R105",
@@ -4468,8 +4487,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://daofm.cn/show/dao",
-   "source": "BOOST-03",
-   "section": "1.2 AI 新增长嘉宾与机构"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "AI 新增长嘉宾与机构"
   },
   {
    "id": "R106",
@@ -4481,8 +4500,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "公开账号/频道",
    "url": "https://www.youtube.com/channel/UC0XADRgEGvMJ1d49G8hFwjA",
-   "source": "BOOST-03",
-   "section": "1.2 AI 新增长嘉宾与机构"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "AI 新增长嘉宾与机构"
   },
   {
    "id": "R107",
@@ -4494,8 +4513,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.waytoagi.com/",
-   "source": "BOOST-03",
-   "section": "1.2 AI 新增长嘉宾与机构"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "AI 新增长嘉宾与机构"
   },
   {
    "id": "R108",
@@ -4507,8 +4526,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.waytoagi.com/en/about",
-   "source": "BOOST-03",
-   "section": "1.2 AI 新增长嘉宾与机构"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "AI 新增长嘉宾与机构"
   },
   {
    "id": "R109",
@@ -4522,8 +4541,8 @@ window.JUEJIN_WB = {
    ],
    "kind": "开源仓库/组织",
    "url": "https://github.com/datawhalechina",
-   "source": "BOOST-03",
-   "section": "1.2 AI 新增长嘉宾与机构"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "AI 新增长嘉宾与机构"
   },
   {
    "id": "R110",
@@ -4535,8 +4554,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://lobehub.com/",
-   "source": "BOOST-03",
-   "section": "1.2 AI 新增长嘉宾与机构"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "AI 新增长嘉宾与机构"
   },
   {
    "id": "R111",
@@ -4548,8 +4567,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "开源仓库/组织",
    "url": "https://github.com/lobehub/lobehub",
-   "source": "BOOST-03",
-   "section": "1.2 AI 新增长嘉宾与机构"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "AI 新增长嘉宾与机构"
   },
   {
    "id": "R112",
@@ -4561,8 +4580,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://lobehub.com/llms.txt",
-   "source": "BOOST-03",
-   "section": "1.2 AI 新增长嘉宾与机构"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "AI 新增长嘉宾与机构"
   },
   {
    "id": "R113",
@@ -4574,8 +4593,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.aliyun.com/product/meoo",
-   "source": "BOOST-03",
-   "section": "1.2 AI 新增长嘉宾与机构"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "AI 新增长嘉宾与机构"
   },
   {
    "id": "R114",
@@ -4587,8 +4606,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.aliyun.com/benefit/scene/meoo",
-   "source": "BOOST-03",
-   "section": "1.2 AI 新增长嘉宾与机构"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "AI 新增长嘉宾与机构"
   },
   {
    "id": "R115",
@@ -4600,8 +4619,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.sensorsdata.cn/",
-   "source": "BOOST-03",
-   "section": "1.2 AI 新增长嘉宾与机构"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "AI 新增长嘉宾与机构"
   },
   {
    "id": "R116",
@@ -4613,8 +4632,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://sensorsdata.cn/engines/SensorsAGW.html",
-   "source": "BOOST-03",
-   "section": "1.2 AI 新增长嘉宾与机构"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "AI 新增长嘉宾与机构"
   },
   {
    "id": "R117",
@@ -4626,8 +4645,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://sensorsdata.cn/engines/SensorsAI-workbuddy.html",
-   "source": "BOOST-03",
-   "section": "1.2 AI 新增长嘉宾与机构"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "AI 新增长嘉宾与机构"
   },
   {
    "id": "R118",
@@ -4639,8 +4658,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.sensorsdata.cn/blog/20260629",
-   "source": "BOOST-03",
-   "section": "1.2 AI 新增长嘉宾与机构"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "AI 新增长嘉宾与机构"
   },
   {
    "id": "R119",
@@ -4652,8 +4671,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "开源仓库/组织",
    "url": "https://github.com/sensorsdata",
-   "source": "BOOST-03",
-   "section": "1.2 AI 新增长嘉宾与机构"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "AI 新增长嘉宾与机构"
   },
   {
    "id": "R120",
@@ -4665,8 +4684,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://agivilla.com/community/",
-   "source": "BOOST-03",
-   "section": "1.2 AI 新增长嘉宾与机构"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "AI 新增长嘉宾与机构"
   },
   {
    "id": "R121",
@@ -4678,8 +4697,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.aiec-conf.com/",
-   "source": "BOOST-03",
-   "section": "1.2 AI 新增长嘉宾与机构"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "AI 新增长嘉宾与机构"
   },
   {
    "id": "R122",
@@ -4691,8 +4710,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://soloent.cn/",
-   "source": "BOOST-03",
-   "section": "1.3 Build for the World 嘉宾与项目"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "Build for the World 嘉宾与项目"
   },
   {
    "id": "R123",
@@ -4704,8 +4723,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://soloent.cn/zh/about",
-   "source": "BOOST-03",
-   "section": "1.3 Build for the World 嘉宾与项目"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "Build for the World 嘉宾与项目"
   },
   {
    "id": "R124",
@@ -4717,8 +4736,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://soloent.cn/zh/articles/faq",
-   "source": "BOOST-03",
-   "section": "1.3 Build for the World 嘉宾与项目"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "Build for the World 嘉宾与项目"
   },
   {
    "id": "R125",
@@ -4730,8 +4749,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://soloent.cn/zh/articles/xin-shou-di-yi-tian-zhi-yin",
-   "source": "BOOST-03",
-   "section": "1.3 Build for the World 嘉宾与项目"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "Build for the World 嘉宾与项目"
   },
   {
    "id": "R126",
@@ -4743,8 +4762,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://xmind.com/",
-   "source": "BOOST-03",
-   "section": "1.3 Build for the World 嘉宾与项目"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "Build for the World 嘉宾与项目"
   },
   {
    "id": "R127",
@@ -4756,8 +4775,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://xmind.cn/",
-   "source": "BOOST-03",
-   "section": "1.3 Build for the World 嘉宾与项目"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "Build for the World 嘉宾与项目"
   },
   {
    "id": "R128",
@@ -4769,8 +4788,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://xmind.cn/blog/lets-talk-about-xmind-and-ai",
-   "source": "BOOST-03",
-   "section": "1.3 Build for the World 嘉宾与项目"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "Build for the World 嘉宾与项目"
   },
   {
    "id": "R129",
@@ -4782,8 +4801,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://xmind.cn/cn/blog/what-makes-me-say-no-to-vc--xmind-founder-brian-sun/",
-   "source": "BOOST-03",
-   "section": "1.3 Build for the World 嘉宾与项目"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "Build for the World 嘉宾与项目"
   },
   {
    "id": "R130",
@@ -4795,8 +4814,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.okou.ai/",
-   "source": "BOOST-03",
-   "section": "1.3 Build for the World 嘉宾与项目"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "Build for the World 嘉宾与项目"
   },
   {
    "id": "R131",
@@ -4808,8 +4827,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.okou.ai/en",
-   "source": "BOOST-03",
-   "section": "1.3 Build for the World 嘉宾与项目"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "Build for the World 嘉宾与项目"
   },
   {
    "id": "R132",
@@ -4821,8 +4840,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://attribuly.com/",
-   "source": "BOOST-03",
-   "section": "1.3 Build for the World 嘉宾与项目"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "Build for the World 嘉宾与项目"
   },
   {
    "id": "R133",
@@ -4834,8 +4853,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://attribuly.com/policies/terms-of-service/",
-   "source": "BOOST-03",
-   "section": "1.3 Build for the World 嘉宾与项目"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "Build for the World 嘉宾与项目"
   },
   {
    "id": "R134",
@@ -4847,8 +4866,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "公开账号/频道",
    "url": "https://www.linkedin.com/in/alexliju",
-   "source": "BOOST-03",
-   "section": "1.3 Build for the World 嘉宾与项目"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "Build for the World 嘉宾与项目"
   },
   {
    "id": "R135",
@@ -4860,8 +4879,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://juejin.cn/vibe-work/7714983677893935147",
-   "source": "BOOST-03",
-   "section": "1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "展区作品与作者直达"
   },
   {
    "id": "R136",
@@ -4873,8 +4892,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://juejin.cn/vibe-work/7718975857604460571",
-   "source": "BOOST-03",
-   "section": "1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "展区作品与作者直达"
   },
   {
    "id": "R137",
@@ -4886,8 +4905,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://easyinput.pro/",
-   "source": "BOOST-03",
-   "section": "1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "展区作品与作者直达"
   },
   {
    "id": "R138",
@@ -4899,8 +4918,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.waytoagi.com/en/kb/columns/yufhwbwduiyxtykcru7cfkagnwb",
-   "source": "BOOST-03",
-   "section": "1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "展区作品与作者直达"
   },
   {
    "id": "R139",
@@ -4912,8 +4931,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://juejin.cn/vibe-work/7716654737869783103",
-   "source": "BOOST-03",
-   "section": "1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "展区作品与作者直达"
   },
   {
    "id": "R140",
@@ -4925,8 +4944,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://router.one/",
-   "source": "BOOST-03",
-   "section": "1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "展区作品与作者直达"
   },
   {
    "id": "R141",
@@ -4938,8 +4957,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://router.one/about",
-   "source": "BOOST-03",
-   "section": "1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "展区作品与作者直达"
   },
   {
    "id": "R142",
@@ -4951,8 +4970,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://juejin.cn/vibe-work/7714204275157762058",
-   "source": "BOOST-03",
-   "section": "1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "展区作品与作者直达"
   },
   {
    "id": "R143",
@@ -4964,8 +4983,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.picoxr.com/cn",
-   "source": "BOOST-03",
-   "section": "1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "展区作品与作者直达"
   },
   {
    "id": "R144",
@@ -4977,8 +4996,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "公开账号/频道",
    "url": "https://www.youtube.com/@PICOXR",
-   "source": "BOOST-03",
-   "section": "1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "展区作品与作者直达"
   },
   {
    "id": "R145",
@@ -4990,8 +5009,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.textin.com/",
-   "source": "BOOST-03",
-   "section": "1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "展区作品与作者直达"
   },
   {
    "id": "R146",
@@ -5003,8 +5022,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.textin.com/about",
-   "source": "BOOST-03",
-   "section": "1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "展区作品与作者直达"
   },
   {
    "id": "R147",
@@ -5016,8 +5035,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://www.intsig.com/public/textin/product/textin-text.shtml",
-   "source": "BOOST-03",
-   "section": "1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "展区作品与作者直达"
   },
   {
    "id": "R148",
@@ -5029,8 +5048,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://watcha.cn/",
-   "source": "BOOST-03",
-   "section": "1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "展区作品与作者直达"
   },
   {
    "id": "R149",
@@ -5042,8 +5061,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官网/产品页",
    "url": "https://watcha.cn/products?tag_id=8",
-   "source": "BOOST-03",
-   "section": "1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "展区作品与作者直达"
   },
   {
    "id": "R150",
@@ -5055,8 +5074,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "官方文档",
    "url": "https://docs.watcha.cn/",
-   "source": "BOOST-03",
-   "section": "1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "展区作品与作者直达"
   },
   {
    "id": "R151",
@@ -5068,8 +5087,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "应用商店",
    "url": "https://apps.apple.com/cn/app/%E8%A7%82%E7%8C%B9/id6760836969",
-   "source": "BOOST-03",
-   "section": "1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "展区作品与作者直达"
   },
   {
    "id": "R152",
@@ -5081,8 +5100,8 @@ window.JUEJIN_WB = {
    "aliases": [],
    "kind": "公开账号/频道",
    "url": "https://x.com/picoxr/with_replies",
-   "source": "BOOST-03",
-   "section": "1.4 展区直达词典与 A03 作者补齐"
+   "source": "OPC · 增长 · 出海外部深挖",
+   "section": "展区作品与作者直达"
   }
  ],
  "templates": [
@@ -5090,7 +5109,7 @@ window.JUEJIN_WB = {
    "id": "T01",
    "name": "模板 1｜双时序 Agent 记忆 Schema（JSON + PostgreSQL）",
    "summary": "双时序事实、决策与来源记录，区分 event_time 与 recorded_at",
-   "source": "BOOST-02 §2 模板 1",
+   "source": "Agent 工程深挖 · 模板 1",
    "snippets": [
     {
      "language": "json",
@@ -5106,7 +5125,7 @@ window.JUEJIN_WB = {
    "id": "T02",
    "name": "模板 2｜Agent-facing Error + Human Takeover 契约（TypeScript + JSON）",
    "summary": "Agent-facing 错误返回与人工接管状态机契约",
-   "source": "BOOST-02 §2 模板 2",
+   "source": "Agent 工程深挖 · 模板 2",
    "snippets": [
     {
      "language": "ts",
@@ -5126,7 +5145,7 @@ window.JUEJIN_WB = {
    "id": "T03",
    "name": "模板 3｜多 Agent 生产网关背压与人工审批门禁（YAML）",
    "summary": "多 Agent 网关背压、路由、资源冻结与人工审批 YAML",
-   "source": "BOOST-02 §2 模板 3",
+   "source": "Agent 工程深挖 · 模板 3",
    "snippets": [
     {
      "language": "yaml",
@@ -5138,7 +5157,7 @@ window.JUEJIN_WB = {
    "id": "T04",
    "name": "模板 4｜企业文档 Context 清洗与元数据切块规范",
    "summary": "企业文档解析、权限过滤、切块与来源回链规范",
-   "source": "BOOST-02 §2 模板 4",
+   "source": "Agent 工程深挖 · 模板 4",
    "snippets": [
     {
      "language": "yaml",
@@ -5154,7 +5173,7 @@ window.JUEJIN_WB = {
    "id": "T05",
    "name": "模板 5｜多模型互审 + SOC 2 风险分层 Code Review Agent Prompt 与规则",
    "summary": "多模型互审 Prompt、REVIEW.md 规则与风险分层",
-   "source": "BOOST-02 §2 模板 5",
+   "source": "Agent 工程深挖 · 模板 5",
    "snippets": [
     {
      "language": "text",
@@ -5170,7 +5189,7 @@ window.JUEJIN_WB = {
    "id": "T06",
    "name": "模板 6｜Agent 评测与运行时沙盒回归 Checklist",
    "summary": "Agent 身份、记忆、资源、接管、评测、沙盒和发布门禁 Checklist",
-   "source": "BOOST-02 §2 模板 6",
+   "source": "Agent 工程深挖 · 模板 6",
    "snippets": [
     {
      "language": "markdown",
@@ -5184,211 +5203,211 @@ window.JUEJIN_WB = {
    "id": "Q01",
    "track": "main",
    "text": "【主论坛】当代码供给骤增而需求侧不变，第一笔新生意究竟来自效率、分发还是责任承担？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q02",
    "track": "main",
    "text": "【主论坛】一个 Agent 的演示成功，如何证明它能在真实权限、真实数据和失败回滚下完成任务？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q03",
    "track": "main",
    "text": "【主论坛】模型能力趋同时，产品判断、数据来源和交付责任谁构成护城河？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q04",
    "track": "main",
    "text": "【主论坛】如果结果收费替代项目收费，验收失败由谁赔付，边界写在哪一页合同里？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q05",
    "track": "main",
    "text": "【主论坛】“短剧供给超过消费”时，增长瓶颈是产能、注意力还是付费意愿，分母分别是什么？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q06",
    "track": "main",
    "text": "【主论坛】企业购买的是软件、工作量还是结果，三种报价的复购和毛利如何分开算？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q07",
    "track": "main",
    "text": "【主论坛】AI 生成的速度提升是否被审核、返工、合规和客服成本抵消？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q08",
    "track": "main",
    "text": "【主论坛】现场热度高于实际使用时，主办方和产品方会公布哪一个反向指标？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q09",
    "track": "trae",
    "text": "【TRAE OPC】“用户想要”怎样改写成同屏可判定、一次任务可复测的验收条件？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q10",
    "track": "trae",
    "text": "【TRAE OPC】第一位付费用户来自作者熟人圈时，怎样证明需求能跨出熟人信任？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q11",
    "track": "trae",
    "text": "【TRAE OPC】哪一个看起来最酷的功能被实测删除，删除后核心任务是否更容易完成？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q12",
    "track": "trae",
    "text": "【TRAE OPC】通讯录、训练视频、古籍内容进入模型前，数据最小化和本地处理由谁签字？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q13",
    "track": "trae",
    "text": "【TRAE OPC】一年发布很多 App 后，维护、审核、客服和退款债务怎样计入产品矩阵？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q14",
    "track": "trae",
    "text": "【TRAE OPC】人工收费门禁放在付款前、结果交付前还是高风险动作前，为什么？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q15",
    "track": "trae",
    "text": "【TRAE OPC】核心能力买断和模型可变成本订阅怎样拆，调用失败与退款由哪一档承担？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q16",
    "track": "agent",
    "text": "【Agent】当 Agent 拥有员工权限时，谁能看到上下文、谁能撤销动作、谁对误操作负责？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q17",
    "track": "agent",
    "text": "【Agent】无状态易重启、有状态省上下文，长任务如何用恢复点而不是口号选择模式？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q18",
    "track": "agent",
    "text": "【Agent】代码可运行却做错需求时，评测应检查语义、PR 讨论还是最终业务结果？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q19",
    "track": "agent",
    "text": "【Agent】多 Agent 并行后出现冲突，中心编排的冻结、重试和人工接管条件是否可回放？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q20",
    "track": "agent",
    "text": "【Agent】企业文档回答若缺来源回链，准确率再高是否仍然不能进入生产？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q21",
    "track": "agent",
    "text": "【Agent】跨工具协作的共享产物归谁所有，换订阅或换模型后能否继续访问？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q22",
    "track": "growth",
    "text": "【AI 新增长】播放量不能证明购买，那一条可公开复核的事件才算“信任影响选择”？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q23",
    "track": "growth",
    "text": "【AI 新增长】推荐内容带来的试用与自然搜索试用，如何用来源参数和对照组区分？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q24",
    "track": "growth",
    "text": "【AI 新增长】AI 把内容做多后，用户记住的是品牌、主播、模板还是某个模型？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q25",
    "track": "growth",
    "text": "【AI 新增长】27 次发布或大量收藏的分母、时间窗和复购数据在哪里，缺哪一项就不能下结论？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q26",
    "track": "growth",
    "text": "【AI 新增长】收藏、点赞、社群人数与再次打开、付费、退款之间，漏斗断在哪一步？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q27",
    "track": "growth",
    "text": "【AI 新增长】广告规则由 Agent 生成时，影子投放与人工审批怎样阻止错误预算被放大？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q28",
    "track": "global",
    "text": "【出海】先找谁付费再做本地化，付款方是终端用户、平台、代理商还是企业采购？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q29",
    "track": "global",
    "text": "【出海】同一产品换了语言却换不了平台原生叙事，哪些页面和客服流程必须重做？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q30",
    "track": "global",
    "text": "【出海】国内首单验证与海外品牌目标冲突时，应把它当现金流、样本还是错误方向？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q31",
    "track": "global",
    "text": "【出海】历史归因收入和未来预测机会如何分栏，预测何时才可以转成已实现回款？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q32",
    "track": "global",
    "text": "【出海】跨时区支持、退款、税费、合规与交付责任，哪一项会先吃掉增长毛利？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q33",
    "track": "lab",
    "text": "【开放麦】当观众说“难懂”时，是主题复杂、主持串联失效还是产品没有可体验结果？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q34",
    "track": "lab",
    "text": "【开放麦】开放麦的信任优势能否转成可追踪试用，而不只是听众对主播的熟悉感？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   },
   {
    "id": "Q35",
    "track": "lab",
    "text": "【展区/微信】出海场“人多很热”与增长场“像模型推荐现场”同时成立时，下一次活动应优化流量还是内容匹配？",
-   "source": "BOOST-03 Q"
+   "source": "全天交叉追问"
   }
  ],
  "blindspots": [
@@ -5396,151 +5415,151 @@ window.JUEJIN_WB = {
    "id": "B01",
    "track": "all",
    "text": "主论坛的“新生意”可能先卖责任与审计，而不是先卖模型调用。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B02",
    "track": "all",
    "text": "代码成本下降会抬高判断成本，需求定义不清会让返工更快发生。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B03",
    "track": "all",
    "text": "企业试点失败常常不是模型不够强，而是付款方没有共同签验收标准。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B04",
    "track": "all",
    "text": "结果收费看似贴近价值，却把交付、退款和责任风险一并压给小团队。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B05",
    "track": "all",
    "text": "现场人数和直播曝光无法推出可用用户，更无法推出利润。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B06",
    "track": "all",
    "text": "“一人公司”并不等于永远单人，客服、合规、场景合作和信任仍需要协作。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B07",
    "track": "all",
    "text": "Agent 的上下文越多，隐私边界和过时记忆造成的误导风险越大。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B08",
    "track": "all",
    "text": "有状态执行省上下文，却会增加恢复、并发和权限测试负担。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B09",
    "track": "all",
    "text": "无状态执行易重启，却可能把最关键的决策背景丢在外置系统里。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B10",
    "track": "all",
    "text": "代码审查通过不代表需求正确，语义偏差可生成完全可运行的错误产品。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B11",
    "track": "all",
    "text": "文档 RAG 的价值在来源、权限和版本，回答流畅度只是表层指标。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B12",
    "track": "all",
    "text": "多 Agent 并行只有在依赖真正独立时才省时，顺序规划拆开可能更慢。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B13",
    "track": "all",
    "text": "TRAE 发布速度越快，商店素材、隐私页、版本兼容和退款债务越容易堆积。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B14",
    "track": "all",
    "text": "删除低可靠功能会让 Demo 变短，却可能让复购变高。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B15",
    "track": "all",
    "text": "训练视频、联系人和古籍版权都是产品门禁，不是发布后再补的页面。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B16",
    "track": "all",
    "text": "增长内容规模化以后，品牌记忆点会比内容产量更稀缺。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B17",
    "track": "all",
    "text": "GitHub 收藏是关注信号，不能当复购或付费的代理指标。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B18",
    "track": "all",
    "text": "广告 Agent 最危险的不是不会分析，而是错误规则能自动花钱。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B19",
    "track": "all",
    "text": "播放量高可能代表议题吸引人，也可能代表用户只把内容当资讯消费。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B20",
    "track": "all",
    "text": "出海翻译完成不代表本地化完成，付款方和平台格式决定产品形状。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B21",
    "track": "all",
    "text": "“先海外再研发”与“国内首单先验”并不矛盾，关键是先验证谁愿意付款。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B22",
    "track": "all",
    "text": "归因模型把一个订单分给多个渠道时，历史收入可能被重复认领。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B23",
    "track": "all",
    "text": "预测机会不是收入，哪怕预测区间看起来很精确。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B24",
    "track": "all",
    "text": "展位数量的第三方复述不能补齐缺失展位名录，空白应保留为空白。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   },
   {
    "id": "B25",
    "track": "all",
    "text": "微信群里的两极口碑比单一好评更有价值，它暴露了内容预期和现场体验的错位。",
-   "source": "BOOST-03 B"
+   "source": "红队盲点复盘"
   }
  ],
  "easterEggs": [
@@ -5548,109 +5567,109 @@ window.JUEJIN_WB = {
    "id": "E01",
    "track": "all",
    "text": "官方议程把 TRAE 合作方字段误拼成 `TARE`，可作为网页数据清洗的反例。",
-   "source": "BOOST-03 E"
+   "source": "现场与公开资料彩蛋"
   },
   {
    "id": "E02",
    "track": "all",
    "text": "主论坛 PDF 开场补到了二维码、社群和云相册提醒，说明活动资产本身也是用户路径。",
-   "source": "BOOST-03 E"
+   "source": "现场与公开资料彩蛋"
   },
   {
    "id": "E03",
    "track": "all",
    "text": "HTML 主论坛段与 PDF 同源，字符更多不代表多了一场独立演讲。",
-   "source": "BOOST-03 E"
+   "source": "现场与公开资料彩蛋"
   },
   {
    "id": "E04",
    "track": "all",
    "text": "Agent 转写末点和页面总时长相差至少 21 分钟，时间轴不能拼接成完整录音。",
-   "source": "BOOST-03 E"
+   "source": "现场与公开资料彩蛋"
   },
   {
    "id": "E05",
    "track": "all",
    "text": "Iterx CLI 明确定位为给 Agent 调用的硬件工具链，本身不调用 LLM，适合演示“工具层与大脑层分离”。",
-   "source": "BOOST-03 E"
+   "source": "现场与公开资料彩蛋"
   },
   {
    "id": "E06",
    "track": "all",
    "text": "VibeHardware 的真实门槛落在焊接、接线、烧录、通电复测，而不是一句需求生成代码。",
-   "source": "BOOST-03 E"
+   "source": "现场与公开资料彩蛋"
   },
   {
    "id": "E07",
    "track": "all",
    "text": "古籍项目最终用“功能让人更想读书，还是只多一次点击”做取舍问题。",
-   "source": "BOOST-03 E"
+   "source": "现场与公开资料彩蛋"
   },
   {
    "id": "E08",
    "track": "all",
    "text": "MotionFrame 的公开 App 说明强调骨架分析在本机完成，隐私叙事与功能叙事同时出现。",
-   "source": "BOOST-03 E"
+   "source": "现场与公开资料彩蛋"
   },
   {
    "id": "E09",
    "track": "all",
    "text": "“一生人脉”不是社交网络，而是关系背景、互动记录和下一步行动的个人工具。",
-   "source": "BOOST-03 E"
+   "source": "现场与公开资料彩蛋"
   },
   {
    "id": "E10",
    "track": "all",
    "text": "WaytoAGI 的 `Design.md` 把颜色、排版和语气变成跨工具可复用的品牌约束。",
-   "source": "BOOST-03 E"
+   "source": "现场与公开资料彩蛋"
   },
   {
    "id": "E11",
    "track": "all",
    "text": "LobeHub 从聊天界面扩到图标包和编辑器，产品边界由工作流而非单模型决定。",
-   "source": "BOOST-03 E"
+   "source": "现场与公开资料彩蛋"
   },
   {
    "id": "E12",
    "track": "all",
    "text": "Meoo 的产品说明把“自然语言生成”继续推到编译、部署和可访问链接。",
-   "source": "BOOST-03 E"
+   "source": "现场与公开资料彩蛋"
   },
   {
    "id": "E13",
    "track": "all",
    "text": "增长截图里的链路是 AI 查数据、按规则评估、等人确认、执行后核验，最关键的一步是暂停。",
-   "source": "BOOST-03 E"
+   "source": "现场与公开资料彩蛋"
   },
   {
    "id": "E14",
    "track": "all",
    "text": "Sandra 的三问“写给谁、发在哪、谁付费”可以直接变成 Landing Page 的前三个表单字段。",
-   "source": "BOOST-03 E"
+   "source": "现场与公开资料彩蛋"
   },
   {
    "id": "E15",
    "track": "all",
    "text": "Xmind 公开历史曾采用免费加高级功能的 Freemium 方式，说明全球化并不等于一次性高价。",
-   "source": "BOOST-03 E"
+   "source": "现场与公开资料彩蛋"
   },
   {
    "id": "E16",
    "track": "all",
    "text": "Attribuly 的公开产品页把第一方数据、归因、AI 搜索和增长 Agent 串成一个回路，归因不是报表终点。",
-   "source": "BOOST-03 E"
+   "source": "现场与公开资料彩蛋"
   },
   {
    "id": "E17",
    "track": "all",
    "text": "开放麦四个主题横跨替代边界、传统行业、优秀产品和跨 Agent 认知协作，适合做跨场问题卡。",
-   "source": "BOOST-03 E"
+   "source": "现场与公开资料彩蛋"
   },
   {
    "id": "E18",
    "track": "all",
    "text": "观猹把 AI 产品发现、评测、讨论和成长任务放在同一社区，展区体验可以追问“试完后是否留下可复用评价”。",
-   "source": "BOOST-03 E"
+   "source": "现场与公开资料彩蛋"
   }
  ],
  "meta": {
@@ -5663,6 +5682,6 @@ window.JUEJIN_WB = {
   "easterEggCount": 18,
   "errataCount": 128,
   "replayCount": 5,
-  "evidencePolicy": "现场原话、公开资料、工程推演与待补证信息分层；R4 增长场保持截图/接口缺口标记"
+  "evidencePolicy": "现场原话、公开资料、工程推演与待补证信息分层；AI 新增长场保持截图/接口缺口标记"
  }
 };

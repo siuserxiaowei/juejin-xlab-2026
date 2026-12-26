@@ -398,373 +398,373 @@
   {
     "asr": "李子华、子华、子化",
     "fix": "李子骅",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "姓名按议程核字形，引用原话时可保留 ASR 形态并注明规范化。"
   },
   {
     "asr": "柳轩泽、和和信息",
     "fix": "柳宣泽、合合信息",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "姓名与公司按议程核对。"
   },
   {
     "asr": "尤易、游总、友谊、越野",
     "fix": "尤毅",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "只作议程规范名，不能声称现场清晰自报。"
   },
   {
     "asr": "Ego Light、EgoLite、Eagle Lite",
     "fix": "Ego(lite)",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "品牌规范候选，待原音/公开资料复核。"
   },
   {
     "asr": "Citro Labs",
     "fix": "Citro Labs（待核）",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "只保留音轨写法，不擅自换成其他公司名。"
   },
   {
     "asr": "黑deer、黑地儿、黑Deer",
     "fix": "HeyDeer",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "产品语境和议程支持，正文统一英文品牌。"
   },
   {
     "asr": "Core Review、Core Reveal",
     "fix": "Code Review / AI Code Review",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "由持续代码审查语境支持。"
   },
   {
     "asr": "Cloud Code、Codecode",
     "fix": "编程 Agent（候选）",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "与 编程 Agent 并列时可作候选，保留回听提示。"
   },
   {
     "asr": "NewCorp Auto",
     "fix": "NewCorp Auto",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "讲者在长期 loop 语境中直接使用，大小写按此写。"
   },
   {
     "asr": "Dactor、doctor",
     "fix": "Doctor（项目名候选）",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "项目正式拼写待复核。"
   },
   {
     "asr": "howdb、how DB",
     "fix": "HowDB/howdb（待核）",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "只记录上下文数据库方向，不补正式仓库名。"
   },
   {
     "asr": "Hardness/Hannes/harmony",
     "fix": "harness",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "仅在通用 Agent 技术语境规范化，疑似项目名时不替换。"
   },
   {
     "asr": "Harness Adapter",
     "fix": "Harness Adapter",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "与 Model Adapter 对照，置信度高。"
   },
   {
     "asr": "Skillsopt",
     "fix": "SkillsOpt（大小写待核）",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "论文/项目名不作硬改。"
   },
   {
     "asr": "Longchain",
     "fix": "LangChain",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "常见技术语境支持，若原音指内部项目需回听。"
   },
   {
     "asr": "LORA/Lora",
     "fix": "LoRA",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "技术术语规范化。"
   },
   {
     "asr": "graph-rag",
     "fix": "GraphRAG/graph RAG",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "保留产品/论文官方大小写待核。"
   },
   {
     "asr": "PR baby sitter",
     "fix": "PR babysitter",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "讲者明确为长期 loop 看护。"
   },
   {
     "asr": "root-adjint/root-one",
     "fix": "Router Agents/RouterOne（候选）",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "议题和网关语境支持，正式产品名待核。"
   },
   {
     "asr": "Tax In/Taxin/Taxing",
     "fix": "TextIn",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "议程与产品语境支持。"
   },
   {
     "asr": "Dockflow/Dock Flow",
     "fix": "DocFlow",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "议题与产品语境支持。"
   },
   {
     "asr": "文档 XPass",
     "fix": "xParse（候选）或“统一文档处理层”",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "不把现场近音升级为确定产品名。"
   },
   {
     "asr": "playwrite/Play right",
     "fix": "Playwright",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "浏览器自动化语境支持。"
   },
   {
     "asr": "Sidecut",
     "fix": "sidecar/sidekick（待核）",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "不固化为正式进程名。"
   },
   {
     "asr": "准流逝/准流适",
     "fix": "准流式",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "讲者定义为稳定关键帧驱动。"
   },
   {
     "asr": "Work Through/Woflow",
     "fix": "Workthrough/Walkthrough（候选）",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "产品拼写待核，正文写“隐性决策查看功能”。"
   },
   {
     "asr": "Salk2/Salk 2",
     "fix": "SOC 2",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "企业审计语境支持，仍不替代合规意见。"
   },
   {
     "asr": "position（与 recall 并列）",
     "fix": "precision（候选）",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "语境推断，不能写成已核指标名称。"
   },
   {
     "asr": "HMM/HMHHAC/HMMAC",
     "fix": "HMAC（候选）",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "机制和算法未核验，只写等长替换/还原思路。"
   },
   {
     "asr": "Astral/Astra/6.3Astral",
     "fix": "Astra（上下文候选）",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "不将模型示例扩写成运行环境事实。"
   },
   {
     "asr": "Antoine 测试",
     "fix": "automated test/运行时自动测试（候选）",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "不替换成具体测试框架或品牌。"
   },
   {
     "asr": "绝金X Lab",
     "fix": "掘金X Lab / JueJinX Lab",
-    "scene": "TRAE · R3",
+    "scene": "TRAE OPC 专场",
     "note": "大会名规范，正文可直接用规范名"
   },
   {
     "asr": "Trade、TWIT、TWI、Tray、True、TREY、吹/锤/崔",
     "fix": "TRAE",
-    "scene": "TRAE · R3",
+    "scene": "TRAE OPC 专场",
     "note": "统一品牌词；引语中可保留原样并标“ASR”"
   },
   {
     "asr": "艺人公司",
     "fix": "一人公司",
-    "scene": "TRAE · R3",
+    "scene": "TRAE OPC 专场",
     "note": "上下文与议程一致"
   },
   {
     "asr": "张凯文、凯文",
     "fix": "张楷文；“凯文”保留为音轨自称",
-    "scene": "TRAE · R3",
+    "scene": "TRAE OPC 专场",
     "note": "公开名单规范名与现场自称分层"
   },
   {
     "asr": "陆成龙、成龙、程龙",
     "fix": "鹿诚龙",
-    "scene": "TRAE · R3",
+    "scene": "TRAE OPC 专场",
     "note": "公开名单规范名，音轨异写需保留"
   },
   {
     "asr": "用 TWIT 去 Wipe Hardware",
     "fix": "用 TRAE 去 VibeHardware",
-    "scene": "TRAE · R3",
+    "scene": "TRAE OPC 专场",
     "note": "议程规范标题"
   },
   {
     "asr": "黑可松",
     "fix": "黑客松",
-    "scene": "TRAE · R3",
+    "scene": "TRAE OPC 专场",
     "note": "语境明确的同音误识"
   },
   {
     "asr": "拍拍话、排排话",
     "fix": "拍拍画",
-    "scene": "TRAE · R3",
+    "scene": "TRAE OPC 专场",
     "note": "公开作品名与正文多次支持"
   },
   {
     "asr": "古籍万象制度、古吉",
     "fix": "古籍万象智读",
-    "scene": "TRAE · R3",
+    "scene": "TRAE OPC 专场",
     "note": "公开作品名"
   },
   {
     "asr": "Trayfellow、崔让古吉动起来",
     "fix": "TRAE Fellow、用 TRAE 让古籍动起来",
-    "scene": "TRAE · R3",
+    "scene": "TRAE OPC 专场",
     "note": "品牌与身份被拆成同音字"
   },
   {
     "asr": "颁布、班部",
     "fix": "搬布 Bambuu",
-    "scene": "TRAE · R3",
+    "scene": "TRAE OPC 专场",
     "note": "公开议程产品名"
   },
   {
     "asr": "动作针、动作真、动作声、动作证",
     "fix": "动作帧 MotionFrame",
-    "scene": "TRAE · R3",
+    "scene": "TRAE OPC 专场",
     "note": "音轨同时出现 Motion Frame，公开作品名支持"
   },
   {
     "asr": "云涂绝小",
     "fix": "云途觉晓；机构全称为珠海云途觉晓科技有限公司",
-    "scene": "TRAE · R3",
+    "scene": "TRAE OPC 专场",
     "note": "公开规范口径；不写成宋鑫现场自报全称"
   },
   {
     "asr": "一声人脉",
     "fix": "一生人脉",
-    "scene": "TRAE · R3",
+    "scene": "TRAE OPC 专场",
     "note": "前后多处一致"
   },
   {
     "asr": "到这里今天的 TWIT 专场",
     "fix": "到这里今天的 TRAE 专场",
-    "scene": "TRAE · R3",
+    "scene": "TRAE OPC 专场",
     "note": "场名规范化"
   },
   {
     "asr": "郭皓文 vs 公开名单 郭昊闻",
     "fix": "正文写“郭昊闻（现场自报郭皓文）”，待人工核名",
-    "scene": "TRAE · R3（待核）",
+    "scene": "TRAE OPC 专场（待核）",
     "note": "未决；禁止静默改写"
   },
   {
     "asr": "黄富城、傅诚 vs 公开名单 黄付承；本人 Kairo/凯尔",
     "fix": "正文写“黄付承（音轨黄富城/Kairo）”并保留原样",
-    "scene": "TRAE · R3（待核）",
+    "scene": "TRAE OPC 专场（待核）",
     "note": "未决；禁止静默改写"
   },
   {
     "asr": "Attic CLI、Atex CLI、ITX CLI",
     "fix": "写“硬件 CLI（转录异写）”；IterxAI CLI 只作候选，不当确定名称",
-    "scene": "TRAE · R3（待核）",
+    "scene": "TRAE OPC 专场（待核）",
     "note": "中；禁止静默改写"
   },
   {
     "asr": "WipeCoding",
     "fix": "写“疑似 Vibe Coding”，引用保留 ASR",
-    "scene": "TRAE · R3（待核）",
+    "scene": "TRAE OPC 专场（待核）",
     "note": "中低；禁止静默改写"
   },
   {
     "asr": "Computer UZI",
     "fix": "写“疑似 Computer Use”，不当正式产品名",
-    "scene": "TRAE · R3（待核）",
+    "scene": "TRAE OPC 专场（待核）",
     "note": "中；禁止静默改写"
   },
   {
     "asr": "P2D",
     "fix": "写“疑似 PRD”，保留音轨原样",
-    "scene": "TRAE · R3（待核）",
+    "scene": "TRAE OPC 专场（待核）",
     "note": "中；禁止静默改写"
   },
   {
     "asr": "该版本",
     "fix": "维持原样，不擅自改成其他模型",
-    "scene": "TRAE · R3（待核）",
+    "scene": "TRAE OPC 专场（待核）",
     "note": "低；禁止静默改写"
   },
   {
     "asr": "AOE 的太空数据地座",
     "fix": "维持原样，标太空数据底座/缩写待核",
-    "scene": "TRAE · R3（待核）",
+    "scene": "TRAE OPC 专场（待核）",
     "note": "低；禁止静默改写"
   },
   {
     "asr": "流程率（MotionFrame 问答）",
     "fix": "只写“完成一次动作分析的用户该指标更高”，不改写成留存率",
-    "scene": "TRAE · R3（待核）",
+    "scene": "TRAE OPC 专场（待核）",
     "note": "中低；禁止静默改写"
   },
   {
     "asr": "[01:05:13]“工艺”",
     "fix": "上下文疑似“公益”，正文不替换原话",
-    "scene": "TRAE · R3（待核）",
+    "scene": "TRAE OPC 专场（待核）",
     "note": "中低；禁止静默改写"
   },
   {
     "asr": "古司为 / 古思维",
     "fix": "古思为",
-    "scene": "Agent · R2",
-    "note": "公开议程与终稿规范名；现场 ASR 近音，正文保留证据层"
+    "scene": "Agent 专场",
+    "note": "公开议程规范名；现场 ASR 近音，正文保留证据层"
   },
   {
     "asr": "Archer / 阿彻",
     "fix": "Archer",
-    "scene": "Agent · R2",
+    "scene": "Agent 专场",
     "note": "讲者现场清晰自报英文名，保留英文写法"
   },
   {
     "asr": "云涂绝小 / 云途觉晓",
     "fix": "珠海云途觉晓科技有限公司（云途觉晓）",
-    "scene": "TRAE · R3",
+    "scene": "TRAE OPC 专场",
     "note": "公开规范口径；宋鑫现场清晰自报姓名，机构全称按公开资料核对"
   },
   {
     "asr": "杜盈翠 / 杜银翠 / Mango",
     "fix": "杜银翠（Xmind）",
-    "scene": "出海 · R5",
+    "scene": "出海专场",
     "note": "姓名按公开议程与 Xmind 公开资料核对，音轨异写不当作新人物"
   },
   {
     "asr": "吴安琪 / 吴安琪资本",
     "fix": "吴安琪",
-    "scene": "出海 · R5",
+    "scene": "出海专场",
     "note": "姓名按出海议程；机构身份单独标注为大观资本，未扩写未核职务"
   },
   {
     "asr": "灵蟹创作 / Solo Ent / SoloEnt",
     "fix": "灵蟹创作 SoloEnt（专名待核）",
-    "scene": "出海 · R5",
+    "scene": "出海专场",
     "note": "音轨核实为 AI 写小说创作工具与个人文本创作者方案，专名保持待核"
   }
 ]

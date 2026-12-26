@@ -16,10 +16,10 @@
     <tspan x="42" dy="33.75">Skill + Takeover 契约</tspan>
   </text>
   <text x="42" y="131" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#667085">
-    <tspan x="42" dy="0">浏览器同时服务人和 Agent，Space 隔离状态，Skill 保持薄入口</tspan>
-    <tspan x="42" dy="18.900000000000002">，Takeover 在高风险动作前锁定人工。</tspan>
+    <tspan x="42" dy="0">浏览器同时服务人和 Agent，Space 隔离状态，Skill 保持薄入口，</tspan>
+    <tspan x="42" dy="18.900000000000002">Takeover 在高风险动作前锁定人工。</tspan>
   </text>
-  <line x1="42" y1="152" x2="878" y2="152" stroke="#e7e3da" stroke-width="1" fill="none" stroke-linecap="round" />
+  <line x1="42" y1="161" x2="878" y2="161" stroke="#e7e3da" stroke-width="1" fill="none" stroke-linecap="round" />
   <rect x="55" y="210" width="160" height="85" rx="16" fill="#eef5ff" stroke="#1e80ff" stroke-width="1.6" />
   <text x="135.0" y="238" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#0f1729">
     <tspan x="135.0" dy="0">Human Space</tspan>
@@ -72,7 +72,7 @@
   </text>
   <line x1="215" y1="250" x2="280" y2="315" stroke="#1e80ff" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
   <line x1="215" y1="430" x2="280" y2="360" stroke="#6b4fd8" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
-  <line x1="455" y1="325" x2="720" y2="350" stroke="#0f7490" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <line x1="455" y1="300" x2="720" y2="322" stroke="#0f7490" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
   <line x1="575" y1="275" x2="575" y2="330" stroke="#b86b00" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
   <line x1="650" y1="372" x2="720" y2="372" stroke="#6b4fd8" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
   <line x1="455" y1="345" x2="500" y2="510" stroke="#12805c" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
@@ -87,8 +87,8 @@
   </text>
   <path d="M 795 410 L 795 520" stroke="#b86b00" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
   <path d="M 690 566 C 600 620 420 620 200 440" stroke="#b86b00" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" marker-end="url(#arrow)" />
-  <rect x="85" y="635" width="750" height="50" rx="18" fill="#ffffff" stroke="#d8d2c5" stroke-width="1" />
-  <text x="460" y="666" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#39404f">
+  <rect x="85" y="632" width="750" height="62" rx="18" fill="#ffffff" stroke="#d8d2c5" stroke-width="1" />
+  <text x="460" y="658" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#39404f">
     <tspan x="460" dy="0">Snapshot = 可定位节点 + iframe 边界 + </tspan>
     <tspan x="460" dy="18.900000000000002">viewport 信息，而不只是一张截图。</tspan>
   </text>

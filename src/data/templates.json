@@ -3,7 +3,7 @@
     "id": "T01",
     "name": "模板 1｜双时序 Agent 记忆 Schema（JSON + PostgreSQL）",
     "summary": "双时序事实、决策与来源记录，区分 event_time 与 recorded_at",
-    "source": "BOOST-02 §2 模板 1",
+    "source": "Agent 工程深挖 · 模板 1",
     "snippets": [
       {
         "language": "json",
@@ -19,7 +19,7 @@
     "id": "T02",
     "name": "模板 2｜Agent-facing Error + Human Takeover 契约（TypeScript + JSON）",
     "summary": "Agent-facing 错误返回与人工接管状态机契约",
-    "source": "BOOST-02 §2 模板 2",
+    "source": "Agent 工程深挖 · 模板 2",
     "snippets": [
       {
         "language": "ts",
@@ -39,7 +39,7 @@
     "id": "T03",
     "name": "模板 3｜多 Agent 生产网关背压与人工审批门禁（YAML）",
     "summary": "多 Agent 网关背压、路由、资源冻结与人工审批 YAML",
-    "source": "BOOST-02 §2 模板 3",
+    "source": "Agent 工程深挖 · 模板 3",
     "snippets": [
       {
         "language": "yaml",
@@ -51,7 +51,7 @@
     "id": "T04",
     "name": "模板 4｜企业文档 Context 清洗与元数据切块规范",
     "summary": "企业文档解析、权限过滤、切块与来源回链规范",
-    "source": "BOOST-02 §2 模板 4",
+    "source": "Agent 工程深挖 · 模板 4",
     "snippets": [
       {
         "language": "yaml",
@@ -67,7 +67,7 @@
     "id": "T05",
     "name": "模板 5｜多模型互审 + SOC 2 风险分层 Code Review Agent Prompt 与规则",
     "summary": "多模型互审 Prompt、REVIEW.md 规则与风险分层",
-    "source": "BOOST-02 §2 模板 5",
+    "source": "Agent 工程深挖 · 模板 5",
     "snippets": [
       {
         "language": "text",
@@ -83,7 +83,7 @@
     "id": "T06",
     "name": "模板 6｜Agent 评测与运行时沙盒回归 Checklist",
     "summary": "Agent 身份、记忆、资源、接管、评测、沙盒和发布门禁 Checklist",
-    "source": "BOOST-02 §2 模板 6",
+    "source": "Agent 工程深挖 · 模板 6",
     "snippets": [
       {
         "language": "markdown",

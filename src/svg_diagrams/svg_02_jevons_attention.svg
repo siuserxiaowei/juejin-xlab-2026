@@ -18,7 +18,7 @@
     <tspan x="42" dy="0">每 Token 价格下降并不自动降低总消耗，新增任务与 Agent 调用会把</tspan>
     <tspan x="42" dy="18.900000000000002">注意力转成更多推理需求。</tspan>
   </text>
-  <line x1="42" y1="121" x2="878" y2="121" stroke="#e7e3da" stroke-width="1" fill="none" stroke-linecap="round" />
+  <line x1="42" y1="130" x2="878" y2="130" stroke="#e7e3da" stroke-width="1" fill="none" stroke-linecap="round" />
   <rect x="70" y="160" width="540" height="390" rx="16" fill="#ffffff" stroke="#e7e3da" stroke-width="1.2" />
   <text x="95" y="190" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#0f1729">
     <tspan x="95" dy="0">三条需要同时观察的曲线</tspan>
@@ -32,16 +32,16 @@
     <tspan x="98" dy="0">量</tspan>
   </text>
   <path d="M 120 270 C 220 300 295 355 400 420 C 470 460 520 474 560 478" stroke="#1e80ff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-  <text x="260" y="315" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#0b5bd3">
-    <tspan x="260" dy="0">每 Token 价格 ↓</tspan>
+  <text x="132" y="258" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#0b5bd3" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">
+    <tspan x="132" dy="0">每 Token 价格 ↓</tspan>
   </text>
   <path d="M 120 448 C 220 432 300 390 390 320 C 470 258 520 236 560 225" stroke="#b86b00" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-  <text x="370" y="255" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#b86b00">
-    <tspan x="370" dy="0">任务数 / Agent 调用 ↑</tspan>
+  <text x="565" y="207" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" font-weight="700" text-anchor="end" fill="#b86b00" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">
+    <tspan x="565" dy="0">任务数 / Agent 调用 ↑</tspan>
   </text>
   <path d="M 120 455 C 215 450 300 425 390 372 C 470 324 525 300 560 288" stroke="#12805c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
-  <text x="330" y="390" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#12805c">
-    <tspan x="330" dy="0">总推理 Token ↑</tspan>
+  <text x="565" y="394" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" font-weight="700" text-anchor="end" fill="#12805c" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">
+    <tspan x="565" dy="0">总推理 Token ↑</tspan>
   </text>
   <rect x="650" y="175" width="210" height="100" rx="16" fill="#eef5ff" stroke="#1e80ff" stroke-width="1.2" />
   <text x="665" y="205" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#0f1729">

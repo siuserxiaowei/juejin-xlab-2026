@@ -18,7 +18,7 @@
     <tspan x="42" dy="0">记忆同时记录事件时间与生效时间，经过衰减、权限和来源过滤后，才进入当前 </tspan>
     <tspan x="42" dy="18.900000000000002">Agent Context。</tspan>
   </text>
-  <line x1="42" y1="121" x2="878" y2="121" stroke="#e7e3da" stroke-width="1" fill="none" stroke-linecap="round" />
+  <line x1="42" y1="130" x2="878" y2="130" stroke="#e7e3da" stroke-width="1" fill="none" stroke-linecap="round" />
   <rect x="58" y="225" width="180" height="90" rx="16" fill="#eef5ff" stroke="#1e80ff" stroke-width="1.6" />
   <text x="148.0" y="253" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#0f1729">
     <tspan x="148.0" dy="0">Event Time</tspan>

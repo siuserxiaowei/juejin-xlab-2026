@@ -18,12 +18,12 @@
     <tspan x="42" dy="0">主论坛提出命题，Agent 提供工程底座，OPC、增长与出海把价值推进到可验</tspan>
     <tspan x="42" dy="18.900000000000002">证现金回路。</tspan>
   </text>
-  <line x1="42" y1="121" x2="878" y2="121" stroke="#e7e3da" stroke-width="1" fill="none" stroke-linecap="round" />
-  <circle cx="460" cy="370" r="106" fill="#eef5ff" stroke="#1e80ff" stroke-width="2" />
-  <text x="460" y="356" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="24" font-weight="800" text-anchor="middle" fill="#0b5bd3">
+  <line x1="42" y1="130" x2="878" y2="130" stroke="#e7e3da" stroke-width="1" fill="none" stroke-linecap="round" />
+  <circle cx="460" cy="385" r="92" fill="#eef5ff" stroke="#1e80ff" stroke-width="2" />
+  <text x="460" y="380" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="24" font-weight="800" text-anchor="middle" fill="#0b5bd3">
     <tspan x="460" dy="0">AI 带来的新生意</tspan>
   </text>
-  <text x="460" y="390" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="13" font-weight="500" text-anchor="middle" fill="#39404f">
+  <text x="460" y="408" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="13" font-weight="500" text-anchor="middle" fill="#39404f">
     <tspan x="460" dy="0">价值 · 责任 · 信任 · 现金回路</tspan>
   </text>
   <rect x="55" y="185" width="235" height="112" rx="16" fill="#ffffff" stroke="#1e80ff" stroke-width="1.6" />
@@ -34,7 +34,7 @@
     <tspan x="172.5" dy="0">商业命题</tspan>
     <tspan x="172.5" dy="17.55">Token → 结果</tspan>
   </text>
-  <line x1="173" y1="241" x2="365" y2="335" stroke="#1e80ff" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <line x1="290" y1="262" x2="382" y2="329" stroke="#1e80ff" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
   <rect x="330" y="145" width="235" height="112" rx="16" fill="#ffffff" stroke="#6b4fd8" stroke-width="1.6" />
   <text x="447.5" y="173" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#0f1729">
     <tspan x="447.5" dy="0">Agent 实践</tspan>
@@ -43,7 +43,7 @@
     <tspan x="447.5" dy="0">权限、上下文</tspan>
     <tspan x="447.5" dy="17.55">运行时、审计</tspan>
   </text>
-  <line x1="448" y1="201" x2="365" y2="335" stroke="#6b4fd8" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <line x1="450" y1="257" x2="452" y2="288" stroke="#6b4fd8" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
   <rect x="610" y="145" width="235" height="112" rx="16" fill="#ffffff" stroke="#b86b00" stroke-width="1.6" />
   <text x="727.5" y="173" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#0f1729">
     <tspan x="727.5" dy="0">TRAE OPC</tspan>
@@ -52,7 +52,7 @@
     <tspan x="727.5" dy="0">需求复测</tspan>
     <tspan x="727.5" dy="17.55">删功能、收费</tspan>
   </text>
-  <line x1="728" y1="201" x2="555" y2="335" stroke="#b86b00" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <line x1="662" y1="257" x2="540" y2="333" stroke="#b86b00" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
   <rect x="75" y="495" width="235" height="112" rx="16" fill="#ffffff" stroke="#12805c" stroke-width="1.6" />
   <text x="192.5" y="523" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#0f1729">
     <tspan x="192.5" dy="0">AI 新增长</tspan>
@@ -61,7 +61,7 @@
     <tspan x="192.5" dy="0">曝光 → 选择</tspan>
     <tspan x="192.5" dy="17.55">信任转化</tspan>
   </text>
-  <line x1="193" y1="551" x2="365" y2="405" stroke="#12805c" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <line x1="290" y1="495" x2="380" y2="437" stroke="#12805c" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
   <rect x="610" y="495" width="235" height="112" rx="16" fill="#ffffff" stroke="#0f7490" stroke-width="1.6" />
   <text x="727.5" y="523" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#0f1729">
     <tspan x="727.5" dy="0">Build for the World</tspan>
@@ -70,11 +70,11 @@
     <tspan x="727.5" dy="0">先找付费方</tspan>
     <tspan x="727.5" dy="17.55">72h 验证</tspan>
   </text>
-  <line x1="728" y1="551" x2="555" y2="405" stroke="#0f7490" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
+  <line x1="632" y1="495" x2="540" y2="437" stroke="#0f7490" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#arrow)" />
   <rect x="300" y="612" width="320" height="45" rx="22" fill="#ffffff" stroke="#d8d2c5" stroke-width="1" />
   <text x="460" y="640" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#39404f">
     <tspan x="460" dy="0">开放麦 + 展区：发现、反馈、再筛选</tspan>
   </text>
-  <path d="M 195 550 C 255 600 320 625 365 612" stroke="#d8d2c5" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" />
-  <path d="M 725 550 C 665 600 600 625 555 612" stroke="#d8d2c5" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" />
+  <path d="M 192 607 C 196 636 250 640 298 636" stroke="#d8d2c5" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" />
+  <path d="M 728 607 C 724 636 670 640 622 636" stroke="#d8d2c5" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" />
 </svg>

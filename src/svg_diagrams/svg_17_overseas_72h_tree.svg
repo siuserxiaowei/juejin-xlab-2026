@@ -18,7 +18,7 @@
     <tspan x="42" dy="0">先找谁付费，再决定市场、平台、语言与交付方式，72 小时内用点击、访谈和付款</tspan>
     <tspan x="42" dy="18.900000000000002">信号做去留判断。</tspan>
   </text>
-  <line x1="42" y1="121" x2="878" y2="121" stroke="#e7e3da" stroke-width="1" fill="none" stroke-linecap="round" />
+  <line x1="42" y1="130" x2="878" y2="130" stroke="#e7e3da" stroke-width="1" fill="none" stroke-linecap="round" />
   <rect x="55" y="220" width="180" height="86" rx="16" fill="#eef5ff" stroke="#1e80ff" stroke-width="1.6" />
   <text x="145.0" y="248" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#0f1729">
     <tspan x="145.0" dy="0">0–12h</tspan>
@@ -53,8 +53,8 @@
     <tspan x="460" dy="0">替代方案 · 信任缺口 · 支付障碍</tspan>
   </text>
   <path d="M 665 306 C 665 410 620 420 620 420" stroke="#0f7490" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
-  <path d="M 315 420 C 250 420 220 475 220 510" stroke="#d8d2c5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
-  <path d="M 605 450 C 680 480 700 500 700 530" stroke="#d8d2c5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <path d="M 300 420 C 240 420 220 470 220 507" stroke="#d8d2c5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <path d="M 605 450 C 680 458 700 478 700 507" stroke="#d8d2c5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
   <rect x="80" y="510" width="240" height="88" rx="16" fill="#ecf8f2" stroke="#12805c" stroke-width="1.6" />
   <text x="200.0" y="538" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#0f1729">
     <tspan x="200.0" dy="0">愿意付费 / 留条件</tspan>

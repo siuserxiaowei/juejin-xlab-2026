@@ -25,6 +25,20 @@ BANNED = [
     (r"(?<!\d)1[3-9]\d{9}(?!\d)", "疑似中国大陆手机号"),
     (r"cookie=|sessionid=|access_token=", "凭据片段"),
 ]
+# 面向读者的内部生产代号与制作台账口吻（回归校验，防止回流）
+INTERNAL = [
+    (r"BOOST-\d+", "内部批次代号"),
+    (r"(?<![A-Za-z0-9])R[1-5]-A\d", "内部审校代号"),
+    (r"(?<![A-Za-z0-9])R[1-5](?=[ ：:·/]|$|[\u4e00-\u9fff])(?![0-9])", "回放路线代号"),
+    (r"(?<![A-Za-z0-9])A0[1-5](?![0-9])", "内部作者批次代号"),
+    (r"补卡\s*\d+", "内部补卡编号"),
+    (r"SVG-0\d", "SVG 规格编号"),
+    (r"「补」字", "内部生产标签"),
+    (r"规格供前端|前端可直接绘制|SVG 规格数量|交付核对", "设计规格书外泄"),
+    (r"现场终稿|终稿|终表", "生产口吻标题"),
+    (r"(?<![A-Za-z0-9])W\d+(?:–W\d+)?(?![0-9A-Za-z])", "周次代号"),
+    (r"原生 SVG 架构图锚点", "占位口吻标题"),
+]
 EXPECT = {"slides": 57, "svgs": 20, "sop": 80, "resources": 152, "templates": 6, "questions": 35, "blindspots": 25, "eggs": 18, "errata": 128, "replays": 5}
 
 problems, notes = [], []
@@ -41,6 +55,22 @@ for name in FILES + SRC_SCAN:
     p = ROOT / name
     if p.exists():
         scan(name, p.read_text(encoding="utf-8"))
+
+
+def visible_text(h):
+    h = re.sub(r"<script\b.*?</script>|<style\b.*?</style>|<pre>.*?</pre>|<svg\b.*?</svg>", " ", h, flags=re.S)
+    h = re.sub(r"<[^>]+>", " ", h)
+    return re.sub(r"https?://\S+", " ", h)
+
+
+_html_vis = visible_text((ROOT / "index.html").read_text(encoding="utf-8"))
+_wb_vis = re.sub(r'"(url|id)": "[^"]*"', "", (ROOT / "data_workbench.js").read_text(encoding="utf-8"))
+_wb_vis = re.sub(r"https?://[^\s\"]+", " ", _wb_vis)
+for label_name, text in (("index.html 可见文本", _html_vis), ("data_workbench.js", _wb_vis)):
+    for pat, label in INTERNAL:
+        hits = re.findall(pat, text)
+        if hits:
+            problems.append("%s 出现%s ×%d（例：%s）" % (label_name, label, len(hits), hits[0]))
 
 html = (ROOT / "index.html").read_text(encoding="utf-8")
 
@@ -81,6 +111,19 @@ if "<!-- SVG" in html or "<!--SVG" in html:
     problems.append("index.html 残留 <!-- SVG: 占位")
 if "<?xml" in html:
     problems.append("index.html 残留 SVG 的 XML 声明")
+
+# ---- 2b. SVG 几何回归：同一张图里不允许两个矩形节点完全重叠（svg_19 类事故）
+for f in svg_src:
+    s = (ROOT / "src" / "svg_diagrams" / f).read_text(encoding="utf-8")
+    seen = {}
+    for m in re.finditer(r'<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)"', s):
+        x, y, w, h = map(float, m.groups())
+        if w >= 900:
+            continue
+        key = (x, y)
+        if key in seen:
+            problems.append("%s 有两个矩形起点重合于 (%g, %g)，节点会互相遮挡" % (f, x, y))
+        seen[key] = (w, h)
 
 # ---- 3. id 唯一 + 内部锚点
 id_list = re.findall(r'\sid="([^"]+)"', html)
@@ -158,10 +201,7 @@ if node:
             problems.append("%s 语法错误：%s" % (f, r.stderr.strip()[:300]))
     scripts = re.findall(r"<script>(.*?)</script>", html, flags=re.S)
     for n, s in enumerate(scripts):
-        tmp = ROOT / (".check_inline_%d.js" % n)
-        tmp.write_text(s, encoding="utf-8")
-        r = subprocess.run([node, "--check", str(tmp)], capture_output=True, text=True)
-        tmp.unlink()
+        r = subprocess.run([node, "--check"], input=s, capture_output=True, text=True)  # stdin，不落盘
         if r.returncode:
             problems.append("index.html 内联脚本 %d 语法错误：%s" % (n, r.stderr.strip()[:200]))
 else:
