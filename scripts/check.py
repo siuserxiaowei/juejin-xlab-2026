@@ -38,6 +38,10 @@ INTERNAL = [
     (r"现场终稿|终稿|终表", "生产口吻标题"),
     (r"(?<![A-Za-z0-9])W\d+(?:–W\d+)?(?![0-9A-Za-z])", "周次代号"),
     (r"原生 SVG 架构图锚点", "占位口吻标题"),
+    (r"微信晨间增量", "内部增量批次标题"),
+    (r"(?<![A-Za-z])screen\s*\d+", "内部截图存档编号"),
+    (r"本轮(?:补入|新增|审计)", "内部生产轮次口吻"),
+    (r"不进入图库|交付统计与缺口", "内部生产台账口吻"),
 ]
 EXPECT = {"slides": 65, "svgs": 20, "sop": 83, "resources": 152, "templates": 6, "questions": 35, "blindspots": 25, "eggs": 18, "errata": 128, "replays": 5}
 
@@ -183,6 +187,8 @@ else:
     for p in wb["playbook"]:
         if p["ch"] not in ids:
             problems.append("SOP %s 指向不存在的章节 %s" % (p["id"], p["ch"]))
+    if wb.get("meta", {}).get("sopCount") != EXPECT["sop"]:
+        problems.append("工作台 meta.sopCount=%s，期望 %d" % (wb.get("meta", {}).get("sopCount"), EXPECT["sop"]))
     if html.count('class="pb-card"') != EXPECT["sop"]:
         problems.append("SOP 卡片 %d 张，期望 %d" % (html.count('class="pb-card"'), EXPECT["sop"]))
     if html.count('class="res-item"') != EXPECT["resources"]:

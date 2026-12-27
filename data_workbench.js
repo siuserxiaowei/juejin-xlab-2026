@@ -1,6 +1,6 @@
 /* 掘金 XLab 2026 深度复盘 v3 · 学习工作台数据（由 build.py 从 src/data/*.json 生成，请勿手改） */
 window.JUEJIN_WB = {
- "version": "2026-12-27.v3",
+ "version": "2026-12-27.v3.3",
  "storagePrefix": "juejin-xlab-2026:",
  "chapters": [
   {
@@ -5748,8 +5748,8 @@ window.JUEJIN_WB = {
   }
  ],
  "meta": {
-  "version": "2026-12-27.v3",
-  "sopCount": 80,
+  "version": "2026-12-27.v3.3",
+  "sopCount": 83,
   "resourceCount": 152,
   "templateCount": 6,
   "questionCount": 35,
@@ -5757,6 +5757,8 @@ window.JUEJIN_WB = {
   "easterEggCount": 18,
   "errataCount": 128,
   "replayCount": 5,
-  "evidencePolicy": "现场原话、公开资料、工程推演与待补证信息分层；AI 新增长场保持截图/接口缺口标记"
+  "evidencePolicy": "现场原话、公开资料、工程推演与待补证信息分层；AI 新增长场保持截图/接口缺口标记",
+  "slideCount": 65,
+  "svgCount": 20
  }
 };

@@ -157,6 +157,7 @@
   var tocItems = {};
   $$(".toc-ch").forEach(function (li) { tocItems[li.getAttribute("data-ch")] = li; });
   var navLinks = $$(".nav a, .mobile-strip a");
+  var NAV_GROUP = { ch02: "ch01", ch03: "ch01", ch04: "ch01", ch05: "ch01", ch07: "ch06", ch08: "ch06", ch09: "ch06", ch10: "ch06", ch12: "ch11", ch13: "ch11", ch17: "ch16" };
   var readSet = loadObj("read");
   var progress = $("#progress");
   var toTop = $("#toTop");
@@ -205,7 +206,12 @@
     if (id !== activeId) {
       activeId = id;
       Object.keys(tocItems).forEach(function (k) { tocItems[k].classList.toggle("active", k === id); });
-      navLinks.forEach(function (a) { a.classList.toggle("on", !!id && a.getAttribute("href") === "#" + id); });
+      // 顶栏主导航按会场区间保持高亮；移动章节条仍精确到章
+      var navId = NAV_GROUP[id] || id;
+      navLinks.forEach(function (a) {
+        var target = a.closest(".nav") ? navId : id;
+        a.classList.toggle("on", !!target && a.getAttribute("href") === "#" + target);
+      });
       var strip = $(".mobile-strip a.on");
       if (strip && strip.parentNode.scrollTo) strip.parentNode.scrollTo({ left: strip.offsetLeft - 16, behavior: "smooth" });
     }
@@ -498,6 +504,7 @@
     if (!lb) return;
     if (!lbOpen) lbReturn = trigger || document.activeElement;
     lb.hidden = false; lbOpen = true; document.body.classList.add("lb-open");
+    if (lbMode === "svg") fitSvg();
     var c = $("#lbClose"); if (c) c.focus({ preventScroll: true });
   }
   function fitImage(big) {
@@ -540,6 +547,22 @@
     });
     return clone;
   }
+  // 桌面端：按灯箱可用高度等比缩放整张 SVG，避免 1280×720 等笔记本视口下底部被裁切
+  function fitSvg(box) {
+    box = box || $(".lb-svg", lbStage);
+    if (!box) return;
+    var el = box.querySelector("svg");
+    box.style.width = "";
+    if (!el || window.innerWidth < 760) return;
+    var vb = el.viewBox && el.viewBox.baseVal;
+    if (!vb || !vb.width || !vb.height) return;
+    var pad = 24;
+    var availW = Math.min(1100, lbStage.clientWidth) - pad;
+    var availH = lbStage.clientHeight - pad;
+    if (availW <= 0 || availH <= 0) return;
+    var w = Math.min(availW, availH * vb.width / vb.height);
+    box.style.width = Math.floor(w + pad) + "px";
+  }
   function showSvg(i) {
     lbMode = "svg";
     lbIndex = (i + svgFigs.length) % svgFigs.length;
@@ -550,9 +573,15 @@
     box.appendChild(cloneSvg(svg));
     lbStage.appendChild(box);
     var cap = fig.querySelector(".fig-text");
-    lbCap.textContent = (cap ? cap.textContent.trim() : "") + (window.innerWidth < 760 ? "（可左右滑动查看原尺寸文字）" : "");
+    var capB = cap && cap.querySelector("b");
+    var capTitle = capB ? capB.textContent.trim() : "";
+    var capAll = cap ? cap.textContent.trim() : "";
+    var capBody = capTitle && capAll.indexOf(capTitle) === 0 ? capAll.slice(capTitle.length).trim() : "";
+    var capText = capTitle && capBody ? capTitle + " · " + capBody : capAll;
+    lbCap.textContent = capText + (window.innerWidth < 760 ? "（可左右滑动查看原尺寸文字）" : "");
     lbCount.textContent = "图 " + (lbIndex + 1) + " / " + svgFigs.length;
     lb.classList.toggle("single", svgFigs.length < 2);
+    fitSvg(box);
   }
   function step(d) {
     if (lbMode === "img") showImg(lbIndex + d);
@@ -591,7 +620,7 @@
     bind("#lbClose", closeLb);
     bind("#lbPrev", function () { step(-1); });
     bind("#lbNext", function () { step(1); });
-    window.addEventListener("resize", function () { if (lbOpen && lbMode === "img") { var b = $("img", lbStage); if (b) fitImage(b); } });
+    window.addEventListener("resize", function () { if (lbOpen && lbMode === "img") { var b = $("img", lbStage); if (b) fitImage(b); } else if (lbOpen && lbMode === "svg") fitSvg(); });
     document.addEventListener("keydown", function (e) {
       if (!lbOpen) return;
       if (e.key === "Escape") { e.preventDefault(); closeLb(); }

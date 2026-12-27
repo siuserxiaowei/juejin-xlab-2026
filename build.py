@@ -859,7 +859,7 @@ def build():
         "questions": d["questions"],
         "blindspots": d["blindspots"],
         "easterEggs": d["easter_eggs"],
-        "meta": d["meta"],
+        "meta": dict(d["meta"], sopCount=len(pb), resourceCount=len(d["resources"])),
     }
     js = "/* 掘金 XLab 2026 深度复盘 v3 · 学习工作台数据（由 build.py 从 src/data/*.json 生成，请勿手改） */\n"
     js += "window.JUEJIN_WB = " + json.dumps(wb, ensure_ascii=False, indent=1) + ";\n"
