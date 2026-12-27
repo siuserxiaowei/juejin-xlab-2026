@@ -39,7 +39,7 @@ INTERNAL = [
     (r"(?<![A-Za-z0-9])W\d+(?:–W\d+)?(?![0-9A-Za-z])", "周次代号"),
     (r"原生 SVG 架构图锚点", "占位口吻标题"),
 ]
-EXPECT = {"slides": 57, "svgs": 20, "sop": 80, "resources": 152, "templates": 6, "questions": 35, "blindspots": 25, "eggs": 18, "errata": 128, "replays": 5}
+EXPECT = {"slides": 65, "svgs": 20, "sop": 83, "resources": 152, "templates": 6, "questions": 35, "blindspots": 25, "eggs": 18, "errata": 128, "replays": 5}
 
 problems, notes = [], []
 
@@ -74,7 +74,7 @@ for label_name, text in (("index.html 可见文本", _html_vis), ("data_workbenc
 
 html = (ROOT / "index.html").read_text(encoding="utf-8")
 
-# ---- 1. 现场图：磁盘 57/57 且全部被引用、引用全部存在
+# ---- 1. 现场图：磁盘 65/65 且全部被引用、引用全部存在
 disk = sorted(p.name for p in (ROOT / "assets" / "slides").glob("*.webp"))
 refs = re.findall(r'<img[^>]+src="assets/slides/([^"]+)"', html)
 ref_set = set(refs)

@@ -14,9 +14,9 @@
 
 | 资产 | 数量 | 位置 |
 |---|---|---|
-| 现场实拍与 PPT 帧（WebP，点击灯箱放大） | 57 张 | `assets/slides/` |
+| 现场实拍与 PPT 帧（WebP，点击灯箱放大） | 65 张 | `assets/slides/` |
 | 原生 SVG 架构与业务流程图（构建时内联） | 20 张 | `src/svg_diagrams/` |
-| 可抄作业 SOP（按会场 / 角色筛选、一键复制） | 80 条 | `src/data/playbook.json` |
+| 可抄作业 SOP（按会场 / 角色筛选、一键复制） | 83 条 | `src/data/playbook.json` |
 | 生产工程模板（Schema / 契约 / YAML / Prompt / Checklist） | 6 套 | `src/data/templates.json` |
 | 嘉宾公司 / 产品 / 开源直达资源（全部 HTTPS） | 152 条 | `src/data/resources.json` |
 | 追问 · 盲点 · 彩蛋 | 35 · 25 · 18 | `src/data/questions.json` 等 |
@@ -37,7 +37,7 @@
 
 ```text
 juejin-xlab-2026/
-├── assets/slides/          # 57 张现场实拍与 PPT 帧（WebP）
+├── assets/slides/          # 65 张现场实拍与 PPT 帧（WebP）
 ├── src/
 │   ├── template.html       # 页面骨架：顶栏、Hero、目录、正文、灯箱、页脚
 │   ├── styles.css          # 纸白 + 深墨 + 掘金蓝书刊排版、画廊、SVG 卡、代码卡、工作台、灯箱
@@ -45,7 +45,7 @@ juejin-xlab-2026/
 │   ├── chapters/           # ch00–ch17 Markdown 源（:::tldr / :::quote / :::chain、<!-- SVG:... --> 占位、![图注](assets/slides/...)）
 │   ├── svg_diagrams/       # 20 张原生 SVG + svg_manifest.json（图题与图注）
 │   └── data/               # playbook / templates / resources / questions / blindspots / easter_eggs / actions / errata / replays / meta
-├── scripts/check.py        # 全量自检：卫生扫描、内部代号回归、57/57 图、20/20 SVG 与节点重叠、锚点与 id、外链 rel、JS 语法、标签配平
+├── scripts/check.py        # 全量自检：卫生扫描、内部代号回归、65/65 图、20/20 SVG 与节点重叠、锚点与 id、外链 rel、JS 语法、标签配平
 ├── build.py                # 零依赖构建：src/ → index.html / styles.css / app.js / data_workbench.js
 └── index.html styles.css app.js data_workbench.js   # 构建产物（GitHub Pages 直出）
 ```
