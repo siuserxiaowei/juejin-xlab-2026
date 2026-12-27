@@ -1,6 +1,6 @@
 /* 掘金 XLab 2026 深度复盘 v3 · 学习工作台数据（由 build.py 从 src/data/*.json 生成，请勿手改） */
 window.JUEJIN_WB = {
- "version": "2026-12-27.v3.3",
+ "version": "2026-12-27.v3.4",
  "storagePrefix": "juejin-xlab-2026:",
  "chapters": [
   {
@@ -5748,7 +5748,7 @@ window.JUEJIN_WB = {
   }
  ],
  "meta": {
-  "version": "2026-12-27.v3.3",
+  "version": "2026-12-27.v3.4",
   "sopCount": 83,
   "resourceCount": 152,
   "templateCount": 6,

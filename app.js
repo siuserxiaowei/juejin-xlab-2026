@@ -508,7 +508,7 @@
     var c = $("#lbClose"); if (c) c.focus({ preventScroll: true });
   }
   function fitImage(big) {
-    /* 小图最多放大 2 倍，避免缩略图被拉伸发虚 */
+    /* 高清图按视口等比适配，最多放大 2 倍，避免过度拉伸 */
     var nw = big.naturalWidth, nh = big.naturalHeight;
     if (!nw || !nh) return;
     var sw = lbStage.clientWidth, sh = lbStage.clientHeight;

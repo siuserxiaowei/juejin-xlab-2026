@@ -90,6 +90,34 @@ for f in sorted(ref_set):
         problems.append("index.html 引用了不存在的图片 assets/slides/%s" % f)
 if len(disk) != EXPECT["slides"]:
     problems.append("assets/slides 数量 %d，期望 %d" % (len(disk), EXPECT["slides"]))
+
+# ---- 1a. 高清画质硬门禁：任何一张 max(w,h) < 800 或 w < 700 直接失败，永绝低清缩略图回流
+MIN_LONG, MIN_W = 800, 700
+try:
+    from PIL import Image
+except ImportError:
+    print("高清画质门禁需要 Pillow：pip3 install Pillow")
+    sys.exit(2)
+low_res, dims = [], {}
+for f in disk:
+    with Image.open(ROOT / "assets" / "slides" / f) as im:
+        w, h = im.size
+    dims[f] = (w, h)
+    if max(w, h) < MIN_LONG or w < MIN_W:
+        low_res.append("%s %dx%d" % (f, w, h))
+if low_res:
+    print("高清画质门禁失败：%d 张低清图（要求长边 ≥ %dpx 且宽 ≥ %dpx）：" % (len(low_res), MIN_LONG, MIN_W))
+    for x in low_res:
+        print("  - assets/slides/" + x)
+    sys.exit(1)
+if dims:
+    nw = min(dims, key=lambda k: dims[k][0])
+    nl = min(dims, key=lambda k: max(dims[k]))
+    ns = min(dims, key=lambda k: min(dims[k]))
+    notes.append("高清门禁通过：%d 张全部长边 ≥ %dpx、宽 ≥ %dpx；实测最小宽 %dpx（%s %dx%d）、最小长边 %dpx、最短边 %dpx" % (
+        len(disk), MIN_LONG, MIN_W, dims[nw][0], nw, dims[nw][0], dims[nw][1], max(dims[nl]), min(dims[ns])))
+if "is-thumb" in html or "thumb-note" in html:
+    problems.append("index.html 残留低清缩略图降级标记 is-thumb / thumb-note")
 imgs = re.findall(r"<img\b[^>]*>", html)
 for tag in imgs:
     for need in ('alt="', 'loading="lazy"', 'decoding="async"', 'data-lightbox="true"'):

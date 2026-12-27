@@ -144,11 +144,11 @@ def slide_figure(alt, src):
     size = webp_size(p)
     wh = ' width="%d" height="%d"' % size if size else ""
     portrait = bool(size and size[1] > size[0] * 1.05)
-    small = bool(size and max(size) < 600)
-    cls = "slide-figure" + (" is-portrait" if portrait else "") + (" is-thumb" if small else "")
-    note = '<span class="thumb-note">现场缩略图</span>' if small else ""
+    if size and (max(size) < 800 or size[0] < 700):
+        raise SystemExit("低清图片拒绝入库（%dx%d < 800px 长边 / 700px 宽）：%s" % (size[0], size[1], src))
+    cls = "slide-figure" + (" is-portrait" if portrait else "")
     return ('<figure class="%s"><img src="%s" alt="%s" loading="lazy" decoding="async" data-lightbox="true"%s />'
-            '<figcaption>%s%s</figcaption></figure>') % (cls, attr(src), attr(alt), wh, note, inline(alt))
+            '<figcaption>%s</figcaption></figure>') % (cls, attr(src), attr(alt), wh, inline(alt))
 
 
 # ---------------------------------------------------------------- inline
