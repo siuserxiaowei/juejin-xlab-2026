@@ -220,8 +220,9 @@ def code_block(lang, code, title="", allow_ref=True):
 
 # ---------------------------------------------------------------- blocks
 class Ctx:
-    def __init__(self, cid):
+    def __init__(self, cid, decks):
         self.cid = cid
+        self.decks = decks
         self.h3 = 0
         self.qa = 0
         self.check = 0
@@ -237,6 +238,21 @@ def _split_row(line):
     if line.endswith("|"):
         line = line[:-1]
     return [c.strip() for c in re.split(r"(?<!\\)\|", line)]
+
+
+def deck_actions(chapter, compact=False):
+    # 仅接受嘉宾表段落锚点。附件预览、鉴权和翻页留在飞书内完成。
+    url = chapter["deck_url"]
+    if not re.fullmatch(r"https://bytedance\.larkoffice\.com/wiki/[A-Za-z0-9]+#[A-Za-z0-9]+", url):
+        raise ValueError("课件必须使用飞书原文段落链接：" + chapter["id"])
+    speaker = chapter["short"].split(" · ")[0]
+    title = "%s · %d 页" % (speaker, int(chapter["deck_pages"]))
+    hint = "" if compact else '<span class="deck-hint">飞书 · %s · 点对应行的 PDF 文件名，可能需登录</span>' % esc(title)
+    return ('<div class="deck-actions" data-deck="%s" data-title="%s">'
+            '<button class="deck-view" type="button" aria-haspopup="dialog" aria-controls="deckDialog" '
+            'aria-label="看原版 PPT · %s" hidden>看原版 PPT</button>'
+            '<a class="deck-source" href="%s" aria-label="打开原课件 · %s（飞书新窗口）">打开原课件 ↗</a>'
+            '%s</div>') % (attr(chapter["id"]), attr(title), attr(title), attr(url), attr(speaker), hint)
 
 
 def render_container(kind, title, inner, ctx):
@@ -279,8 +295,16 @@ def render_container(kind, title, inner, ctx):
         for l in lines:
             parts = [p.strip() for p in l.split("|")]
             t, b = parts[0], parts[1] if len(parts) > 1 else ""
-            tag = '<span class="card-tag">%s</span>' % inline(parts[2]) if len(parts) > 2 and parts[2] else ""
-            cards.append('<article class="card">%s<div class="card-t">%s</div><p>%s</p></article>' % (tag, inline(t), inline(b)))
+            actions = ""
+            if title == "decks":
+                deck = ctx.decks[parts[2]]
+                tag = '<span class="card-tag"><a href="#%s">%s</a> · %d 页</span>' % (
+                    attr(deck["id"]), esc(deck["no"]), int(deck["deck_pages"]))
+                actions = deck_actions(deck, compact=True)
+            else:
+                tag = '<span class="card-tag">%s</span>' % inline(parts[2]) if len(parts) > 2 and parts[2] else ""
+            cards.append('<article class="card">%s<div class="card-t">%s</div><p>%s</p>%s</article>' % (
+                tag, inline(t), inline(b), actions))
         cls = "cards" + (" cards-" + re.sub(r"[^\w-]", "", title) if title else "")
         return '<div class="%s">%s</div>' % (cls, "".join(cards))
     if kind == "chain":
@@ -776,9 +800,12 @@ def build():
             TEMPLATE_CODE[norm_code(s["code"])] = (t["id"], tname, s.get("language", ""))
 
     sections, toc, mobile_nav, meta_js = [], [], [], []
+    decks = {c["id"]: c for c in chs if c.get("deck_url")}
     for c in chs:
-        ctx = Ctx(c["id"])
+        ctx = Ctx(c["id"], decks)
         body = render_md(c["_body"], ctx)
+        if "@@DECK@@" in body:
+            body = body.replace("@@DECK@@", deck_actions(c))
         body = (body.replace("@@CHAPTER_CARDS@@", chapter_cards(chs))
                     .replace("@@PLAYBOOK@@", render_playbook(pb))
                     .replace("@@BLINDSPOTS@@", render_insight_cards(d["blindspots"], "bs"))

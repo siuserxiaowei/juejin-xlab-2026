@@ -23,7 +23,8 @@ BANNED = [
     (r"GPT[-\s]?6\.[12]\b", "旧模型字样"),
     (r"(?<![\d.])6\.[12](?![\d.])(?=\s*(?:版|模型|Pro|Turbo|mini))", "旧模型版本字样"),
     (r"(?<!\d)1[3-9]\d{9}(?!\d)", "疑似中国大陆手机号"),
-    (r"cookie=|sessionid=|access_token=", "凭据片段"),
+    (r"cookie=|sessionid=|access_token=|[?&](?:signature|x-amz-signature|download_token|file_token)=", "凭据片段"),
+    (r"https?://internal-api-[^/]+[.]larkoffice[.]com/", "飞书临时预览地址"),
 ]
 # 面向读者的内部生产代号与制作台账口吻（回归校验，防止回流）
 INTERNAL = [
@@ -181,6 +182,23 @@ non_https = sorted(set(re.findall(r'href="(http://[^"]+)"', html)))
 for u in non_https:
     notes.append("非 HTTPS 外链：%s" % u)
 
+# ---- 4a. 每讲的索引、章首和精读都应指向同一处原文，且无需 JS 也能打开。
+deck_rows = re.findall(r'<div class="deck-actions" data-deck="([^"]+)"[^>]*>(.*?)</div>', html, re.S)
+deck_links = collections.defaultdict(list)
+for chapter, row in deck_rows:
+    target = re.search(r'<a class="deck-source"[^>]*href="(https://bytedance\.larkoffice\.com/wiki/[A-Za-z0-9]+#[A-Za-z0-9]+)"', row)
+    if not target or row.count('class="deck-view"') != 1:
+        problems.append("%s 缺少课件预览或飞书原文段落链接" % chapter)
+    else:
+        deck_links[chapter].append(target.group(1))
+if (set(deck_links) != {"ch01", "ch02", "ch03", "ch04"}
+        or any(len(urls) != 3 or len(set(urls)) != 1 for urls in deck_links.values())
+        or len({url for urls in deck_links.values() for url in urls}) != 4):
+    problems.append("应有四份不同的主论坛课件，每份在索引、章首和精读各有一个入口")
+if 'id="deckDialog"' not in html or not re.search(r'<div [^>]*id="deckStage">\s*</div>', html):
+    problems.append("课件阅读器应按需创建预览框")
+notes.append("主论坛课件：%d 份，%d 组预览与原件入口" % (len(deck_links), len(deck_rows)))
+
 # ---- 5. 模板残留 / 代码卡复制按钮
 for leftover, label in (("@@", "@@占位"), ("{{", "{{模板变量"), (":::", ":::容器")):
     # 代码块里的文本不算残留
@@ -242,7 +260,7 @@ else:
     notes.append("未找到 node，跳过 JS 语法检查")
 
 # ---- 8. HTML 结构粗检：标签配平
-for tag in ("section", "figure", "details", "table", "div", "article", "pre", "svg"):
+for tag in ("section", "figure", "details", "table", "div", "article", "pre", "svg", "dialog"):
     o = len(re.findall(r"<%s\b" % tag, html))
     c = html.count("</%s>" % tag)
     if o != c:

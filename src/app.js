@@ -413,7 +413,7 @@
   bind("#searchClear", function () { clearSearch(); });
   document.addEventListener("keydown", function (e) {
     var tag = (document.activeElement && document.activeElement.tagName) || "";
-    if (e.key === "/" && tag !== "INPUT" && tag !== "TEXTAREA" && !lbOpen) {
+    if (e.key === "/" && tag !== "INPUT" && tag !== "TEXTAREA" && !lbOpen && !(deckDialog && deckDialog.open)) {
       e.preventDefault();
       var target = window.innerWidth > 1100 ? $("#searchInput") : $("#searchInputMobile");
       if (target === $("#searchInputMobile")) $("#mobileSearch").classList.add("open");
@@ -489,6 +489,65 @@
     });
   });
   updateActProgress();
+
+  /* 课件只加载官方文档。飞书负责附件预览、访问权限和翻页。 */
+  var deckDialog = $("#deckDialog");
+  if (deckDialog && typeof deckDialog.showModal === "function") {
+    var deckStage = $("#deckStage"), deckReader = $("#deckReader");
+    var deckFull = $("#deckFull"), deckExternal = $("#deckExternal");
+    var deckReturn;
+    $$(".deck-view").forEach(function (button) {
+      button.hidden = false;
+      button.addEventListener("click", function () {
+        var row = button.closest(".deck-actions");
+        var url = $(".deck-source", row).href;
+        var title = row.getAttribute("data-title");
+        deckReturn = button;
+        $("#deckTitle").textContent = title;
+        deckExternal.href = url;
+        var frame = document.createElement("iframe");
+        frame.title = "飞书原版 PPT · " + title;
+        frame.referrerPolicy = "no-referrer";
+        frame.setAttribute("sandbox", "allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox");
+        frame.allowFullscreen = true;
+        frame.src = url;
+        deckStage.replaceChildren(frame);
+        document.body.classList.add("deck-open");
+        deckDialog.showModal();
+      });
+    });
+    bind("#deckBack", function () { deckDialog.close(); });
+    deckDialog.addEventListener("close", function () {
+      if (document.fullscreenElement === deckReader) document.exitFullscreen().catch(function () {});
+      deckDialog.classList.remove("deck-expanded");
+      deckFull.textContent = "全屏";
+      deckStage.replaceChildren();
+      deckExternal.removeAttribute("href");
+      document.body.classList.remove("deck-open");
+      if (deckReturn) deckReturn.focus({ preventScroll: true });
+    });
+    if (document.fullscreenEnabled && deckReader.requestFullscreen) {
+      deckFull.hidden = false;
+      deckFull.addEventListener("click", function () {
+        if (deckDialog.classList.contains("deck-expanded")) {
+          deckDialog.classList.remove("deck-expanded");
+          deckFull.textContent = "全屏";
+        } else if (document.fullscreenElement) {
+          document.exitFullscreen().catch(function () {});
+        } else {
+          deckReader.requestFullscreen().catch(function () {
+            // 部分浏览器允许查询全屏能力，但会拒绝实际请求。
+            if (!deckDialog.open) return;
+            deckDialog.classList.add("deck-expanded");
+            deckFull.textContent = "还原窗口";
+          });
+        }
+      });
+      document.addEventListener("fullscreenchange", function () {
+        deckFull.textContent = document.fullscreenElement === deckReader ? "退出全屏" : "全屏";
+      });
+    }
+  }
 
   /* ---------------- 灯箱：现场图 / 原生架构图 ---------------- */
   var lb = $("#lightbox"), lbStage = $("#lbStage"), lbCap = $("#lbCap"), lbCount = $("#lbCount");

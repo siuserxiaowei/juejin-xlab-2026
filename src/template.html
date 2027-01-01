@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>掘金 XLab 2026：AI 带来的新生意 · 全天深度复盘图文学习手册 v3.5</title>
-<meta name="description" content="2026 JueJinXLab 年度大会（12 月 26 日 · 深圳）全天深度复盘 v3.5 图文版，含主论坛 4 份课件精读与页码索引、{{SLIDE_COUNT}} 张高清现场实拍与 PPT 帧、{{SVG_COUNT}} 张原生架构图、{{PB_COUNT}} 条可落地 SOP、{{TPL_COUNT}} 套生产工程模板、{{RES_COUNT}} 条直达公开资源，附 {{Q_COUNT}} 问、{{B_COUNT}} 盲点、{{E_COUNT}} 彩蛋与交互学习工作台。">
+<title>掘金 XLab 2026：AI 带来的新生意 · 全天深度复盘图文学习手册 v3.6</title>
+<meta name="description" content="2026 JueJinXLab 年度大会（12 月 26 日 · 深圳）全天深度复盘 v3.6 图文版，含主论坛 4 份原版 PPT 入口、精读与页码索引、{{SLIDE_COUNT}} 张高清现场实拍与 PPT 帧、{{SVG_COUNT}} 张原生架构图、{{PB_COUNT}} 条可落地 SOP、{{TPL_COUNT}} 套生产工程模板、{{RES_COUNT}} 条直达公开资源，附 {{Q_COUNT}} 问、{{B_COUNT}} 盲点、{{E_COUNT}} 彩蛋与交互学习工作台。">
 <meta name="theme-color" content="#070b18">
 <meta name="color-scheme" content="dark light">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e80ff'/%3E%3Cpath d='M32 12 52 26 32 40 12 26Z' fill='%23fff'/%3E%3Cpath d='M18 36 32 46 46 36' stroke='%23fff' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -79,7 +79,7 @@
       <p class="byline"><span class="byline-label">复盘整理 · <b>siuser小伟</b></span><a class="byline-x" href="https://x.com/xiaoweiAgents" target="_blank" rel="noopener noreferrer" aria-label="关注复盘整理者 siuser小伟 的 X（@xiaoweiAgents）"><svg class="x-logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>@xiaoweiAgents</span><i aria-hidden="true">↗</i></a></p>
       <div class="hero-cta">
         <a class="btn btn-primary" href="#ch00">从全局地图开始读</a>
-        <a class="btn btn-ghost" href="#slides-index">按嘉宾查主论坛课件</a>
+        <a class="btn btn-ghost" href="#slides-index">看主论坛原版 PPT</a>
         <a class="btn btn-ghost" href="#lab">打开学习工作台</a>
       </div>
     </div>
@@ -110,7 +110,7 @@
 <footer class="footer">
   <div class="footer-in">
     <div>
-      <b>掘金 XLab 2026 · 全天深度复盘图文学习手册 v3.5</b>
+      <b>掘金 XLab 2026 · 全天深度复盘图文学习手册 v3.6</b>
       <p>社区独立公益整理，基于主论坛四份嘉宾课件、大会当天授权转写、5 路官方回放、参会者整理稿、直播截图与公开议程。嘉宾口述数字未经审计，口径与勘误统一见附录。与文中任何厂商无合作或分佣关系。</p>
     </div>
     <div class="footer-links">
@@ -133,6 +133,19 @@
 
 <button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog class="deck-dialog" id="deckDialog" aria-labelledby="deckTitle" aria-describedby="deckHelp">
+  <div class="deck-reader" id="deckReader">
+    <div class="deck-top">
+      <button class="deck-back" id="deckBack" type="button" autofocus>‹ 返回</button>
+      <strong id="deckTitle"></strong>
+      <a id="deckExternal" target="_blank" rel="noopener noreferrer">去飞书 ↗</a>
+      <button id="deckFull" type="button" hidden>全屏</button>
+    </div>
+    <p id="deckHelp">点对应行最右侧的 PDF 文件名。<span class="deck-desktop">预览下方可翻页、输入页码或缩放，聚焦正文后可按 Page Up / Page Down。</span><span class="deck-mobile">手机上可横滑表格找附件，打开后上下滑动翻页。</span>若空白或需登录，请点「去飞书」。</p>
+    <div class="deck-stage" id="deckStage"></div>
+  </div>
+</dialog>
+
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片放大预览" hidden>
   <div class="lb-stage" id="lbStage"></div>
   <div class="lb-bar">
