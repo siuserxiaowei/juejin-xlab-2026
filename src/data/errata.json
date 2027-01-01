@@ -63,7 +63,7 @@
     "asr": "Elomata / Alomita / ellowword",
     "fix": "ElloMeta XR Studio",
     "scene": "主论坛",
-    "note": "石乐欧的工作室；ellowword 为早期 Hello World 概念的转写"
+    "note": "石乐欧课件第 6 页另列 ElloWorld（艾洛互动），第 23 页平台名为 HIVE（蜂巢）"
   },
   {
     "asr": "头衔 / x二",
@@ -99,7 +99,7 @@
     "asr": "Go 已有 43000 多个库",
     "fix": "MoonBit 已有 43000 多个包",
     "scene": "主论坛",
-    "note": "00:41:31 处 ASR 把 MoonBit 识别成 Go，00:50:30 处口径一致"
+    "note": "当天口述见 00:41:31、00:50:30。张宏波课件第 15 页另记 12 月 18 日为 41,290 个包"
   },
   {
     "asr": "Okamo",
@@ -123,13 +123,13 @@
     "asr": "SMM / SMU 硬件加速",
     "fix": "SIMD 硬件加速",
     "scene": "主论坛",
-    "note": "加解压等算法性能接近 C"
+    "note": "课件第 21 页的 zlib 压缩与解压吞吐量应分开比较"
   },
   {
     "asr": "Cock",
-    "fix": "Coq（形式化验证 C 编译器移植）",
+    "fix": "Rocq（原名 Coq）",
     "scene": "主论坛",
-    "note": "口述把 Coq 生态迁移到 MoonBit，得到完全形式化验证的 C 编译器"
+    "note": "张宏波课件第 20 页写作 Rocq，compcert.mbt 提取的是经验证的编译器核心"
   },
   {
     "asr": "BANG / CLOUDCODE / Onserving",

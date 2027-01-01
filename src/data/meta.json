@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-27.v3.4",
+  "version": "2027-01-01.v3.5",
   "sopCount": 83,
   "resourceCount": 152,
   "templateCount": 6,
@@ -8,7 +8,7 @@
   "easterEggCount": 18,
   "errataCount": 128,
   "replayCount": 5,
-  "evidencePolicy": "现场原话、公开资料、工程推演与待补证信息分层；AI 新增长场保持截图/接口缺口标记",
+  "evidencePolicy": "嘉宾表、课件页码、现场转写、公开资料与编者推演分层；AI 新增长场保持截图/接口缺口标记",
   "slideCount": 65,
   "svgCount": 20
 }

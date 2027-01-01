@@ -65,11 +65,11 @@
   </text>
   <rect x="102" y="430" width="165" height="125" rx="12" fill="#fbfaf7" stroke="#1e80ff" stroke-width="1.2" />
   <text x="114" y="458" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#1e80ff">
-    <tspan x="114" dy="0">代码 / Token 量</tspan>
+    <tspan x="114" dy="0">源码 Token 量</tspan>
   </text>
   <text x="114" y="488" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#39404f">
     <tspan x="114" dy="0">MoonBit 0.88× Rust</tspan>
-    <tspan x="114" dy="17.55">生成成本↓</tspan>
+    <tspan x="114" dy="17.55">实际费用另算</tspan>
   </text>
   <rect x="292" y="430" width="165" height="125" rx="12" fill="#fbfaf7" stroke="#c2412d" stroke-width="1.2" />
   <text x="304" y="458" font-family="system-ui, -apple-system, BlinkMacSystemFont, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#c2412d">
